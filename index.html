@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paul OS | Executive Operating System</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: { 500: '#6366f1', 600: '#4f46e5' },
+            dark: { 950: '#070a13', 900: '#0c1222', 850: '#11192e', 800: '#17223b' }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-dark-950 text-slate-100 min-h-screen flex antialiased">
+  <aside class="w-72 bg-dark-900 border-r border-slate-800 p-5 flex flex-col justify-between shrink-0 h-screen sticky top-0">
+    <div>
+      <div class="flex items-center space-x-3 mb-6 pb-4 border-b border-slate-800">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-600 to-emerald-400 flex items-center justify-center font-bold text-white shadow-lg">PL</div>
+        <div>
+          <h1 class="text-sm font-semibold text-white">Paul Liriano</h1>
+          <p class="text-xs text-emerald-400 font-mono">Paul OS v2.4 Active</p>
+        </div>
+      </div>
+      <nav class="space-y-1 text-sm font-medium">
+        <button onclick="switchTab('hub')" id="btn-hub" class="nav-btn w-full flex items-center gap-3 px-3 py-2 rounded-lg text-indigo-400 bg-indigo-500/10 border border-indigo-500/20"><i data-lucide="layout-dashboard" class="w-4 h-4"></i><span>Paul's Hub</span></button>
+        <button onclick="switchTab('school')" id="btn-school" class="nav-btn w-full flex items-center gap-3 px-3 py-2 rounded-lg text-slate-400 hover:text-slate-200"><i data-lucide="graduation-cap" class="w-4 h-4"></i><span>School & Terry</span></button>
+        <button onclick="switchTab('outreach')" id="btn-outreach" class="nav-btn w-full flex items-center gap-3 px-3 py-2 rounded-lg text-slate-400 hover:text-slate-200"><i data-lucide="users" class="w-4 h-4"></i><span>Outreach (204)</span></button>
+        <button onclick="switchTab('ledger')" id="btn-ledger" class="nav-btn w-full flex items-center gap-3 px-3 py-2 rounded-lg text-slate-400 hover:text-slate-200"><i data-lucide="cpu" class="w-4 h-4"></i><span>Ledger Lab Quant</span></button>
+        <button onclick="switchTab('treasury')" id="btn-treasury" class="nav-btn w-full flex items-center gap-3 px-3 py-2 rounded-lg text-slate-400 hover:text-slate-200"><i data-lucide="wallet" class="w-4 h-4"></i><span>Personal Treasury</span></button>
+      </nav>
+    </div>
+    <div class="p-3 bg-dark-950 rounded-lg border border-slate-800 text-xs font-mono text-slate-400">
+      <div>Pytest: <span class="text-emerald-400">211 Passing</span></div>
+      <div>Stage: <span class="text-indigo-400">Stage 1 Assisted</span></div>
+    </div>
+  </aside>
+
+  <main class="flex-1 overflow-y-auto p-8 h-screen">
+    <section id="tab-hub" class="space-y-6">
+      <div class="flex justify-between items-center">
+        <div>
+          <h2 class="text-2xl font-bold text-white">Paul's Command Center</h2>
+          <p class="text-xs text-slate-400">Real-time status, risk metrics, and active focus.</p>
+        </div>
+        <span class="px-3 py-1 bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs rounded-full font-mono">Stage 1 Assisted Active</span>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+        <div class="bg-dark-900 border border-slate-800 p-4 rounded-xl">
+          <div class="text-[11px] text-slate-400 uppercase font-mono">Liquid Net Worth</div>
+          <div class="text-2xl font-bold text-white font-mono mt-1">$9,647.26</div>
+          <div class="text-xs text-emerald-400 font-mono mt-1">$0.00 Total Debt</div>
+        </div>
+        <div class="bg-dark-900 border border-slate-800 p-4 rounded-xl">
+          <div class="text-[11px] text-slate-400 uppercase font-mono">SPY 40w Regime</div>
+          <div class="text-2xl font-bold text-emerald-400 font-mono mt-1">BULLISH</div>
+          <div class="text-xs text-slate-400 font-mono mt-1">SPY > 40w SMA</div>
+        </div>
+        <div class="bg-dark-900 border border-slate-800 p-4 rounded-xl">
+          <div class="text-[11px] text-slate-400 uppercase font-mono">Academic Target</div>
+          <div class="text-2xl font-bold text-indigo-400 font-mono mt-1">3.60+ GPA</div>
+          <div class="text-xs text-slate-400 font-mono mt-1">Gordon ➔ Terry RMI</div>
+        </div>
+        <div class="bg-dark-900 border border-slate-800 p-4 rounded-xl">
+          <div class="text-[11px] text-slate-400 uppercase font-mono">Directory Pipeline</div>
+          <div class="text-2xl font-bold text-amber-400 font-mono mt-1">204 Contacts</div>
+          <div class="text-xs text-slate-400 font-mono mt-1">Wave 1 Outgoing Ready</div>
+        </div>
+      </div>
+      <div class="bg-dark-900 border border-slate-800 rounded-xl p-5 space-y-3">
+        <h3 class="font-semibold text-white text-sm">Urgent Priorities</h3>
+        <ul class="space-y-2 text-xs">
+          <li class="p-3 bg-dark-950 rounded-lg border border-slate-800 flex justify-between items-center">
+            <span><strong>FIRE 1000 Hero's Journey Essay</strong> (Gordon State Final Project)</span>
+            <span class="text-red-400 font-mono font-bold">Due Dec 2 @ 11:59 PM</span>
+          </li>
+          <li class="p-3 bg-dark-950 rounded-lg border border-slate-800 flex justify-between items-center">
+            <span><strong>SoFi Treasury Arbitrage</strong> (Transfer $3,500 checking to SoFi HYSA)</span>
+            <span class="text-emerald-400 font-mono font-bold">4.00% APY (~$140/yr)</span>
+          </li>
+          <li class="p-3 bg-dark-950 rounded-lg border border-slate-800 flex justify-between items-center">
+            <span><strong>Spencer Educational Foundation Scholarship</strong> ($5,000 application)</span>
+            <span class="text-amber-400 font-mono font-bold">Due Jan 15, 2027</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="tab-school" class="space-y-6 hidden">
+      <div class="flex justify-between items-center">
+        <h2 class="text-2xl font-bold text-white">School & Terry RMI Roadmap</h2>
+        <a href="https://claude.ai/artifact/TqCUX2cfC6DLSZtGsXcSNT" target="_blank" class="px-3 py-1.5 bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold rounded-lg">Open Terry Game Plan</a>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-5 gap-3">
+        <div class="p-3 bg-dark-900 border border-slate-800 rounded-lg"><span class="text-xs font-mono text-indigo-400 font-bold">ARTS 1100</span><p class="text-xs mt-1">Art Appreciation</p></div>
+        <div class="p-3 bg-dark-900 border border-red-500/40 rounded-lg bg-red-500/5"><span class="text-xs font-mono text-red-400 font-bold">FIRE 1000</span><p class="text-xs mt-1">Hero Essay (Dec 2)</p></div>
+        <div class="p-3 bg-dark-900 border border-slate-800 rounded-lg"><span class="text-xs font-mono text-indigo-400 font-bold">BUSA 2105</span><p class="text-xs mt-1">Business Comm</p></div>
+        <div class="p-3 bg-dark-900 border border-slate-800 rounded-lg"><span class="text-xs font-mono text-indigo-400 font-bold">PHED 1010</span><p class="text-xs mt-1">Fitness for Life</p></div>
+        <div class="p-3 bg-dark-900 border border-slate-800 rounded-lg"><span class="text-xs font-mono text-indigo-400 font-bold">POLS 1101</span><p class="text-xs mt-1">American Govt</p></div>
+      </div>
+    </section>
+
+    <section id="tab-outreach" class="space-y-6 hidden">
+      <h2 class="text-2xl font-bold text-white">Executive Outreach Pipeline</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="bg-dark-900 border border-slate-800 rounded-xl p-4 space-y-2">
+          <div class="flex justify-between items-center"><span class="text-xs font-bold text-indigo-400 font-mono">Darian Pieper (Larry Cox CPA)</span></div>
+          <p class="text-xs text-slate-300">Hook: Nucor production bonus post, sales-to-CPA career progression.</p>
+        </div>
+        <div class="bg-dark-900 border border-slate-800 rounded-xl p-4 space-y-2">
+          <div class="flex justify-between items-center"><span class="text-xs font-bold text-indigo-400 font-mono">Michael Aroz (Loss Control & Risk)</span></div>
+          <p class="text-xs text-slate-300">Hook: Carrier loss control consulting, underwriting entry path.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-ledger" class="space-y-6 hidden">
+      <h2 class="text-2xl font-bold text-white">Ledger Lab Quant Risk & Models</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="p-4 bg-dark-900 border border-slate-800 rounded-xl"><div class="text-xs text-slate-400 uppercase font-mono">Strategy</div><div class="text-lg font-bold text-indigo-400 mt-1">SPY 40w Trend Filter</div></div>
+        <div class="p-4 bg-dark-900 border border-slate-800 rounded-xl"><div class="text-xs text-slate-400 uppercase font-mono">Live Execution</div><div class="text-lg font-bold text-white mt-1">1 Whole Share SCHB</div></div>
+        <div class="p-4 bg-dark-900 border border-slate-800 rounded-xl"><div class="text-xs text-slate-400 uppercase font-mono">Fat-Finger Collar</div><div class="text-lg font-bold text-emerald-400 mt-1">3% Limit at Ask</div></div>
+      </div>
+    </section>
+
+    <section id="tab-treasury" class="space-y-6 hidden">
+      <h2 class="text-2xl font-bold text-white">Personal Treasury Matrix</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="p-4 bg-dark-900 border border-slate-800 rounded-xl"><div class="text-xs text-slate-400 font-mono">SoFi HYSA Yield</div><div class="text-xl font-bold text-emerald-400 mt-1">+$140.00 / yr</div><div class="text-xs text-slate-400 mt-1">Transfer $3.5k from checking</div></div>
+        <div class="p-4 bg-dark-900 border border-slate-800 rounded-xl"><div class="text-xs text-slate-400 font-mono">BofA Cash Rewards</div><div class="text-xl font-bold text-indigo-400 mt-1">$42.56 Cash</div><div class="text-xs text-slate-400 mt-1">Ready to redeem to balance</div></div>
+        <div class="p-4 bg-dark-900 border border-slate-800 rounded-xl"><div class="text-xs text-slate-400 font-mono">Roth IRA 2026</div><div class="text-xl font-bold text-white mt-1">80/20 Index Sleeve</div><div class="text-xs text-slate-400 mt-1">FXAIX / FZILX</div></div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    lucide.createIcons();
+    function switchTab(id) {
+      ['hub', 'school', 'outreach', 'ledger', 'treasury'].forEach(t => {
+        document.getElementById('tab-' + t).classList.add('hidden');
+        document.getElementById('btn-' + t).className = "nav-btn w-full flex items-center gap-3 px-3 py-2 rounded-lg text-slate-400 hover:text-slate-200";
+      });
+      document.getElementById('tab-' + id).classList.remove('hidden');
+      document.getElementById('btn-' + id).className = "nav-btn w-full flex items-center gap-3 px-3 py-2 rounded-lg text-indigo-400 bg-indigo-500/10 border border-indigo-500/20";
+      lucide.createIcons();
+    }
+  </script>
+</body>
+</html>
