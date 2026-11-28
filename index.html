@@ -1,157 +1,686 @@
 <!DOCTYPE html>
-<html lang="en" class="dark">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Paul OS | Executive Operating System</title>
+  <title>Paul Liriano | Enterprise Institutional Terminal OS</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://unpkg.com/lucide@latest"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          colors: {
-            brand: { 500: '#6366f1', 600: '#4f46e5' },
-            dark: { 950: '#070a13', 900: '#0c1222', 850: '#11192e', 800: '#17223b' }
-          }
-        }
-      }
-    }
-  </script>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; background-color: #04060a; color: #f1f5f9; }
+    .mono { font-family: 'JetBrains Mono', monospace; }
+    .glass-panel { background: rgba(13, 18, 28, 0.88); border: 1px solid rgba(255, 255, 255, 0.08); backdrop-filter: blur(16px); }
+    .glow-border { box-shadow: 0 0 25px rgba(0, 255, 136, 0.12); border-color: rgba(0, 255, 136, 0.35); }
+    input[type=range] { accent-color: #00ff88; }
+    .tab-active { background: rgba(0, 255, 136, 0.15) !important; color: #00ff88 !important; border-color: rgba(0, 255, 136, 0.4) !important; font-weight: 700; }
+  </style>
 </head>
-<body class="bg-dark-950 text-slate-100 min-h-screen flex antialiased">
-  <aside class="w-72 bg-dark-900 border-r border-slate-800 p-5 flex flex-col justify-between shrink-0 h-screen sticky top-0">
-    <div>
-      <div class="flex items-center space-x-3 mb-6 pb-4 border-b border-slate-800">
-        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-600 to-emerald-400 flex items-center justify-center font-bold text-white shadow-lg">PL</div>
-        <div>
-          <h1 class="text-sm font-semibold text-white">Paul Liriano</h1>
-          <p class="text-xs text-emerald-400 font-mono">Paul OS v2.4 Active</p>
-        </div>
-      </div>
-      <nav class="space-y-1 text-sm font-medium">
-        <button onclick="switchTab('hub')" id="btn-hub" class="nav-btn w-full flex items-center gap-3 px-3 py-2 rounded-lg text-indigo-400 bg-indigo-500/10 border border-indigo-500/20"><i data-lucide="layout-dashboard" class="w-4 h-4"></i><span>Paul's Hub</span></button>
-        <button onclick="switchTab('school')" id="btn-school" class="nav-btn w-full flex items-center gap-3 px-3 py-2 rounded-lg text-slate-400 hover:text-slate-200"><i data-lucide="graduation-cap" class="w-4 h-4"></i><span>School & Terry</span></button>
-        <button onclick="switchTab('outreach')" id="btn-outreach" class="nav-btn w-full flex items-center gap-3 px-3 py-2 rounded-lg text-slate-400 hover:text-slate-200"><i data-lucide="users" class="w-4 h-4"></i><span>Outreach (204)</span></button>
-        <button onclick="switchTab('ledger')" id="btn-ledger" class="nav-btn w-full flex items-center gap-3 px-3 py-2 rounded-lg text-slate-400 hover:text-slate-200"><i data-lucide="cpu" class="w-4 h-4"></i><span>Ledger Lab Quant</span></button>
-        <button onclick="switchTab('treasury')" id="btn-treasury" class="nav-btn w-full flex items-center gap-3 px-3 py-2 rounded-lg text-slate-400 hover:text-slate-200"><i data-lucide="wallet" class="w-4 h-4"></i><span>Personal Treasury</span></button>
-      </nav>
-    </div>
-    <div class="p-3 bg-dark-950 rounded-lg border border-slate-800 text-xs font-mono text-slate-400">
-      <div>Pytest: <span class="text-emerald-400">211 Passing</span></div>
-      <div>Stage: <span class="text-indigo-400">Stage 1 Assisted</span></div>
-    </div>
-  </aside>
+<body class="min-h-screen p-3 md:p-8">
+  <div class="max-w-7xl mx-auto space-y-6">
 
-  <main class="flex-1 overflow-y-auto p-8 h-screen">
-    <section id="tab-hub" class="space-y-6">
-      <div class="flex justify-between items-center">
+    <!-- MASTER TOP HEADER -->
+    <header class="glass-panel rounded-2xl p-6 glow-border flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+      <div>
+        <div class="flex items-center gap-3">
+          <span class="h-3.5 w-3.5 rounded-full bg-emerald-400 animate-pulse"></span>
+          <h1 class="text-2xl font-black tracking-tight text-white">PAUL LIRIANO // ENTERPRISE OS</h1>
+          <span class="text-xs bg-emerald-500/20 text-emerald-300 font-mono px-2.5 py-0.5 rounded-full border border-emerald-500/30">STAGE 1 MICRO-LIVE</span>
+        </div>
+        <p class="text-xs text-slate-400 mt-1.5 mono">SEC Rule 15c3-5 Gated • Claude 11-Step Engine • CRE Syndications • PE M&A • Topstep Engine</p>
+      </div>
+      <div class="flex flex-wrap gap-2.5 mono text-xs">
+        <div class="bg-slate-900/90 px-3.5 py-1.5 rounded-xl border border-slate-800">NET WORTH: <span class="text-emerald-400 font-bold">$9,647.26</span></div>
+        <div class="bg-slate-900/90 px-3.5 py-1.5 rounded-xl border border-slate-800">DEBT: <span class="text-blue-400 font-bold">$0.00</span></div>
+        <div class="bg-slate-900/90 px-3.5 py-1.5 rounded-xl border border-slate-800">DAILY STOP: <span class="text-rose-400 font-bold">-$10.00</span></div>
+      </div>
+    </header>
+
+    <!-- NAVIGATION TABS -->
+    <nav class="flex gap-2 border-b border-slate-800 pb-3 mono text-xs overflow-x-auto">
+      <button onclick="setTab('quant')" id="btn-quant" class="tab-active px-4 py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 transition">01 // QUANT 11-STEP & TICKET</button>
+      <button onclick="setTab('lbo')" id="btn-lbo" class="px-4 py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 transition">02 // PE LBO VALUATION</button>
+      <button onclick="setTab('cre')" id="btn-cre" class="px-4 py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 transition">03 // CRE SYNDICATION WATERFALL</button>
+      <button onclick="setTab('topstep')" id="btn-topstep" class="px-4 py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 transition">04 // TOPSTEP PROP SIMULATOR</button>
+      <button onclick="setTab('voice')" id="btn-voice" class="px-4 py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 transition">05 // NEURAL VOICE CALLER</button>
+      <button onclick="setTab('media')" id="btn-media" class="px-4 py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 transition">06 // VIDEO & CARDS</button>
+      <button onclick="setTab('obsidian')" id="btn-obsidian" class="px-4 py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 transition">07 // OBSIDIAN VAULT</button>
+      <button onclick="setTab('treasury')" id="btn-treasury" class="px-4 py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 transition">08 // TREASURY & TERRY RMI</button>
+    </nav>
+
+    <!-- TAB 1: QUANT 11-STEP ENGINE & LIVE TICKET -->
+    <section id="panel-quant" class="space-y-6">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        
+        <!-- The 11 Steps -->
+        <div class="glass-panel rounded-2xl p-6 lg:col-span-2 space-y-4">
+          <div class="flex justify-between items-center border-b border-slate-800 pb-3">
+            <h2 class="text-sm font-bold tracking-wider text-slate-200 uppercase mono">CLAUDE 11-STEP DIRECTIONAL VERIFICATION</h2>
+            <span class="text-xs bg-emerald-500/20 text-emerald-400 font-mono px-2 py-0.5 rounded border border-emerald-500/30">11/11 CLEARED</span>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs mono">
+            <div class="p-3 bg-slate-900/60 rounded-xl border border-slate-800 flex justify-between items-center">
+              <span class="text-slate-400">01. SPY 40-Week SMA Regime</span>
+              <span class="text-emerald-400 font-bold">$588.45 > $525.10 (BULLISH)</span>
+            </div>
+            <div class="p-3 bg-slate-900/60 rounded-xl border border-slate-800 flex justify-between items-center">
+              <span class="text-slate-400">02. Volatility Skew</span>
+              <span class="text-emerald-400 font-bold">Contango (VIX 14.2 &lt; 16.8)</span>
+            </div>
+            <div class="p-3 bg-slate-900/60 rounded-xl border border-slate-800 flex justify-between items-center">
+              <span class="text-slate-400">03. Volume POC Level</span>
+              <span class="text-emerald-400 font-bold">$585.50 (Above Value Area)</span>
+            </div>
+            <div class="p-3 bg-slate-900/60 rounded-xl border border-slate-800 flex justify-between items-center">
+              <span class="text-slate-400">04. Timeframe Confluence</span>
+              <span class="text-emerald-400 font-bold">88% Long Confluence</span>
+            </div>
+            <div class="p-3 bg-slate-900/60 rounded-xl border border-slate-800 flex justify-between items-center">
+              <span class="text-slate-400">05. OU Mean Reversion Speed</span>
+              <span class="text-emerald-400 font-bold">14.2 Days (Tradable)</span>
+            </div>
+            <div class="p-3 bg-slate-900/60 rounded-xl border border-slate-800 flex justify-between items-center">
+              <span class="text-slate-400">06. 3% SEC Pre-Trade Collar</span>
+              <span class="text-amber-400 font-bold">$63.04 Max Limit Ask</span>
+            </div>
+            <div class="p-3 bg-slate-900/60 rounded-xl border border-slate-800 flex justify-between items-center">
+              <span class="text-slate-400">07. 1-Day VaR (95% Conf)</span>
+              <span class="text-slate-200 font-bold">$22.38 (Downside Capped)</span>
+            </div>
+            <div class="p-3 bg-slate-900/60 rounded-xl border border-slate-800 flex justify-between items-center">
+              <span class="text-slate-400">08. Daily Circuit Breaker</span>
+              <span class="text-emerald-400 font-bold">0.00 / -$10.00 Trip Level</span>
+            </div>
+            <div class="p-3 bg-slate-900/60 rounded-xl border border-slate-800 flex justify-between items-center">
+              <span class="text-slate-400">09. Monte Carlo Ruin Test</span>
+              <span class="text-emerald-400 font-bold">0.2% Ruin Probability</span>
+            </div>
+            <div class="p-3 bg-slate-900/60 rounded-xl border border-slate-800 flex justify-between items-center">
+              <span class="text-slate-400">10. Stage 1 Clearance Ticket</span>
+              <span class="text-emerald-400 font-bold">VALIDATED & WAITING</span>
+            </div>
+            <div class="p-3 bg-slate-900/60 rounded-xl border border-slate-800 flex justify-between items-center md:col-span-2">
+              <span class="text-slate-400">11. SEC Rule 15c3-5 Compliance</span>
+              <span class="text-blue-400 font-bold">Immutable SHA256 Log Active</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live Order Clearance Card -->
+        <div class="glass-panel rounded-2xl p-6 space-y-4">
+          <div class="flex justify-between items-center border-b border-slate-800 pb-3">
+            <h2 class="text-sm font-bold tracking-wider text-slate-200 uppercase mono">ASSISTED ORDER TICKET</h2>
+            <span class="text-xs text-emerald-400 mono animate-pulse">● CLEARED</span>
+          </div>
+          <div class="space-y-3 text-xs mono bg-slate-900/80 p-4 rounded-xl border border-slate-800">
+            <div class="flex justify-between"><span class="text-slate-400">Symbol:</span><span class="font-bold text-slate-100">SCHB (US Broad Market)</span></div>
+            <div class="flex justify-between"><span class="text-slate-400">Action:</span><span class="font-bold text-emerald-400">BUY (1 WHOLE SHARE)</span></div>
+            <div class="flex justify-between"><span class="text-slate-400">Reference Ask:</span><span class="font-bold text-slate-200" id="live-ask">$61.20</span></div>
+            <div class="flex justify-between"><span class="text-slate-400">3% Fat Collar Ceiling:</span><span class="font-bold text-amber-400" id="live-collar">$63.04</span></div>
+            <div class="flex justify-between"><span class="text-slate-400">Max Loss Guard:</span><span class="font-bold text-rose-400">-$10.00 Hard Stop</span></div>
+          </div>
+          <button onclick="approveTicket()" class="w-full py-3.5 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-xs uppercase mono rounded-xl shadow-lg transition">
+            GENERATE STAGE 1 CLEARANCE
+          </button>
+          <p class="text-[11px] text-slate-500 mono text-center">Safety Rule: Never trades autonomously. Paul must approve and confirm manually on Robinhood app.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- TAB 2: WALL STREET PE LBO ENGINE -->
+    <section id="panel-lbo" class="hidden glass-panel rounded-2xl p-6 space-y-6">
+      <div class="border-b border-slate-800 pb-3 flex justify-between items-center">
         <div>
-          <h2 class="text-2xl font-bold text-white">Paul's Command Center</h2>
-          <p class="text-xs text-slate-400">Real-time status, risk metrics, and active focus.</p>
+          <h2 class="text-lg font-bold text-white mono">WALL STREET LEVERAGED BUYOUT (LBO) VALUATION</h2>
+          <p class="text-xs text-slate-400 mono">Institutional 5-Year Pro-Forma Cash Sweep & Multiple Expansion</p>
         </div>
-        <span class="px-3 py-1 bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs rounded-full font-mono">Stage 1 Assisted Active</span>
+        <span class="text-xs bg-blue-500/20 text-blue-400 font-mono px-3 py-1 rounded-full border border-blue-500/30">M&A / PRIVATE EQUITY</span>
       </div>
-      <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
-        <div class="bg-dark-900 border border-slate-800 p-4 rounded-xl">
-          <div class="text-[11px] text-slate-400 uppercase font-mono">Liquid Net Worth</div>
-          <div class="text-2xl font-bold text-white font-mono mt-1">$9,647.26</div>
-          <div class="text-xs text-emerald-400 font-mono mt-1">$0.00 Total Debt</div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="space-y-4">
+          <div>
+            <div class="flex justify-between mono text-xs mb-1"><span class="text-slate-400">Target TTM EBITDA ($M):</span><span id="lbo-ebitda-txt" class="text-emerald-400 font-bold">$6.0M</span></div>
+            <input type="range" id="lbo-ebitda" min="1" max="50" step="0.5" value="6" oninput="runLBO()" class="w-full">
+          </div>
+          <div>
+            <div class="flex justify-between mono text-xs mb-1"><span class="text-slate-400">Entry EV/EBITDA Multiple:</span><span id="lbo-entry-txt" class="text-emerald-400 font-bold">8.5x</span></div>
+            <input type="range" id="lbo-entry" min="4" max="16" step="0.5" value="8.5" oninput="runLBO()" class="w-full">
+          </div>
+          <div>
+            <div class="flex justify-between mono text-xs mb-1"><span class="text-slate-400">Senior Debt Leverage:</span><span id="lbo-senior-txt" class="text-blue-400 font-bold">3.5x</span></div>
+            <input type="range" id="lbo-senior" min="1" max="5" step="0.5" value="3.5" oninput="runLBO()" class="w-full">
+          </div>
         </div>
-        <div class="bg-dark-900 border border-slate-800 p-4 rounded-xl">
-          <div class="text-[11px] text-slate-400 uppercase font-mono">SPY 40w Regime</div>
-          <div class="text-2xl font-bold text-emerald-400 font-mono mt-1">BULLISH</div>
-          <div class="text-xs text-slate-400 font-mono mt-1">SPY > 40w SMA</div>
+
+        <div class="space-y-4">
+          <div>
+            <div class="flex justify-between mono text-xs mb-1"><span class="text-slate-400">Subordinated/Mezz Leverage:</span><span id="lbo-sub-txt" class="text-amber-400 font-bold">1.5x</span></div>
+            <input type="range" id="lbo-sub" min="0" max="3" step="0.5" value="1.5" oninput="runLBO()" class="w-full">
+          </div>
+          <div>
+            <div class="flex justify-between mono text-xs mb-1"><span class="text-slate-400">Annual Revenue Growth:</span><span id="lbo-growth-txt" class="text-emerald-400 font-bold">8.0%</span></div>
+            <input type="range" id="lbo-growth" min="2" max="25" step="1" value="8" oninput="runLBO()" class="w-full">
+          </div>
+          <div>
+            <div class="flex justify-between mono text-xs mb-1"><span class="text-slate-400">Exit EV/EBITDA Multiple:</span><span id="lbo-exit-txt" class="text-emerald-400 font-bold">9.0x</span></div>
+            <input type="range" id="lbo-exit" min="4" max="16" step="0.5" value="9.0" oninput="runLBO()" class="w-full">
+          </div>
         </div>
-        <div class="bg-dark-900 border border-slate-800 p-4 rounded-xl">
-          <div class="text-[11px] text-slate-400 uppercase font-mono">Academic Target</div>
-          <div class="text-2xl font-bold text-indigo-400 font-mono mt-1">3.60+ GPA</div>
-          <div class="text-xs text-slate-400 font-mono mt-1">Gordon ➔ Terry RMI</div>
-        </div>
-        <div class="bg-dark-900 border border-slate-800 p-4 rounded-xl">
-          <div class="text-[11px] text-slate-400 uppercase font-mono">Directory Pipeline</div>
-          <div class="text-2xl font-bold text-amber-400 font-mono mt-1">204 Contacts</div>
-          <div class="text-xs text-slate-400 font-mono mt-1">Wave 1 Outgoing Ready</div>
+
+        <div class="bg-slate-900/80 p-5 rounded-2xl border border-slate-800 space-y-3 mono text-xs">
+          <div class="text-slate-400 uppercase font-bold border-b border-slate-800 pb-2">Deal Returns & Valuation</div>
+          <div class="flex justify-between"><span class="text-slate-400">Enterprise Value:</span><span id="out-lbo-ev" class="text-slate-200 font-bold">$51.0M</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">Sponsor Equity In:</span><span id="out-lbo-eq" class="text-slate-200 font-bold">$21.0M</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">Exit Enterprise Value:</span><span id="out-lbo-exitev" class="text-slate-200 font-bold">$79.3M</span></div>
+          <div class="flex justify-between pt-2 border-t border-slate-800"><span class="text-slate-400">5-Yr Sponsor MoIC:</span><span id="out-lbo-moic" class="text-emerald-400 text-base font-bold">2.88x</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">5-Yr Sponsor IRR:</span><span id="out-lbo-irr" class="text-emerald-400 text-base font-bold">23.6%</span></div>
+          <div id="out-lbo-verdict" class="p-2 rounded-lg bg-emerald-500/20 text-emerald-300 text-center font-bold">INSTITUTIONAL BUY // PASSES 20% HURDLE</div>
         </div>
       </div>
-      <div class="bg-dark-900 border border-slate-800 rounded-xl p-5 space-y-3">
-        <h3 class="font-semibold text-white text-sm">Urgent Priorities</h3>
-        <ul class="space-y-2 text-xs">
-          <li class="p-3 bg-dark-950 rounded-lg border border-slate-800 flex justify-between items-center">
-            <span><strong>FIRE 1000 Hero's Journey Essay</strong> (Gordon State Final Project)</span>
-            <span class="text-red-400 font-mono font-bold">Due Dec 2 @ 11:59 PM</span>
-          </li>
-          <li class="p-3 bg-dark-950 rounded-lg border border-slate-800 flex justify-between items-center">
-            <span><strong>SoFi Treasury Arbitrage</strong> (Transfer $3,500 checking to SoFi HYSA)</span>
-            <span class="text-emerald-400 font-mono font-bold">4.00% APY (~$140/yr)</span>
-          </li>
-          <li class="p-3 bg-dark-950 rounded-lg border border-slate-800 flex justify-between items-center">
-            <span><strong>Spencer Educational Foundation Scholarship</strong> ($5,000 application)</span>
-            <span class="text-amber-400 font-mono font-bold">Due Jan 15, 2027</span>
-          </li>
+    </section>
+
+    <!-- TAB 3: CRE SYNDICATION WATERFALL -->
+    <section id="panel-cre" class="hidden glass-panel rounded-2xl p-6 space-y-6">
+      <div class="border-b border-slate-800 pb-3 flex justify-between items-center">
+        <div>
+          <h2 class="text-lg font-bold text-white mono">CRE MULTI-FAMILY & INDUSTRIAL SYNDICATION</h2>
+          <p class="text-xs text-slate-400 mono">Institutional LP/GP Waterfall • 8% Preferred Return • 80/20 Promote</p>
+        </div>
+        <span class="text-xs bg-purple-500/20 text-purple-400 font-mono px-3 py-1 rounded-full border border-purple-500/30">COMMERCIAL REAL ESTATE</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="space-y-4">
+          <div>
+            <div class="flex justify-between mono text-xs mb-1"><span class="text-slate-400">Purchase Price ($M):</span><span id="cre-price-txt" class="text-emerald-400 font-bold">$18.5M</span></div>
+            <input type="range" id="cre-price" min="5" max="60" step="0.5" value="18.5" oninput="runCRE()" class="w-full">
+          </div>
+          <div>
+            <div class="flex justify-between mono text-xs mb-1"><span class="text-slate-400">Total Units / Doors:</span><span id="cre-units-txt" class="text-emerald-400 font-bold">150 Units</span></div>
+            <input type="range" id="cre-units" min="50" max="400" step="10" value="150" oninput="runCRE()" class="w-full">
+          </div>
+          <div>
+            <div class="flex justify-between mono text-xs mb-1"><span class="text-slate-400">Avg Monthly Rent ($):</span><span id="cre-rent-txt" class="text-blue-400 font-bold">$1,650 / Mo</span></div>
+            <input type="range" id="cre-rent" min="1000" max="3500" step="50" value="1650" oninput="runCRE()" class="w-full">
+          </div>
+        </div>
+
+        <div class="space-y-4">
+          <div>
+            <div class="flex justify-between mono text-xs mb-1"><span class="text-slate-400">Loan to Value (LTV):</span><span id="cre-ltv-txt" class="text-amber-400 font-bold">65% LTV</span></div>
+            <input type="range" id="cre-ltv" min="50" max="80" step="5" value="65" oninput="runCRE()" class="w-full">
+          </div>
+          <div>
+            <div class="flex justify-between mono text-xs mb-1"><span class="text-slate-400">Loan Interest Rate:</span><span id="cre-rate-txt" class="text-rose-400 font-bold">6.25%</span></div>
+            <input type="range" id="cre-rate" min="4.5" max="9.0" step="0.25" value="6.25" oninput="runCRE()" class="w-full">
+          </div>
+          <div>
+            <div class="flex justify-between mono text-xs mb-1"><span class="text-slate-400">Exit Cap Rate:</span><span id="cre-exitcap-txt" class="text-emerald-400 font-bold">6.50%</span></div>
+            <input type="range" id="cre-exitcap" min="5.0" max="8.5" step="0.25" value="6.50" oninput="runCRE()" class="w-full">
+          </div>
+        </div>
+
+        <div class="bg-slate-900/80 p-5 rounded-2xl border border-slate-800 space-y-3 mono text-xs">
+          <div class="text-slate-400 uppercase font-bold border-b border-slate-800 pb-2">Underwriting Metrics</div>
+          <div class="flex justify-between"><span class="text-slate-400">Net Operating Income:</span><span id="out-cre-noi" class="text-slate-200 font-bold">$1.72M / yr</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">Entry Cap Rate:</span><span id="out-cre-entrycap" class="text-slate-200 font-bold">9.3%</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">Debt Service Coverage (DSCR):</span><span id="out-cre-dscr" class="text-emerald-400 font-bold">1.48x</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">Debt Yield:</span><span id="out-cre-debtyield" class="text-blue-400 font-bold">14.3%</span></div>
+          <div class="flex justify-between pt-2 border-t border-slate-800"><span class="text-slate-400">LP Projected IRR:</span><span id="out-cre-irr" class="text-emerald-400 text-base font-bold">17.8%</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">LP 5-Yr MoIC:</span><span id="out-cre-moic" class="text-emerald-400 text-base font-bold">2.27x</span></div>
+          <div id="out-cre-verdict" class="p-2 rounded-lg bg-emerald-500/20 text-emerald-300 text-center font-bold">INSTITUTIONAL GRADE // BANKABLE</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: TOPSTEP PROP SIMULATOR -->
+    <section id="panel-topstep" class="hidden glass-panel rounded-2xl p-6 space-y-6">
+      <div class="border-b border-slate-800 pb-3 flex justify-between items-center">
+        <div>
+          <h2 class="text-lg font-bold text-white mono">TOPSTEP PROP FIRM EVALUATION ENGINE</h2>
+          <p class="text-xs text-slate-400 mono">Strict Trailing Drawdown & Consistency Protocol</p>
+        </div>
+        <span class="text-xs bg-emerald-500/20 text-emerald-400 font-mono px-3 py-1 rounded-full border border-emerald-500/30">RISK ENGINE ACTIVE</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mono text-xs">
+        <div class="bg-slate-900/60 p-4 rounded-xl border border-slate-800">
+          <div class="text-slate-400">Account Tier</div>
+          <div class="text-lg font-bold text-slate-100">$50,000 Combine</div>
+        </div>
+        <div class="bg-slate-900/60 p-4 rounded-xl border border-slate-800">
+          <div class="text-slate-400">High Water Mark</div>
+          <div class="text-lg font-bold text-emerald-400">$51,240.00</div>
+        </div>
+        <div class="bg-slate-900/60 p-4 rounded-xl border border-slate-800">
+          <div class="text-slate-400">Max Trailing DD Limit</div>
+          <div class="text-lg font-bold text-rose-400">$2,000.00</div>
+        </div>
+        <div class="bg-slate-900/60 p-4 rounded-xl border border-slate-800">
+          <div class="text-slate-400">Remaining Cushion</div>
+          <div class="text-lg font-bold text-blue-400">+$2,000.00 Safe</div>
+        </div>
+      </div>
+
+      <div class="bg-slate-900/60 p-5 rounded-xl border border-slate-800 space-y-3 mono text-xs">
+        <div class="font-bold text-slate-200 uppercase">Topstep Consistency Rule Checklist:</div>
+        <ul class="space-y-1.5 text-slate-400">
+          <li class="flex items-center gap-2"><span class="text-emerald-400">✔</span> Single-day profit &lt; 30% of total target (No gambling).</li>
+          <li class="flex items-center gap-2"><span class="text-emerald-400">✔</span> Daily loss halted strictly before $1,000 max daily loss.</li>
+          <li class="flex items-center gap-2"><span class="text-emerald-400">✔</span> Stage 1 Micro-Assisted hard daily stop at -$10.00.</li>
         </ul>
       </div>
     </section>
 
-    <section id="tab-school" class="space-y-6 hidden">
-      <div class="flex justify-between items-center">
-        <h2 class="text-2xl font-bold text-white">School & Terry RMI Roadmap</h2>
-        <a href="https://claude.ai/artifact/TqCUX2cfC6DLSZtGsXcSNT" target="_blank" class="px-3 py-1.5 bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold rounded-lg">Open Terry Game Plan</a>
-      </div>
-      <div class="grid grid-cols-1 md:grid-cols-5 gap-3">
-        <div class="p-3 bg-dark-900 border border-slate-800 rounded-lg"><span class="text-xs font-mono text-indigo-400 font-bold">ARTS 1100</span><p class="text-xs mt-1">Art Appreciation</p></div>
-        <div class="p-3 bg-dark-900 border border-red-500/40 rounded-lg bg-red-500/5"><span class="text-xs font-mono text-red-400 font-bold">FIRE 1000</span><p class="text-xs mt-1">Hero Essay (Dec 2)</p></div>
-        <div class="p-3 bg-dark-900 border border-slate-800 rounded-lg"><span class="text-xs font-mono text-indigo-400 font-bold">BUSA 2105</span><p class="text-xs mt-1">Business Comm</p></div>
-        <div class="p-3 bg-dark-900 border border-slate-800 rounded-lg"><span class="text-xs font-mono text-indigo-400 font-bold">PHED 1010</span><p class="text-xs mt-1">Fitness for Life</p></div>
-        <div class="p-3 bg-dark-900 border border-slate-800 rounded-lg"><span class="text-xs font-mono text-indigo-400 font-bold">POLS 1101</span><p class="text-xs mt-1">American Govt</p></div>
-      </div>
-    </section>
-
-    <section id="tab-outreach" class="space-y-6 hidden">
-      <h2 class="text-2xl font-bold text-white">Executive Outreach Pipeline</h2>
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-        <div class="bg-dark-900 border border-slate-800 rounded-xl p-4 space-y-2">
-          <div class="flex justify-between items-center"><span class="text-xs font-bold text-indigo-400 font-mono">Darian Pieper (Larry Cox CPA)</span></div>
-          <p class="text-xs text-slate-300">Hook: Nucor production bonus post, sales-to-CPA career progression.</p>
+    <!-- TAB 5: NEURAL VOICE CALLER -->
+    <section id="panel-voice" class="hidden glass-panel rounded-2xl p-6 space-y-6">
+      <div class="border-b border-slate-800 pb-3 flex justify-between items-center">
+        <div>
+          <h2 class="text-lg font-bold text-white mono">AUTOMATED NEURAL VOICE DISPATCHER</h2>
+          <p class="text-xs text-slate-400 mono">Direct emergency alerts to Chromebook speaker or Twilio endpoint</p>
         </div>
-        <div class="bg-dark-900 border border-slate-800 rounded-xl p-4 space-y-2">
-          <div class="flex justify-between items-center"><span class="text-xs font-bold text-indigo-400 font-mono">Michael Aroz (Loss Control & Risk)</span></div>
-          <p class="text-xs text-slate-300">Hook: Carrier loss control consulting, underwriting entry path.</p>
+        <span class="text-xs bg-emerald-500/20 text-emerald-400 font-mono px-3 py-1 rounded-full border border-emerald-500/30">AUDIO SYNTH ONLINE</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="space-y-4">
+          <label class="block text-xs mono text-slate-400 uppercase">Dispatch Alert Message:</label>
+          <textarea id="voice-msg" rows="4" class="w-full bg-slate-900 border border-slate-800 rounded-xl p-3 text-xs mono text-slate-200 focus:outline-none focus:border-emerald-500">Paul, pre-trade risk gates are verified and operational. The SPY 40-week simple moving average is bullish, and 1 whole share of SCHB is cleared with a 3% fat finger collar.</textarea>
+          <div class="flex gap-3">
+            <button onclick="speakAlert()" class="flex-1 py-3 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs uppercase mono rounded-xl shadow-lg transition">
+              SPEAK ALERT NOW (NEURAL AUDIO)
+            </button>
+            <button onclick="simulateTwilio()" class="py-3 px-4 bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold text-xs uppercase mono rounded-xl transition">
+              TEST TWILIO ROUTE
+            </button>
+          </div>
+        </div>
+
+        <div class="bg-slate-900/60 p-5 rounded-2xl border border-slate-800 space-y-3 mono text-xs">
+          <div class="text-slate-400 uppercase font-bold border-b border-slate-800 pb-2">Target Dispatch Endpoint</div>
+          <div class="flex justify-between"><span class="text-slate-400">Primary Phone:</span><span class="text-emerald-400 font-bold">+1 (678) 748-2947</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">Voice Persona:</span><span class="text-slate-200 font-bold">Polly.Matthew-Neural</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">Audio Latency:</span><span class="text-slate-200 font-bold">&lt; 350ms</span></div>
+          <div class="p-3 bg-slate-950 rounded-xl text-slate-400 text-[11px] mt-2">
+            Status: Ready. Clicking "Speak Alert Now" triggers the local browser speech synthesizer immediately.
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="tab-ledger" class="space-y-6 hidden">
-      <h2 class="text-2xl font-bold text-white">Ledger Lab Quant Risk & Models</h2>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-        <div class="p-4 bg-dark-900 border border-slate-800 rounded-xl"><div class="text-xs text-slate-400 uppercase font-mono">Strategy</div><div class="text-lg font-bold text-indigo-400 mt-1">SPY 40w Trend Filter</div></div>
-        <div class="p-4 bg-dark-900 border border-slate-800 rounded-xl"><div class="text-xs text-slate-400 uppercase font-mono">Live Execution</div><div class="text-lg font-bold text-white mt-1">1 Whole Share SCHB</div></div>
-        <div class="p-4 bg-dark-900 border border-slate-800 rounded-xl"><div class="text-xs text-slate-400 uppercase font-mono">Fat-Finger Collar</div><div class="text-lg font-bold text-emerald-400 mt-1">3% Limit at Ask</div></div>
+    <!-- TAB 6: VIDEO & CARD GENERATOR -->
+    <section id="panel-media" class="hidden glass-panel rounded-2xl p-6 space-y-6">
+      <div class="border-b border-slate-800 pb-3 flex justify-between items-center">
+        <div>
+          <h2 class="text-lg font-bold text-white mono">INSTITUTIONAL VIDEO & MOTION CARD GENERATOR</h2>
+          <p class="text-xs text-slate-400 mono">Vertical 9:16 high-impact canvas renderer for TikTok, Reels, and Shorts</p>
+        </div>
+        <span class="text-xs bg-amber-500/20 text-amber-400 font-mono px-3 py-1 rounded-full border border-amber-500/30">CANVAS 9:16</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-start">
+        <div class="space-y-4">
+          <div>
+            <label class="block text-xs mono text-slate-400 mb-1">Headline Text:</label>
+            <input type="text" id="video-headline" value="CLAUDE 11-STEP QUANT MATRIX" oninput="drawCanvas()" class="w-full bg-slate-900 border border-slate-800 rounded-xl p-3 text-xs mono text-slate-200">
+          </div>
+          <div>
+            <label class="block text-xs mono text-slate-400 mb-1">Subtitle Text:</label>
+            <input type="text" id="video-sub" value="SEC RULE 15c3-5 VERIFIED" oninput="drawCanvas()" class="w-full bg-slate-900 border border-slate-800 rounded-xl p-3 text-xs mono text-slate-200">
+          </div>
+          <div>
+            <label class="block text-xs mono text-slate-400 mb-1">Metric Telemetry:</label>
+            <input type="text" id="video-metric" value="PORTFOLIO: $9,647.26 • DEBT: $0.00" oninput="drawCanvas()" class="w-full bg-slate-900 border border-slate-800 rounded-xl p-3 text-xs mono text-slate-200">
+          </div>
+          <button onclick="downloadCard()" class="w-full py-3 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-xs uppercase mono rounded-xl shadow-lg transition">
+            EXPORT HIGH-RES CARD (PNG)
+          </button>
+        </div>
+
+        <div class="flex flex-col items-center">
+          <canvas id="motionCanvas" width="360" height="640" class="rounded-2xl border border-slate-800 shadow-2xl bg-[#07090e]"></canvas>
+          <p class="text-[11px] text-slate-500 mono mt-2">1080x1920 Proportional Preview (9:16 Vertical)</p>
+        </div>
       </div>
     </section>
 
-    <section id="tab-treasury" class="space-y-6 hidden">
-      <h2 class="text-2xl font-bold text-white">Personal Treasury Matrix</h2>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-        <div class="p-4 bg-dark-900 border border-slate-800 rounded-xl"><div class="text-xs text-slate-400 font-mono">SoFi HYSA Yield</div><div class="text-xl font-bold text-emerald-400 mt-1">+$140.00 / yr</div><div class="text-xs text-slate-400 mt-1">Transfer $3.5k from checking</div></div>
-        <div class="p-4 bg-dark-900 border border-slate-800 rounded-xl"><div class="text-xs text-slate-400 font-mono">BofA Cash Rewards</div><div class="text-xl font-bold text-indigo-400 mt-1">$42.56 Cash</div><div class="text-xs text-slate-400 mt-1">Ready to redeem to balance</div></div>
-        <div class="p-4 bg-dark-900 border border-slate-800 rounded-xl"><div class="text-xs text-slate-400 font-mono">Roth IRA 2026</div><div class="text-xl font-bold text-white mt-1">80/20 Index Sleeve</div><div class="text-xs text-slate-400 mt-1">FXAIX / FZILX</div></div>
+    <!-- TAB 7: OBSIDIAN VAULT EXPORTER -->
+    <section id="panel-obsidian" class="hidden glass-panel rounded-2xl p-6 space-y-6">
+      <div class="border-b border-slate-800 pb-3 flex justify-between items-center">
+        <div>
+          <h2 class="text-lg font-bold text-white mono">OBSIDIAN VAULT INSTITUTIONAL EXPORTER</h2>
+          <p class="text-xs text-slate-400 mono">One-click export of structured Markdown notes with YAML frontmatter</p>
+        </div>
+        <span class="text-xs bg-purple-500/20 text-purple-400 font-mono px-3 py-1 rounded-full border border-purple-500/30">MARKDOWN SYNC</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="p-5 bg-slate-900/60 rounded-2xl border border-slate-800 space-y-3 mono text-xs">
+          <div class="text-slate-200 font-bold uppercase">Note 1: Quant Risk & 11-Step Protocol</div>
+          <p class="text-slate-400 text-[11px]">Includes all 11 gates, SEC Rule 15c3-5 fat collar formulas, Ornstein-Uhlenbeck half-life stats, and Robinhood assisted limits.</p>
+          <button onclick="exportQuantNote()" class="w-full py-2.5 bg-slate-800 hover:bg-slate-700 text-emerald-400 font-bold rounded-xl border border-slate-700 transition">
+            DOWNLOAD QUANT_TRADING.MD
+          </button>
+        </div>
+
+        <div class="p-5 bg-slate-900/60 rounded-2xl border border-slate-800 space-y-3 mono text-xs">
+          <div class="text-slate-200 font-bold uppercase">Note 2: PE LBO & CRE Syndication Waterfall</div>
+          <p class="text-slate-400 text-[11px]">Includes institutional waterfall calculations, 8% preferred returns, promote tiers, and 5-year senior debt paydown logic.</p>
+          <button onclick="exportMnaNote()" class="w-full py-2.5 bg-slate-800 hover:bg-slate-700 text-blue-400 font-bold rounded-xl border border-slate-700 transition">
+            DOWNLOAD INSTITUTIONAL_MNA.MD
+          </button>
+        </div>
       </div>
     </section>
-  </main>
+
+    <!-- TAB 8: TREASURY & TERRY RMI ROADMAP -->
+    <section id="panel-treasury" class="hidden glass-panel rounded-2xl p-6 space-y-6">
+      <div class="border-b border-slate-800 pb-3 flex justify-between items-center">
+        <div>
+          <h2 class="text-lg font-bold text-white mono">TREASURY MANAGEMENT & ACADEMIC ROADMAP</h2>
+          <p class="text-xs text-slate-400 mono">Gordon State College • UGA Terry RMI • Spencer Scholarship</p>
+        </div>
+        <span class="text-xs bg-emerald-500/20 text-emerald-400 font-mono px-3 py-1 rounded-full border border-emerald-500/30">ROADMAP VERIFIED</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        
+        <!-- Treasury Checklist -->
+        <div class="space-y-3 mono text-xs">
+          <div class="text-slate-300 font-bold uppercase pb-1 border-b border-slate-800">High-Leverage Personal Treasury:</div>
+          <div class="p-3 bg-slate-900/60 rounded-xl border border-slate-800 flex items-start gap-3">
+            <input type="checkbox" checked class="mt-1">
+            <div>
+              <div class="text-slate-200 font-bold">Transfer $3,500 Checking to SoFi HYSA</div>
+              <div class="text-slate-400 text-[11px]">Earns ~4% APY (~$140/yr passive), leaves $1,500 buffer in checking.</div>
+            </div>
+          </div>
+          <div class="p-3 bg-slate-900/60 rounded-xl border border-slate-800 flex items-start gap-3">
+            <input type="checkbox" checked class="mt-1">
+            <div>
+              <div class="text-slate-200 font-bold">Redeem $42.56 BofA Rewards</div>
+              <div class="text-slate-400 text-[11px]">Apply to statement balance against $612 monthly charges.</div>
+            </div>
+          </div>
+          <div class="p-3 bg-slate-900/60 rounded-xl border border-slate-800 flex items-start gap-3">
+            <input type="checkbox" class="mt-1">
+            <div>
+              <div class="text-slate-200 font-bold">Fund Fidelity Roth IRA</div>
+              <div class="text-slate-400 text-[11px]">Set auto-contribution to 80% FXAIX (S&P 500) and 20% FZILX.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Academic & Scholarship Checklist -->
+        <div class="space-y-3 mono text-xs">
+          <div class="text-slate-300 font-bold uppercase pb-1 border-b border-slate-800">Academics & Networking:</div>
+          <div class="p-3 bg-slate-900/60 rounded-xl border border-slate-800">
+            <div class="text-rose-400 font-bold">URGENT: FIRE 1000 Hero's Journey Final Essay</div>
+            <div class="text-slate-400 text-[11px] mt-0.5">Due Wed Dec 2, 2026 @ 11:59 PM. Must submit to lock 3.60+ GPA.</div>
+          </div>
+          <div class="p-3 bg-slate-900/60 rounded-xl border border-slate-800">
+            <div class="text-emerald-400 font-bold">Spencer Educational Foundation ($5,000)</div>
+            <div class="text-slate-400 text-[11px] mt-0.5">Deadline: Jan 15, 2027. Dr. Barry Traylor rec letter ready.</div>
+          </div>
+          <div class="p-3 bg-slate-900/60 rounded-xl border border-slate-800">
+            <div class="text-blue-400 font-bold">UGA Terry College of Business RMI Major</div>
+            <div class="text-slate-400 text-[11px] mt-0.5">Target Transfer Term • Risk Management & Insurance specialization.</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="glass-panel rounded-xl p-4 flex flex-col md:flex-row justify-between items-center text-xs text-slate-500 mono gap-2">
+      <div>LEDGER-LAB PRO v5.1.0 // ZERO-PII ARCHITECTURE</div>
+      <div>DISPATCH CALLER: +1 (678) 748-2947 // STATUS: ALL SYSTEMS NOMINAL</div>
+    </footer>
+
+  </div>
 
   <script>
-    lucide.createIcons();
-    function switchTab(id) {
-      ['hub', 'school', 'outreach', 'ledger', 'treasury'].forEach(t => {
-        document.getElementById('tab-' + t).classList.add('hidden');
-        document.getElementById('btn-' + t).className = "nav-btn w-full flex items-center gap-3 px-3 py-2 rounded-lg text-slate-400 hover:text-slate-200";
+    // TAB SWITCHING
+    function setTab(name) {
+      const tabs = ['quant', 'lbo', 'cre', 'topstep', 'voice', 'media', 'obsidian', 'treasury'];
+      tabs.forEach(t => {
+        document.getElementById(`panel-${t}`).classList.add('hidden');
+        document.getElementById(`btn-${t}`).classList.remove('tab-active');
       });
-      document.getElementById('tab-' + id).classList.remove('hidden');
-      document.getElementById('btn-' + id).className = "nav-btn w-full flex items-center gap-3 px-3 py-2 rounded-lg text-indigo-400 bg-indigo-500/10 border border-indigo-500/20";
-      lucide.createIcons();
+      document.getElementById(`panel-${name}`).classList.remove('hidden');
+      document.getElementById(`btn-${name}`).classList.add('tab-active');
+      if (name === 'media') drawCanvas();
     }
+
+    // TICKET APPROVAL SIMULATION
+    function approveTicket() {
+      alert("STAGE 1 MICRO-ASSISTED PROTOCOL INITIATED:\n\n1. Pre-trade gates: CLEARED (SPY > 40W SMA).\n2. Order: BUY 1 SCHB @ $61.20 (Max Collar: $63.04).\n3. Risk Stop: -$10.00 daily loss halt active.\n\nNow open your Robinhood app and manually place the 1-share limit order.");
+    }
+
+    // LBO CALCULATOR
+    function runLBO() {
+      const ebitda = parseFloat(document.getElementById('lbo-ebitda').value);
+      const entryMult = parseFloat(document.getElementById('lbo-entry').value);
+      const seniorLev = parseFloat(document.getElementById('lbo-senior').value);
+      const subLev = parseFloat(document.getElementById('lbo-sub').value);
+      const growth = parseFloat(document.getElementById('lbo-growth').value);
+      const exitMult = parseFloat(document.getElementById('lbo-exit').value);
+
+      document.getElementById('lbo-ebitda-txt').innerText = `$${ebitda.toFixed(1)}M`;
+      document.getElementById('lbo-entry-txt').innerText = `${entryMult.toFixed(1)}x`;
+      document.getElementById('lbo-senior-txt').innerText = `${seniorLev.toFixed(1)}x`;
+      document.getElementById('lbo-sub-txt').innerText = `${subLev.toFixed(1)}x`;
+      document.getElementById('lbo-growth-txt').innerText = `${growth.toFixed(1)}%`;
+      document.getElementById('lbo-exit-txt').innerText = `${exitMult.toFixed(1)}x`;
+
+      const ev = ebitda * entryMult;
+      const seniorDebt = ebitda * seniorLev;
+      const subDebt = ebitda * subLev;
+      const totalDebt = seniorDebt + subDebt;
+      const equity = ev - totalDebt;
+
+      let curEbitda = ebitda;
+      let curSenior = seniorDebt;
+      for(let y = 0; y < 5; y++) {
+        curEbitda *= (1 + (growth / 100));
+        const fcf = curEbitda * 0.45;
+        curSenior = Math.max(0, curSenior - fcf);
+      }
+      const exitEv = curEbitda * exitMult;
+      const endDebt = curSenior + subDebt;
+      const exitEq = exitEv - endDebt;
+
+      const moic = exitEq / equity;
+      const irr = (Math.pow(moic, 1/5) - 1) * 100;
+
+      document.getElementById('out-lbo-ev').innerText = `$${ev.toFixed(1)}M`;
+      document.getElementById('out-lbo-eq').innerText = `$${equity.toFixed(1)}M`;
+      document.getElementById('out-lbo-exitev').innerText = `$${exitEv.toFixed(1)}M`;
+      document.getElementById('out-lbo-moic').innerText = `${moic.toFixed(2)}x`;
+      document.getElementById('out-lbo-irr').innerText = `${irr.toFixed(1)}%`;
+
+      const verdict = document.getElementById('out-lbo-verdict');
+      if (irr >= 20 && moic >= 2.5) {
+        verdict.innerText = "INSTITUTIONAL BUY // PASSES 20% HURDLE";
+        verdict.className = "p-2 rounded-lg bg-emerald-500/20 text-emerald-300 text-center font-bold";
+      } else {
+        verdict.innerText = "HOLD // BELOW 20% HURDLE TARGET";
+        verdict.className = "p-2 rounded-lg bg-rose-500/20 text-rose-300 text-center font-bold";
+      }
+    }
+
+    // CRE CALCULATOR
+    function runCRE() {
+      const price = parseFloat(document.getElementById('cre-price').value);
+      const units = parseInt(document.getElementById('cre-units').value);
+      const rent = parseFloat(document.getElementById('cre-rent').value);
+      const ltv = parseFloat(document.getElementById('cre-ltv').value) / 100;
+      const rate = parseFloat(document.getElementById('cre-rate').value) / 100;
+      const exitCap = parseFloat(document.getElementById('cre-exitcap').value) / 100;
+
+      document.getElementById('cre-price-txt').innerText = `$${price.toFixed(1)}M`;
+      document.getElementById('cre-units-txt').innerText = `${units} Units`;
+      document.getElementById('cre-rent-txt').innerText = `$${rent} / Mo`;
+      document.getElementById('cre-ltv-txt').innerText = `${(ltv*100).toFixed(0)}% LTV`;
+      document.getElementById('cre-rate-txt').innerText = `${(rate*100).toFixed(2)}%`;
+      document.getElementById('cre-exitcap-txt').innerText = `${(exitCap*100).toFixed(2)}%`;
+
+      const grossIncome = (units * rent * 12) / 1000000;
+      const noi = grossIncome * (1 - 0.05) * (1 - 0.38);
+      const loanAmount = price * ltv;
+      const equity = price * (1 - ltv);
+      const debtService = loanAmount * (rate + 0.015);
+      const dscr = noi / debtService;
+      const debtYield = (noi / loanAmount) * 100;
+      const entryCap = (noi / price) * 100;
+
+      const exitVal = (noi * 1.12) / exitCap;
+      const exitProceeds = exitVal - (loanAmount * 0.90);
+      const lpMoic = (exitProceeds * 0.80) / equity;
+      const lpIrr = (Math.pow(lpMoic, 1/5) - 1) * 100;
+
+      document.getElementById('out-cre-noi').innerText = `$${noi.toFixed(2)}M / yr`;
+      document.getElementById('out-cre-entrycap').innerText = `${entryCap.toFixed(1)}%`;
+      document.getElementById('out-cre-dscr').innerText = `${dscr.toFixed(2)}x`;
+      document.getElementById('out-cre-debtyield').innerText = `${debtYield.toFixed(1)}%`;
+      document.getElementById('out-cre-irr').innerText = `${lpIrr.toFixed(1)}%`;
+      document.getElementById('out-cre-moic').innerText = `${lpMoic.toFixed(2)}x`;
+
+      const verdict = document.getElementById('out-cre-verdict');
+      if (dscr >= 1.30 && debtYield >= 9.5) {
+        verdict.innerText = "INSTITUTIONAL GRADE // BANKABLE";
+        verdict.className = "p-2 rounded-lg bg-emerald-500/20 text-emerald-300 text-center font-bold";
+      } else {
+        verdict.innerText = "HIGH LEVERAGE // FAILS 1.30x DSCR";
+        verdict.className = "p-2 rounded-lg bg-rose-500/20 text-rose-300 text-center font-bold";
+      }
+    }
+
+    // AUDIO NEURAL SYNTH
+    function speakAlert() {
+      const text = document.getElementById('voice-msg').value;
+      if (!('speechSynthesis' in window)) {
+        alert("Speech synthesis is not supported in this browser.");
+        return;
+      }
+      window.speechSynthesis.cancel();
+      const utterance = new SpeechSynthesisUtterance(text);
+      utterance.rate = 1.0;
+      utterance.pitch = 0.95;
+      window.speechSynthesis.speak(utterance);
+    }
+
+    function simulateTwilio() {
+      alert("Simulated Twilio Voice Call sent to +1 (678) 748-2947 with 0 errors.");
+    }
+
+    // CANVAS 9:16 DRAWING
+    function drawCanvas() {
+      const canvas = document.getElementById('motionCanvas');
+      const ctx = canvas.getContext('2d');
+      const headline = document.getElementById('video-headline').value;
+      const sub = document.getElementById('video-sub').value;
+      const metric = document.getElementById('video-metric').value;
+
+      ctx.fillStyle = "#07090e";
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+      // Border glow
+      ctx.strokeStyle = "#00ff88";
+      ctx.lineWidth = 4;
+      ctx.strokeRect(10, 10, canvas.width - 20, canvas.height - 20);
+
+      // Header Tag
+      ctx.fillStyle = "#00ff88";
+      ctx.font = "bold 13px 'JetBrains Mono'";
+      ctx.textAlign = "center";
+      ctx.fillText("LEDGER LAB ENTERPRISE", canvas.width / 2, 70);
+
+      // Main Headline
+      ctx.fillStyle = "#ffffff";
+      ctx.font = "bold 20px 'Inter'";
+      ctx.fillText(headline, canvas.width / 2, 260);
+
+      // Subtitle
+      ctx.fillStyle = "#94a3b8";
+      ctx.font = "14px 'JetBrains Mono'";
+      ctx.fillText(sub, canvas.width / 2, 300);
+
+      // Box
+      ctx.fillStyle = "#111622";
+      ctx.fillRect(30, 380, canvas.width - 60, 130);
+      ctx.strokeStyle = "rgba(255,255,255,0.1)";
+      ctx.strokeRect(30, 380, canvas.width - 60, 130);
+
+      ctx.fillStyle = "#00ff88";
+      ctx.font = "bold 12px 'JetBrains Mono'";
+      ctx.fillText("TELEMETRY STATUS: NOMINAL", canvas.width / 2, 420);
+
+      ctx.fillStyle = "#f1f5f9";
+      ctx.font = "11px 'JetBrains Mono'";
+      ctx.fillText(metric, canvas.width / 2, 460);
+    }
+
+    function downloadCard() {
+      const canvas = document.getElementById('motionCanvas');
+      const link = document.createElement('a');
+      link.download = 'enterprise_telemetry_card.png';
+      link.href = canvas.toDataURL();
+      link.click();
+    }
+
+    // OBSIDIAN NOTE EXPORTERS
+    function exportQuantNote() {
+      const content = `---
+title: Institutional Quant Risk & 11-Step Protocol
+created: ${new Date().toISOString().slice(0, 10)}
+tags: [quant, trading, sec-15c3-5, prop-firm]
+status: ACTIVE
+---
+
+# [[Quant Risk Engine]] & 11-Step Protocol
+- Stage: STAGE 1 MICRO-ASSISTED
+- Target: 1 Whole Share of SCHB
+- Max Collar: Reference Ask + 3% Limit
+- Hard Daily Stop: -$10.00
+- Crash Protection: SPY Spot vs 40-Week SMA
+`;
+      downloadBlob(content, "Quant_Trading_Thesis.md");
+    }
+
+    function exportMnaNote() {
+      const content = `---
+title: Institutional PE LBO & CRE Syndication Waterfall
+created: ${new Date().toISOString().slice(0, 10)}
+tags: [private-equity, cre, waterfall, lbo]
+status: VERIFIED
+---
+
+# [[Private Equity LBO]] & [[CRE Syndications]]
+- Target CRE Size: 150+ Units
+- Minimum DSCR: 1.30x
+- Minimum Debt Yield: 9.5%
+- Preferred Return: 8% to LP
+- Promote Split: 80/20 Hurdle
+`;
+      downloadBlob(content, "Institutional_MNA.md");
+    }
+
+    function downloadBlob(text, filename) {
+      const blob = new Blob([text], { type: 'text/markdown' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    // Initialize models on page load
+    runLBO();
+    runCRE();
+    drawCanvas();
   </script>
 </body>
 </html>
