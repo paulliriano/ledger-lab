@@ -1,0 +1,90 @@
+{
+  "snapshot_id": "2026-10-28-midday",
+  "retrieved_at": "2026-10-28T10:08:00-04:00",
+  "note": "Real data pulled through read-only Claude MCP connectors during the build session. No account numbers or private holdings are stored here.",
+  "market_status": {
+    "value": "US equities OPEN",
+    "source": "Alpha Vantage MARKET_STATUS",
+    "retrieved_at": "2026-10-28T10:06:00-04:00"
+  },
+  "quotes": {
+    "source": "Webull get_stock_snapshot (read-only market data)",
+    "as_of": "2026-10-28T10:08:40-04:00",
+    "items": [
+      {"symbol": "SPY", "price": 770.5275, "prev_close": 769.66, "high_52w": 781.62, "low_52w": 626.10877, "bucket": "core"},
+      {"symbol": "QQQ", "price": 721.71, "prev_close": 721.25, "high_52w": 762.86, "low_52w": 554.411682, "bucket": "core"},
+      {"symbol": "VTI", "price": 378.28, "prev_close": 377.92, "high_52w": 384.15094, "low_52w": 308.730218, "bucket": "core"},
+      {"symbol": "VXUS", "price": 83.475, "prev_close": 83.30, "high_52w": 88.459972, "low_52w": 70.292162, "bucket": "core"},
+      {"symbol": "NVDA", "price": 217.96, "prev_close": 217.94, "high_52w": 243.37, "low_52w": 163.895372, "pe": 27.55, "bucket": "speculative"},
+      {"symbol": "SMCI", "price": 35.055, "prev_close": 35.09, "high_52w": 54.08, "low_52w": 19.48, "pe": 10.77, "ps": 0.59, "bucket": "speculative"}
+    ]
+  },
+  "events": [
+    {
+      "kind": "insider_transaction",
+      "symbol": "SMCI",
+      "actor": "Charles Liang (Director, President and CEO, 10% owner)",
+      "action": "SELL",
+      "shares": 100000,
+      "price": 45.02,
+      "event_date": "2026-10-07",
+      "filing_date": null,
+      "source": "Alpha Vantage INSIDER_TRANSACTIONS",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001375365&type=4",
+      "retrieved_at": "2026-10-28T10:07:00-04:00",
+      "verification": "provider-reported; filing date not supplied by provider"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "SMCI",
+      "actor": "Sara Liu (Director, 10% owner)",
+      "action": "SELL",
+      "shares": 100000,
+      "price": 45.02,
+      "event_date": "2026-10-07",
+      "filing_date": null,
+      "source": "Alpha Vantage INSIDER_TRANSACTIONS",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001375365&type=4",
+      "retrieved_at": "2026-10-28T10:07:00-04:00",
+      "verification": "provider-reported; filing date not supplied by provider"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "SMCI",
+      "actor": "Charles Liang and Sara Liu (combined)",
+      "action": "SELL",
+      "shares": 400000,
+      "price": 38.59,
+      "event_date": "2026-09-03",
+      "filing_date": null,
+      "source": "Alpha Vantage INSIDER_TRANSACTIONS",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001375365&type=4",
+      "retrieved_at": "2026-10-28T10:07:00-04:00",
+      "verification": "aggregate of Sep 3 and Sep 4 2026 open-market sales at 36.60 to 40.00; price is approximate average"
+    },
+    {
+      "kind": "congress_trade",
+      "symbol": "SMCI",
+      "actor": "Rep. Ro Khanna (D-CA), spouse account",
+      "action": "BUY",
+      "amount_range": "$1,001-$15,000",
+      "event_date": "2026-07-20",
+      "filing_date": "2026-08-07",
+      "source": "Alpha Vantage CONGRESS_TRADES",
+      "source_url": "https://disclosures-clerk.house.gov/FinancialDisclosure",
+      "retrieved_at": "2026-10-28T10:07:00-04:00",
+      "verification": "provider OCR validated; this member trades SMCI in both directions repeatedly"
+    }
+  ],
+  "macro_calendar": {
+    "source": "Webull get_macroeconomic_calendar",
+    "retrieved_at": "2026-10-28T10:07:30-04:00",
+    "items": [
+      {"date": "2026-11-04", "time_et": "10:00", "event": "ISM Services PMI (Oct)", "prior": "54.9"},
+      {"date": "2026-11-05", "time_et": "08:30", "event": "Productivity and Unit Labor Costs prelim (Q3)", "prior": "1.4 / 1.2"},
+      {"date": "2026-11-06", "time_et": "08:30", "event": "Jobs report: Non-farm payrolls (Oct)", "prior": "29K"},
+      {"date": "2026-11-06", "time_et": "08:30", "event": "Unemployment rate (Oct)", "prior": "4.2%"},
+      {"date": "2026-11-06", "time_et": "10:00", "event": "UMich sentiment prelim (Nov)", "prior": "48.0"}
+    ]
+  }
+}

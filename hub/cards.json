@@ -1,0 +1,35 @@
+{
+  "version": "2.4.0",
+  "updated_at": "2026-11-28T07:09:20.456073+00:00",
+  "system_status": "ONLINE",
+  "stage": "STAGE 1 - MICRO LIVE ASSISTED",
+  "live_signal": {
+    "signal": "BUY_1_SHARE_SCHB",
+    "regime": "BULLISH",
+    "reason": "SPY $588.45 above 40w SMA $525.10. Trend regime intact.",
+    "symbol": "SCHB",
+    "shares": 1,
+    "ask_price": 61.2,
+    "collar_max_limit": 63.04,
+    "collar_min_limit": 59.36
+  },
+  "risk_gates": {
+    "passed": true,
+    "status_message": "All risk gates cleared",
+    "daily_loss_limit": "-$10.00",
+    "max_exposure": "$200.00"
+  },
+  "treasury": {
+    "liquid_net_worth": "~$9,647.26",
+    "total_debt": "$0.00",
+    "action": "Transfer $3,500 checking to SoFi HYSA (4% APY)",
+    "bofa_rewards": "$42.56 ready to redeem"
+  },
+  "academic": {
+    "institution": "Gordon State College",
+    "target": "UGA Terry College of Business (RMI)",
+    "target_gpa": "3.60+",
+    "urgent_deadline": "FIRE 1000 Hero Journey due Dec 2, 2026",
+    "scholarship": "Spencer Educational Foundation ($5,000, due Jan 15, 2027)"
+  }
+}

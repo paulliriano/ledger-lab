@@ -1,0 +1,29 @@
+# RISK POLICY - human-owned. The software and any AI model may READ this file, never write it.
+# Any edit changes the file hash and the risk engine refuses every order until you re-approve with:
+#     ledger policy approve
+# (interactive prompt, requires typing the confirmation phrase yourself)
+
+[mode]
+paper_only = true            # hard-coded true in code too; this line is documentation
+live_execution_enabled = false
+
+[instruments]
+allow_short = false
+allow_margin = false
+allow_options = false
+allow_perpetuals = false
+allow_crypto = false
+# Broad, diversified funds that do NOT count toward the speculative cap
+core_symbols = ["VTI", "VXUS", "VOO", "SPY", "IVV", "ITOT", "BND", "SCHB", "SCHF"]
+
+[limits]
+# Existing policy (Oct 2026): total speculative individual-stock exposure, measured at cost.
+# This is a CEILING, not a target, and says nothing about total portfolio size.
+speculative_exposure_cap_usd = 200.00
+max_single_order_usd = 200.00
+max_position_pct_of_paper_equity = 25.0
+max_orders_per_day = 6
+max_daily_loss_usd = 40.00
+max_drawdown_pct = 20.0
+max_quote_age_seconds = 900        # 15 minutes during market hours
+min_price_usd = 1.00               # no penny stocks

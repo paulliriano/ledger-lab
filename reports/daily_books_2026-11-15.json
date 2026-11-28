@@ -1,0 +1,211 @@
+{
+ "start": "2026-10-30",
+ "last_close": "2026-11-13",
+ "rows": [
+  {
+   "rule": "rsi2",
+   "equity": 198.21,
+   "days": 10,
+   "start": "2026-10-30",
+   "end": "2026-11-13",
+   "cagr": -0.2087,
+   "sharpe": -1.4,
+   "max_drawdown": -0.0222,
+   "exposure": 0.3,
+   "trades": 2,
+   "win_rate": 0.5,
+   "avg_trade": -0.0134,
+   "profit_factor": 0.21
+  },
+  {
+   "rule": "ibs",
+   "equity": 205.72,
+   "days": 10,
+   "start": "2026-10-30",
+   "end": "2026-11-13",
+   "cagr": 1.0879,
+   "sharpe": 4.04,
+   "max_drawdown": -0.011,
+   "exposure": 0.4,
+   "trades": 6,
+   "win_rate": 0.833,
+   "avg_trade": 0.0152,
+   "profit_factor": 32.91
+  },
+  {
+   "rule": "double7",
+   "equity": 198.01,
+   "days": 10,
+   "start": "2026-10-30",
+   "end": "2026-11-13",
+   "cagr": -0.2297,
+   "sharpe": -0.93,
+   "max_drawdown": -0.0363,
+   "exposure": 0.7,
+   "trades": 0,
+   "win_rate": null,
+   "avg_trade": null,
+   "profit_factor": null
+  },
+  {
+   "rule": "trend200",
+   "equity": 193.23,
+   "days": 10,
+   "start": "2026-10-30",
+   "end": "2026-11-13",
+   "cagr": -0.5925,
+   "sharpe": -2.78,
+   "max_drawdown": -0.0516,
+   "exposure": 0.8,
+   "trades": 3,
+   "win_rate": 0.0,
+   "avg_trade": -0.0311,
+   "profit_factor": 0.0
+  },
+  {
+   "rule": "trend40w",
+   "equity": 195.26,
+   "days": 10,
+   "start": "2026-10-30",
+   "end": "2026-11-13",
+   "cagr": -0.4648,
+   "sharpe": -1.83,
+   "max_drawdown": -0.0516,
+   "exposure": 0.7,
+   "trades": 2,
+   "win_rate": 0.0,
+   "avg_trade": -0.0319,
+   "profit_factor": 0.0
+  },
+  {
+   "rule": "tom",
+   "equity": 199.66,
+   "days": 10,
+   "start": "2026-10-30",
+   "end": "2026-11-13",
+   "cagr": -0.0436,
+   "sharpe": -0.35,
+   "max_drawdown": -0.0135,
+   "exposure": 0.3,
+   "trades": 3,
+   "win_rate": 0.667,
+   "avg_trade": -0.0017,
+   "profit_factor": 0.72
+  },
+  {
+   "rule": "buy_hold",
+   "equity": 197.01,
+   "days": 10,
+   "start": "2026-10-30",
+   "end": "2026-11-13",
+   "cagr": -0.3253,
+   "sharpe": -0.92,
+   "max_drawdown": -0.0516,
+   "exposure": 1.0,
+   "trades": 0,
+   "win_rate": null,
+   "avg_trade": null,
+   "profit_factor": null
+  }
+ ],
+ "signals": {
+  "rsi2": {
+   "SPY": {
+    "holding": false,
+    "at_last_close": "hold"
+   },
+   "QQQ": {
+    "holding": false,
+    "at_last_close": "hold"
+   },
+   "IWM": {
+    "holding": false,
+    "at_last_close": "hold"
+   }
+  },
+  "ibs": {
+   "SPY": {
+    "holding": false,
+    "at_last_close": "hold"
+   },
+   "QQQ": {
+    "holding": false,
+    "at_last_close": "hold"
+   },
+   "IWM": {
+    "holding": true,
+    "at_last_close": "hold"
+   }
+  },
+  "double7": {
+   "SPY": {
+    "holding": true,
+    "at_last_close": "hold"
+   },
+   "QQQ": {
+    "holding": true,
+    "at_last_close": "hold"
+   },
+   "IWM": {
+    "holding": false,
+    "at_last_close": "hold"
+   }
+  },
+  "trend200": {
+   "SPY": {
+    "holding": true,
+    "at_last_close": "hold"
+   },
+   "QQQ": {
+    "holding": true,
+    "at_last_close": "exit"
+   },
+   "IWM": {
+    "holding": false,
+    "at_last_close": "hold"
+   }
+  },
+  "trend40w": {
+   "SPY": {
+    "holding": true,
+    "at_last_close": "hold"
+   },
+   "QQQ": {
+    "holding": false,
+    "at_last_close": "hold"
+   },
+   "IWM": {
+    "holding": false,
+    "at_last_close": "hold"
+   }
+  },
+  "tom": {
+   "SPY": {
+    "holding": false,
+    "at_last_close": "hold"
+   },
+   "QQQ": {
+    "holding": false,
+    "at_last_close": "hold"
+   },
+   "IWM": {
+    "holding": false,
+    "at_last_close": "hold"
+   }
+  },
+  "buy_hold": {
+   "SPY": {
+    "holding": true,
+    "at_last_close": "hold"
+   },
+   "QQQ": {
+    "holding": true,
+    "at_last_close": "hold"
+   },
+   "IWM": {
+    "holding": true,
+    "at_last_close": "hold"
+   }
+  }
+ }
+}

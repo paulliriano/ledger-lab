@@ -1,0 +1,254 @@
+{
+ "start": "2026-10-30",
+ "weeks": 3,
+ "last_week": "2026-11-13",
+ "tickers": 48,
+ "stale": [
+  "ANET",
+  "AVGO",
+  "DIA",
+  "GE",
+  "GLD",
+  "GOOGL",
+  "HOOD",
+  "META",
+  "MSFT",
+  "MU",
+  "TLT",
+  "TSM",
+  "UBER",
+  "V",
+  "XLC",
+  "XLE",
+  "XLF",
+  "XLK",
+  "XLRE"
+ ],
+ "capital_each": 200.0,
+ "rows": [
+  {
+   "strategy": "momentum(n=13,trend=20)",
+   "equity": 206.79,
+   "pnl": 6.79,
+   "closed_trades": 0,
+   "open_positions": [
+    "AAPL",
+    "COST",
+    "CRM",
+    "LLY",
+    "MSFT"
+   ],
+   "win_rate": null,
+   "avg_r": null,
+   "profit_factor": null,
+   "max_drawdown": -0.0043
+  },
+  {
+   "strategy": "pullback(trend=20,rsi_n=2,lo=20.0,hi=65.0)",
+   "equity": 204.15,
+   "pnl": 4.15,
+   "closed_trades": 0,
+   "open_positions": [
+    "AAPL",
+    "CRM",
+    "MSFT",
+    "XOM"
+   ],
+   "win_rate": null,
+   "avg_r": null,
+   "profit_factor": null,
+   "max_drawdown": 0.0
+  },
+  {
+   "strategy": "high52(window=52,near=0.05,trend=30)",
+   "equity": 204.06,
+   "pnl": 4.06,
+   "closed_trades": 1,
+   "open_positions": [
+    "AAPL",
+    "LLY",
+    "V",
+    "XLF",
+    "XLP"
+   ],
+   "win_rate": 0.0,
+   "avg_r": -0.57,
+   "profit_factor": 0.0,
+   "max_drawdown": -0.0101
+  },
+  {
+   "strategy": "momentum(n=26,trend=30)",
+   "equity": 203.42,
+   "pnl": 3.42,
+   "closed_trades": 1,
+   "open_positions": [
+    "AAPL",
+    "COST",
+    "CRM",
+    "DIA",
+    "JPM",
+    "LLY",
+    "PLTR"
+   ],
+   "win_rate": 0.0,
+   "avg_r": -0.3,
+   "profit_factor": 0.0,
+   "max_drawdown": -0.0176
+  },
+  {
+   "strategy": "ma_cross(fast=10,slow=30)",
+   "equity": 200.01,
+   "pnl": 0.01,
+   "closed_trades": 0,
+   "open_positions": [
+    "AAPL",
+    "AMD",
+    "ANET",
+    "CRM",
+    "DIA",
+    "HOOD",
+    "JPM"
+   ],
+   "win_rate": null,
+   "avg_r": null,
+   "profit_factor": null,
+   "max_drawdown": -0.0324
+  },
+  {
+   "strategy": "breakout(n_entry=20,n_exit=10)",
+   "equity": 196.36,
+   "pnl": -3.64,
+   "closed_trades": 2,
+   "open_positions": [
+    "COST",
+    "LLY",
+    "XLV"
+   ],
+   "win_rate": 0.0,
+   "avg_r": -1.01,
+   "profit_factor": 0.0,
+   "max_drawdown": -0.0502
+  },
+  {
+   "strategy": "rotation(lookback=26,top=4,trend=30,keep=8)",
+   "equity": 195.95,
+   "pnl": -4.05,
+   "closed_trades": 2,
+   "open_positions": [
+    "LLY",
+    "XLV"
+   ],
+   "win_rate": 0.0,
+   "avg_r": -0.65,
+   "profit_factor": 0.0,
+   "max_drawdown": -0.043
+  },
+  {
+   "strategy": "rotation(lookback=13,top=4,trend=20,keep=8)",
+   "equity": 195.01,
+   "pnl": -4.99,
+   "closed_trades": 2,
+   "open_positions": [
+    "COST",
+    "CRM",
+    "LLY",
+    "XLV"
+   ],
+   "win_rate": 0.0,
+   "avg_r": -0.83,
+   "profit_factor": 0.0,
+   "max_drawdown": -0.0574
+  },
+  {
+   "strategy": "buy_hold (equal weight, benchmark)",
+   "equity": 193.13,
+   "pnl": -6.87,
+   "closed_trades": 0,
+   "open_positions": [
+    "AAPL",
+    "AMD",
+    "AMZN",
+    "ANET",
+    "AVGO",
+    "CAT",
+    "COST",
+    "CRM",
+    "DIA",
+    "GE",
+    "GLD",
+    "GOOGL",
+    "HOOD",
+    "IWM",
+    "JPM",
+    "LLY",
+    "META",
+    "MSFT",
+    "MU",
+    "NFLX",
+    "NVDA",
+    "ORCL",
+    "PLTR",
+    "QCOM",
+    "QQQ",
+    "SMCI",
+    "SMH",
+    "SOXX",
+    "SPY",
+    "TLT",
+    "TSLA",
+    "TSM",
+    "UBER",
+    "UNH",
+    "V",
+    "XBI",
+    "XLB",
+    "XLC",
+    "XLE",
+    "XLF",
+    "XLI",
+    "XLK",
+    "XLP",
+    "XLRE",
+    "XLU",
+    "XLV",
+    "XLY",
+    "XOM"
+   ],
+   "win_rate": null,
+   "avg_r": null,
+   "profit_factor": null,
+   "max_drawdown": -0.0518
+  },
+  {
+   "strategy": "pullback(trend=30,rsi_n=3,lo=30.0,hi=70.0)",
+   "equity": 192.35,
+   "pnl": -7.65,
+   "closed_trades": 3,
+   "open_positions": [
+    "CRM",
+    "MSFT",
+    "PLTR",
+    "XOM"
+   ],
+   "win_rate": 0.0,
+   "avg_r": -0.62,
+   "profit_factor": 0.0,
+   "max_drawdown": -0.06
+  },
+  {
+   "strategy": "breakout(n_entry=13,n_exit=6)",
+   "equity": 191.3,
+   "pnl": -8.7,
+   "closed_trades": 3,
+   "open_positions": [
+    "COST",
+    "LLY",
+    "XLV"
+   ],
+   "win_rate": 0.0,
+   "avg_r": -1.01,
+   "profit_factor": 0.0,
+   "max_drawdown": -0.0756
+  }
+ ]
+}

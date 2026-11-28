@@ -1,0 +1,1559 @@
+{
+  "schema": 2,
+  "snapshot_id": "2026-10-28-eod",
+  "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+  "market_status": {
+    "value": "US equities OPEN",
+    "source": "Alpha Vantage (MCP)",
+    "retrieved_at": "2026-10-28T15:23:28.650638+00:00"
+  },
+  "quotes": {
+    "source": "Alpha Vantage GLOBAL_QUOTE (end of day / delayed)",
+    "as_of": "2026-10-27",
+    "items": [
+      {
+        "symbol": "NVDA",
+        "price": 217.94,
+        "prev_close": 216.0,
+        "latest_trading_day": "2026-10-27",
+        "volume": 84799695.0,
+        "bucket": "speculative",
+        "stale": false
+      },
+      {
+        "symbol": "QQQ",
+        "price": 721.25,
+        "prev_close": 712.2,
+        "latest_trading_day": "2026-10-27",
+        "volume": 30942826.0,
+        "bucket": "core",
+        "stale": false
+      },
+      {
+        "symbol": "SMCI",
+        "price": 35.09,
+        "prev_close": 32.69,
+        "latest_trading_day": "2026-10-27",
+        "volume": 31443582.0,
+        "bucket": "speculative",
+        "stale": false
+      },
+      {
+        "symbol": "SPY",
+        "price": 769.66,
+        "prev_close": 765.37,
+        "latest_trading_day": "2026-10-27",
+        "volume": 28631659.0,
+        "bucket": "core",
+        "stale": false
+      },
+      {
+        "symbol": "VTI",
+        "price": 377.92,
+        "prev_close": 375.59,
+        "latest_trading_day": "2026-10-27",
+        "volume": 2369107.0,
+        "bucket": "core",
+        "stale": false
+      },
+      {
+        "symbol": "VXUS",
+        "price": 83.3,
+        "prev_close": 82.63,
+        "latest_trading_day": "2026-10-27",
+        "volume": 5646517.0,
+        "bucket": "core",
+        "stale": false
+      }
+    ]
+  },
+  "events": [
+    {
+      "kind": "insider_transaction",
+      "symbol": "SMCI",
+      "actor": "LIU, LIANG CHIU-CHU SARA (Director, 10% Owner)",
+      "action": "SELL",
+      "shares": 100000.0,
+      "price": 45.02,
+      "amount_range": null,
+      "event_date": "2026-10-07",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "SMCI",
+      "actor": "LIANG, CHARLES (Director, President and CEO, 10% Owner)",
+      "action": "SELL",
+      "shares": 100000.0,
+      "price": 45.02,
+      "amount_range": null,
+      "event_date": "2026-10-07",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "SMCI",
+      "actor": "LIU, LIANG CHIU-CHU SARA (Director, 10% Owner)",
+      "action": "SELL",
+      "shares": 100000.0,
+      "price": 40.0,
+      "amount_range": null,
+      "event_date": "2026-09-04",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "SMCI",
+      "actor": "LIANG, CHARLES (Director, President and CEO, 10% Owner)",
+      "action": "SELL",
+      "shares": 100000.0,
+      "price": 40.0,
+      "amount_range": null,
+      "event_date": "2026-09-04",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "SMCI",
+      "actor": "LIANG, CHARLES (Director, President and CEO, 10% Owner)",
+      "action": "SELL",
+      "shares": 42565.0,
+      "price": 36.6,
+      "amount_range": null,
+      "event_date": "2026-09-03",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "SMCI",
+      "actor": "LIU, LIANG CHIU-CHU SARA (Director, 10% Owner)",
+      "action": "SELL",
+      "shares": 57435.0,
+      "price": 37.62,
+      "amount_range": null,
+      "event_date": "2026-09-03",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "SMCI",
+      "actor": "LIU, LIANG CHIU-CHU SARA (Director, 10% Owner)",
+      "action": "SELL",
+      "shares": 42565.0,
+      "price": 36.6,
+      "amount_range": null,
+      "event_date": "2026-09-03",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "SMCI",
+      "actor": "LIANG, CHARLES (Director, President and CEO, 10% Owner)",
+      "action": "SELL",
+      "shares": 57435.0,
+      "price": 37.62,
+      "amount_range": null,
+      "event_date": "2026-09-03",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "NVDA",
+      "actor": "TETER, TIMOTHY S. (EVP, General Counsel and Sec)",
+      "action": "SELL",
+      "shares": 12483.0,
+      "price": 222.1932,
+      "amount_range": null,
+      "event_date": "2026-09-21",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "NVDA",
+      "actor": "TETER, TIMOTHY S. (EVP, General Counsel and Sec)",
+      "action": "SELL",
+      "shares": 13478.0,
+      "price": 223.0489,
+      "amount_range": null,
+      "event_date": "2026-09-21",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "NVDA",
+      "actor": "TETER, TIMOTHY S. (EVP, General Counsel and Sec)",
+      "action": "SELL",
+      "shares": 4499.0,
+      "price": 223.7479,
+      "amount_range": null,
+      "event_date": "2026-09-21",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "NVDA",
+      "actor": "STEVENS, MARK A (Director)",
+      "action": "SELL",
+      "shares": 1356000.0,
+      "price": 219.7219,
+      "amount_range": null,
+      "event_date": "2026-09-18",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "NVDA",
+      "actor": "STEVENS, MARK A (Director)",
+      "action": "SELL",
+      "shares": 10000.0,
+      "price": 220.4199,
+      "amount_range": null,
+      "event_date": "2026-09-18",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "NVDA",
+      "actor": "KRESS, COLETTE (EVP & Chief Financial Officer)",
+      "action": "SELL",
+      "shares": 9868.0,
+      "price": 219.5932,
+      "amount_range": null,
+      "event_date": "2026-09-17",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "NVDA",
+      "actor": "KRESS, COLETTE (EVP & Chief Financial Officer)",
+      "action": "SELL",
+      "shares": 20369.0,
+      "price": 219.0172,
+      "amount_range": null,
+      "event_date": "2026-09-17",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "NVDA",
+      "actor": "KRESS, COLETTE (EVP & Chief Financial Officer)",
+      "action": "SELL",
+      "shares": 4681.0,
+      "price": 218.0144,
+      "amount_range": null,
+      "event_date": "2026-09-17",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "NVDA",
+      "actor": "STEVENS, MARK A (Director)",
+      "action": "SELL",
+      "shares": 4611.0,
+      "price": 234.0043,
+      "amount_range": null,
+      "event_date": "2026-09-04",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "NVDA",
+      "actor": "STEVENS, MARK A (Director)",
+      "action": "SELL",
+      "shares": 197180.0,
+      "price": 230.4039,
+      "amount_range": null,
+      "event_date": "2026-09-04",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "NVDA",
+      "actor": "STEVENS, MARK A (Director)",
+      "action": "SELL",
+      "shares": 237820.0,
+      "price": 231.1677,
+      "amount_range": null,
+      "event_date": "2026-09-04",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "NVDA",
+      "actor": "STEVENS, MARK A (Director)",
+      "action": "SELL",
+      "shares": 182628.0,
+      "price": 233.4615,
+      "amount_range": null,
+      "event_date": "2026-09-04",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "NVDA",
+      "actor": "STEVENS, MARK A (Director)",
+      "action": "SELL",
+      "shares": 200000.0,
+      "price": 229.8705,
+      "amount_range": null,
+      "event_date": "2026-09-03",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "NVDA",
+      "actor": "STEVENS, MARK A (Director)",
+      "action": "SELL",
+      "shares": 198707.0,
+      "price": 227.6954,
+      "amount_range": null,
+      "event_date": "2026-09-03",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "NVDA",
+      "actor": "STEVENS, MARK A (Director)",
+      "action": "SELL",
+      "shares": 1293.0,
+      "price": 228.2703,
+      "amount_range": null,
+      "event_date": "2026-09-03",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "NVDA",
+      "actor": "STEVENS, MARK A (Director)",
+      "action": "SELL",
+      "shares": 300000.0,
+      "price": 226.2704,
+      "amount_range": null,
+      "event_date": "2026-09-02",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "NVDA",
+      "actor": "STEVENS, MARK A (Director)",
+      "action": "SELL",
+      "shares": 300000.0,
+      "price": 222.9204,
+      "amount_range": null,
+      "event_date": "2026-09-02",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "NVDA",
+      "actor": "STEVENS, MARK A (Director)",
+      "action": "SELL",
+      "shares": 300000.0,
+      "price": 220.0761,
+      "amount_range": null,
+      "event_date": "2026-09-02",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "NVDA",
+      "actor": "STEVENS, MARK A (Director)",
+      "action": "SELL",
+      "shares": 300000.0,
+      "price": 224.0715,
+      "amount_range": null,
+      "event_date": "2026-09-02",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "NVDA",
+      "actor": "STEVENS, MARK A (Director)",
+      "action": "SELL",
+      "shares": 63501.0,
+      "price": 220.0589,
+      "amount_range": null,
+      "event_date": "2026-09-01",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "NVDA",
+      "actor": "TETER, TIMOTHY S. (EVP, General Counsel and Sec)",
+      "action": "SELL",
+      "shares": 9395.0,
+      "price": 218.5265,
+      "amount_range": null,
+      "event_date": "2026-08-31",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "NVDA",
+      "actor": "STEVENS, MARK A (Director)",
+      "action": "SELL",
+      "shares": 137600.0,
+      "price": 220.9105,
+      "amount_range": null,
+      "event_date": "2026-08-31",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "NVDA",
+      "actor": "STEVENS, MARK A (Director)",
+      "action": "SELL",
+      "shares": 447400.0,
+      "price": 220.0959,
+      "amount_range": null,
+      "event_date": "2026-08-31",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "NVDA",
+      "actor": "TETER, TIMOTHY S. (EVP, General Counsel and Sec)",
+      "action": "SELL",
+      "shares": 6692.0,
+      "price": 216.8411,
+      "amount_range": null,
+      "event_date": "2026-08-31",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "insider_transaction",
+      "symbol": "NVDA",
+      "actor": "TETER, TIMOTHY S. (EVP, General Counsel and Sec)",
+      "action": "SELL",
+      "shares": 13913.0,
+      "price": 217.9514,
+      "amount_range": null,
+      "event_date": "2026-08-31",
+      "filing_date": null,
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "congress_trade",
+      "symbol": "NVDA",
+      "actor": "Cleo Fields (D-LA), self account",
+      "action": "BUY",
+      "shares": null,
+      "price": null,
+      "amount_range": "$1,001-$15,000",
+      "event_date": "2026-10-01",
+      "filing_date": "2026-10-22",
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "congress_trade",
+      "symbol": "NVDA",
+      "actor": "Cleo Fields (D-LA), self account",
+      "action": "BUY",
+      "shares": null,
+      "price": null,
+      "amount_range": "$1,001-$15,000",
+      "event_date": "2026-10-01",
+      "filing_date": "2026-10-22",
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "congress_trade",
+      "symbol": "NVDA",
+      "actor": "Cleo Fields (D-LA), self account",
+      "action": "BUY",
+      "shares": null,
+      "price": null,
+      "amount_range": "$1,001-$15,000",
+      "event_date": "2026-10-01",
+      "filing_date": "2026-10-22",
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "congress_trade",
+      "symbol": "NVDA",
+      "actor": "Ro Khanna (D-CA), dependent_child account",
+      "action": "BUY",
+      "shares": null,
+      "price": null,
+      "amount_range": "$1,001-$15,000",
+      "event_date": "2026-09-23",
+      "filing_date": "2026-10-07",
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "congress_trade",
+      "symbol": "NVDA",
+      "actor": "Ro Khanna (D-CA), spouse account",
+      "action": "SELL",
+      "shares": null,
+      "price": null,
+      "amount_range": "$1,001-$15,000",
+      "event_date": "2026-09-04",
+      "filing_date": "2026-10-07",
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    },
+    {
+      "kind": "congress_trade",
+      "symbol": "NVDA",
+      "actor": "Daniel Meuser (R-PA), spouse account",
+      "action": "SELL",
+      "shares": null,
+      "price": null,
+      "amount_range": "$1,001-$15,000",
+      "event_date": "2026-08-31",
+      "filing_date": "2026-10-14",
+      "source": "Alpha Vantage (MCP)",
+      "source_url": null,
+      "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+      "verification": "provider-reported"
+    }
+  ],
+  "macro_calendar": {
+    "source": "Bigdata.com economic calendar",
+    "retrieved_at": "2026-10-28T15:23:28.650638+00:00",
+    "items": [
+      {
+        "when_utc": "2026-10-28T11:00:00Z",
+        "event": "MBA Mortgage Applications",
+        "impact": "LOW",
+        "category": "housing-market",
+        "prior": -5.3,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-10-28T12:30:00Z",
+        "event": "Goods Trade Balance",
+        "impact": "LOW",
+        "category": "capital-flows",
+        "prior": -132.1,
+        "consensus": -128.7
+      },
+      {
+        "when_utc": "2026-10-28T12:30:00Z",
+        "event": "Wholesale Inventories",
+        "impact": "LOW",
+        "category": "economic-activity",
+        "prior": 0.5,
+        "consensus": 0.4
+      },
+      {
+        "when_utc": "2026-10-28T14:30:00Z",
+        "event": "EIA Crude Oil Stocks Change",
+        "impact": "LOW",
+        "category": "energy",
+        "prior": -3.061,
+        "consensus": -0.3
+      },
+      {
+        "when_utc": "2026-10-28T14:30:00Z",
+        "event": "EIA Distillate Stocks Change",
+        "impact": "LOW",
+        "category": "energy",
+        "prior": 1.675,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-10-28T14:30:00Z",
+        "event": "EIA Gasoline Stocks Change",
+        "impact": "LOW",
+        "category": "energy",
+        "prior": -2.952,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-10-28T14:30:00Z",
+        "event": "EIA Heating Oil Stocks Change",
+        "impact": "LOW",
+        "category": "energy",
+        "prior": 0.652,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-10-28T18:00:00Z",
+        "event": "Fed Interest Rate Decision",
+        "impact": "HIGH",
+        "category": "interest-rates",
+        "prior": 4,
+        "consensus": 4
+      },
+      {
+        "when_utc": "2026-10-28T18:00:00Z",
+        "event": "Fed Monetary Policy Statement",
+        "impact": "HIGH",
+        "category": "central-banks",
+        "prior": null,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-10-28T18:30:00Z",
+        "event": "FOMC Press Conference",
+        "impact": "HIGH",
+        "category": "central-banks",
+        "prior": null,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-10-29T12:30:00Z",
+        "event": "Continuing Jobless Claims",
+        "impact": "LOW",
+        "category": "labor-market",
+        "prior": 1.728,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-10-29T12:30:00Z",
+        "event": "Core Personal Consumption Expenditures - Price Index (MoM)",
+        "impact": "HIGH",
+        "category": "inflation",
+        "prior": 0.2,
+        "consensus": 0.3
+      },
+      {
+        "when_utc": "2026-10-29T12:30:00Z",
+        "event": "Core Personal Consumption Expenditures - Price Index (YoY)",
+        "impact": "HIGH",
+        "category": "inflation",
+        "prior": 3,
+        "consensus": 3.1
+      },
+      {
+        "when_utc": "2026-10-29T12:30:00Z",
+        "event": "Core Personal Consumption Expenditures (QoQ)",
+        "impact": "MEDIUM",
+        "category": "consumption",
+        "prior": 3.3,
+        "consensus": 2.4
+      },
+      {
+        "when_utc": "2026-10-29T12:30:00Z",
+        "event": "Gross Domestic Product Annualized",
+        "impact": "HIGH",
+        "category": "economic-activity",
+        "prior": 2.2,
+        "consensus": 3.2
+      },
+      {
+        "when_utc": "2026-10-29T12:30:00Z",
+        "event": "Gross Domestic Product Price Index",
+        "impact": "HIGH",
+        "category": "economic-activity",
+        "prior": 6.1,
+        "consensus": 3.5
+      },
+      {
+        "when_utc": "2026-10-29T12:30:00Z",
+        "event": "Initial Jobless Claims",
+        "impact": "MEDIUM",
+        "category": "labor-market",
+        "prior": 194,
+        "consensus": 199
+      },
+      {
+        "when_utc": "2026-10-29T12:30:00Z",
+        "event": "Initial Jobless Claims 4-week average",
+        "impact": "LOW",
+        "category": "labor-market",
+        "prior": 197.75,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-10-29T12:30:00Z",
+        "event": "Personal Consumption Expenditures - Price Index (MoM)",
+        "impact": "MEDIUM",
+        "category": "inflation",
+        "prior": 0.3,
+        "consensus": 0.5
+      },
+      {
+        "when_utc": "2026-10-29T12:30:00Z",
+        "event": "Personal Consumption Expenditures - Price Index (YoY)",
+        "impact": "MEDIUM",
+        "category": "inflation",
+        "prior": 3.4,
+        "consensus": 3.6
+      },
+      {
+        "when_utc": "2026-10-29T12:30:00Z",
+        "event": "Personal Consumption Expenditures Prices (QoQ)",
+        "impact": "MEDIUM",
+        "category": "consumption",
+        "prior": 5,
+        "consensus": 3.4
+      },
+      {
+        "when_utc": "2026-10-29T12:30:00Z",
+        "event": "Personal Income (MoM)",
+        "impact": "MEDIUM",
+        "category": "labor-market",
+        "prior": 0.2,
+        "consensus": 0.3
+      },
+      {
+        "when_utc": "2026-10-29T12:30:00Z",
+        "event": "Personal Spending",
+        "impact": "MEDIUM",
+        "category": "consumption",
+        "prior": 0.9,
+        "consensus": 0.6
+      },
+      {
+        "when_utc": "2026-10-29T14:30:00Z",
+        "event": "EIA Natural Gas Storage Change",
+        "impact": "LOW",
+        "category": "energy",
+        "prior": 77,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-10-29T15:00:00Z",
+        "event": "Kansas Fed Manufacturing Activity",
+        "impact": "LOW",
+        "category": "economic-activity",
+        "prior": 20,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-10-29T15:30:00Z",
+        "event": "4-Week Bill Auction",
+        "impact": "LOW",
+        "category": "bond-auctions",
+        "prior": 3.945,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-10-29T17:00:00Z",
+        "event": "7-Year Note Auction",
+        "impact": "LOW",
+        "category": "bond-auctions",
+        "prior": 5.085,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-10-30T12:30:00Z",
+        "event": "Employment Cost Index",
+        "impact": "MEDIUM",
+        "category": "labor-market",
+        "prior": 0.9,
+        "consensus": 0.8
+      },
+      {
+        "when_utc": "2026-10-30T13:45:00Z",
+        "event": "Chicago PMI",
+        "impact": "MEDIUM",
+        "category": "economic-activity",
+        "prior": 58.8,
+        "consensus": 56.1
+      },
+      {
+        "when_utc": "2026-10-30T16:00:00Z",
+        "event": "Fed's Daly speech",
+        "impact": "MEDIUM",
+        "category": "central-banks",
+        "prior": null,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-10-30T16:30:00Z",
+        "event": "Fed's Musalem speech",
+        "impact": "MEDIUM",
+        "category": "central-banks",
+        "prior": null,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-10-30T17:00:00Z",
+        "event": "Baker Hughes US Oil Rig Count",
+        "impact": "LOW",
+        "category": "energy",
+        "prior": 460,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-10-30T19:30:00Z",
+        "event": "CFTC Gold NC Net Positions",
+        "impact": "LOW",
+        "category": "capital-flows",
+        "prior": 199.9,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-10-30T19:30:00Z",
+        "event": "CFTC Oil NC Net Positions",
+        "impact": "LOW",
+        "category": "capital-flows",
+        "prior": 89.3,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-10-30T19:30:00Z",
+        "event": "CFTC S&P 500 NC Net Positions",
+        "impact": "LOW",
+        "category": "capital-flows",
+        "prior": -142.7,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-01T07:00:00Z",
+        "event": "Daylight Saving Time ends",
+        "impact": "NONE",
+        "category": "politics",
+        "prior": null,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-02T14:45:00Z",
+        "event": "S&P Global Manufacturing PMI",
+        "impact": "LOW",
+        "category": "economic-activity",
+        "prior": 56,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-02T15:00:00Z",
+        "event": "Construction Spending (MoM)",
+        "impact": "LOW",
+        "category": "housing-market",
+        "prior": 0.9,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-02T15:00:00Z",
+        "event": "ISM Manufacturing Employment Index",
+        "impact": "MEDIUM",
+        "category": "labor-market",
+        "prior": 52.7,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-02T15:00:00Z",
+        "event": "ISM Manufacturing New Orders Index",
+        "impact": "MEDIUM",
+        "category": "economic-activity",
+        "prior": 55.3,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-02T15:00:00Z",
+        "event": "ISM Manufacturing PMI",
+        "impact": "HIGH",
+        "category": "economic-activity",
+        "prior": 54.5,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-02T15:00:00Z",
+        "event": "ISM Manufacturing Prices Paid",
+        "impact": "MEDIUM",
+        "category": "inflation",
+        "prior": 77.9,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-02T16:15:00Z",
+        "event": "Fed's Goolsbee speech",
+        "impact": "MEDIUM",
+        "category": "central-banks",
+        "prior": null,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-02T16:30:00Z",
+        "event": "3-Month Bill Auction",
+        "impact": "LOW",
+        "category": "bond-auctions",
+        "prior": 4.05,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-02T16:30:00Z",
+        "event": "6-Month Bill Auction",
+        "impact": "LOW",
+        "category": "bond-auctions",
+        "prior": 4.21,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-02T19:00:00Z",
+        "event": "Loan Officer Survey",
+        "impact": "MEDIUM",
+        "category": "central-banks",
+        "prior": null,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-03T05:00:00Z",
+        "event": "US Midterm Elections",
+        "impact": "HIGH",
+        "category": "politics",
+        "prior": null,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-03T13:55:00Z",
+        "event": "Redbook Index (YoY)",
+        "impact": "LOW",
+        "category": "consumption",
+        "prior": 9.3,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-03T15:00:00Z",
+        "event": "Factory Orders (MoM)",
+        "impact": "MEDIUM",
+        "category": "economic-activity",
+        "prior": 0.1,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-03T15:00:00Z",
+        "event": "JOLTS Job Openings",
+        "impact": "MEDIUM",
+        "category": "labor-market",
+        "prior": 7.079,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-03T15:00:00Z",
+        "event": "RealClearMarkets/TIPP Economic Optimism (MoM)",
+        "impact": "LOW",
+        "category": "consumption",
+        "prior": 46.8,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-03T20:30:00Z",
+        "event": "Total Vehicle Sales",
+        "impact": "LOW",
+        "category": "consumption",
+        "prior": 16,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-03T21:30:00Z",
+        "event": "API Weekly Crude Oil Stock",
+        "impact": "LOW",
+        "category": "energy",
+        "prior": -2.031,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-04T12:00:00Z",
+        "event": "MBA Mortgage Applications",
+        "impact": "LOW",
+        "category": "housing-market",
+        "prior": 3.4,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-04T13:15:00Z",
+        "event": "ADP Employment Change",
+        "impact": "HIGH",
+        "category": "labor-market",
+        "prior": 90,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-04T13:30:00Z",
+        "event": "Goods and Services Trade Balance",
+        "impact": "LOW",
+        "category": "capital-flows",
+        "prior": -105.6,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-04T13:30:00Z",
+        "event": "Goods Trade Balance",
+        "impact": "LOW",
+        "category": "capital-flows",
+        "prior": -134.9,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-04T14:45:00Z",
+        "event": "S&P Global Composite PMI",
+        "impact": "MEDIUM",
+        "category": "economic-activity",
+        "prior": 57.6,
+        "consensus": 57.6
+      },
+      {
+        "when_utc": "2026-11-04T14:45:00Z",
+        "event": "S&P Global Services PMI",
+        "impact": "LOW",
+        "category": "economic-activity",
+        "prior": 57.9,
+        "consensus": 57.9
+      },
+      {
+        "when_utc": "2026-11-04T15:00:00Z",
+        "event": "ISM Services Employment Index",
+        "impact": "MEDIUM",
+        "category": "labor-market",
+        "prior": 50.1,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-04T15:00:00Z",
+        "event": "ISM Services New Orders Index",
+        "impact": "MEDIUM",
+        "category": "economic-activity",
+        "prior": 59.8,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-04T15:00:00Z",
+        "event": "ISM Services PMI",
+        "impact": "HIGH",
+        "category": "economic-activity",
+        "prior": 54.9,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-04T15:00:00Z",
+        "event": "ISM Services Prices Paid",
+        "impact": "MEDIUM",
+        "category": "inflation",
+        "prior": 74,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-04T15:30:00Z",
+        "event": "EIA Crude Oil Stocks Change",
+        "impact": "LOW",
+        "category": "energy",
+        "prior": -1.462,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-04T15:30:00Z",
+        "event": "EIA Distillate Stocks Change",
+        "impact": "LOW",
+        "category": "energy",
+        "prior": -1.462,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-04T15:30:00Z",
+        "event": "EIA Gasoline Stocks Change",
+        "impact": "LOW",
+        "category": "energy",
+        "prior": 3.87,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-04T15:30:00Z",
+        "event": "EIA Heating Oil Stocks Change",
+        "impact": "LOW",
+        "category": "energy",
+        "prior": 0.164,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-05T10:30:00Z",
+        "event": "Challenger Job Cuts",
+        "impact": "MEDIUM",
+        "category": "labor-market",
+        "prior": 43.281,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-05T13:30:00Z",
+        "event": "Continuing Jobless Claims",
+        "impact": "LOW",
+        "category": "labor-market",
+        "prior": null,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-05T13:30:00Z",
+        "event": "Initial Jobless Claims",
+        "impact": "MEDIUM",
+        "category": "labor-market",
+        "prior": null,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-05T13:30:00Z",
+        "event": "Initial Jobless Claims 4-week average",
+        "impact": "LOW",
+        "category": "labor-market",
+        "prior": null,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-05T13:30:00Z",
+        "event": "Nonfarm Productivity",
+        "impact": "MEDIUM",
+        "category": "labor-market",
+        "prior": 1.4,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-05T13:30:00Z",
+        "event": "Unit Labor Costs",
+        "impact": "MEDIUM",
+        "category": "labor-market",
+        "prior": 1.2,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-05T13:50:00Z",
+        "event": "Fed's Hammack speech",
+        "impact": "MEDIUM",
+        "category": "central-banks",
+        "prior": null,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-05T15:30:00Z",
+        "event": "EIA Natural Gas Storage Change",
+        "impact": "LOW",
+        "category": "energy",
+        "prior": null,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-05T16:30:00Z",
+        "event": "4-Week Bill Auction",
+        "impact": "LOW",
+        "category": "bond-auctions",
+        "prior": null,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-06T09:30:00Z",
+        "event": "Fed's Williams speech",
+        "impact": "MEDIUM",
+        "category": "central-banks",
+        "prior": null,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-06T13:30:00Z",
+        "event": "Average Hourly Earnings (MoM)",
+        "impact": "HIGH",
+        "category": "labor-market",
+        "prior": 0.1,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-06T13:30:00Z",
+        "event": "Average Hourly Earnings (YoY)",
+        "impact": "HIGH",
+        "category": "labor-market",
+        "prior": 3,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-06T13:30:00Z",
+        "event": "Average Weekly Hours",
+        "impact": "LOW",
+        "category": "labor-market",
+        "prior": 34.4,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-06T13:30:00Z",
+        "event": "Labor Force Participation Rate",
+        "impact": "MEDIUM",
+        "category": "labor-market",
+        "prior": 61.8,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-06T13:30:00Z",
+        "event": "Nonfarm Payrolls",
+        "impact": "HIGH",
+        "category": "labor-market",
+        "prior": 29,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-06T13:30:00Z",
+        "event": "U6 Underemployment Rate",
+        "impact": "MEDIUM",
+        "category": "labor-market",
+        "prior": 7.6,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-06T13:30:00Z",
+        "event": "Unemployment Rate",
+        "impact": "MEDIUM",
+        "category": "labor-market",
+        "prior": 4.2,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-06T15:00:00Z",
+        "event": "Michigan Consumer Expectations Index",
+        "impact": "MEDIUM",
+        "category": "consumption",
+        "prior": 48.8,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-06T15:00:00Z",
+        "event": "Michigan Consumer Sentiment Index",
+        "impact": "HIGH",
+        "category": "consumption",
+        "prior": 48,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-06T15:00:00Z",
+        "event": "UoM 1-year Consumer Inflation Expectations",
+        "impact": "MEDIUM",
+        "category": "inflation",
+        "prior": 4.7,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-06T15:00:00Z",
+        "event": "UoM 5-year Consumer Inflation Expectation",
+        "impact": "MEDIUM",
+        "category": "inflation",
+        "prior": 3.5,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-06T18:00:00Z",
+        "event": "Baker Hughes US Oil Rig Count",
+        "impact": "LOW",
+        "category": "energy",
+        "prior": null,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-06T20:00:00Z",
+        "event": "Consumer Credit Change",
+        "impact": "LOW",
+        "category": "inflation",
+        "prior": 8.28,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-06T20:30:00Z",
+        "event": "CFTC Gold NC Net Positions",
+        "impact": "LOW",
+        "category": "capital-flows",
+        "prior": null,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-06T20:30:00Z",
+        "event": "CFTC Oil NC Net Positions",
+        "impact": "LOW",
+        "category": "capital-flows",
+        "prior": null,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-06T20:30:00Z",
+        "event": "CFTC S&P 500 NC Net Positions",
+        "impact": "LOW",
+        "category": "capital-flows",
+        "prior": null,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-09T15:00:00Z",
+        "event": "Fed's Goolsbee speech",
+        "impact": "MEDIUM",
+        "category": "central-banks",
+        "prior": null,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-09T15:00:00Z",
+        "event": "Wholesale Inventories",
+        "impact": "LOW",
+        "category": "economic-activity",
+        "prior": 0.6,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-09T16:30:00Z",
+        "event": "3-Month Bill Auction",
+        "impact": "LOW",
+        "category": "bond-auctions",
+        "prior": null,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-09T16:30:00Z",
+        "event": "6-Month Bill Auction",
+        "impact": "LOW",
+        "category": "bond-auctions",
+        "prior": null,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-09T18:00:00Z",
+        "event": "3-Year Note Auction",
+        "impact": "LOW",
+        "category": "bond-auctions",
+        "prior": 4.932,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-10T11:00:00Z",
+        "event": "NFIB Business Optimism Index",
+        "impact": "LOW",
+        "category": "economic-activity",
+        "prior": 97.9,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-10T13:15:00Z",
+        "event": "ADP Employment Change 4-week average",
+        "impact": "MEDIUM",
+        "category": "labor-market",
+        "prior": 16.8,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-10T13:30:00Z",
+        "event": "Consumer Price Index (MoM)",
+        "impact": "HIGH",
+        "category": "inflation",
+        "prior": 0.6,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-10T13:30:00Z",
+        "event": "Consumer Price Index (YoY)",
+        "impact": "HIGH",
+        "category": "inflation",
+        "prior": 3.7,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-10T13:30:00Z",
+        "event": "Consumer Price Index Core s.a",
+        "impact": "LOW",
+        "category": "inflation",
+        "prior": 338.9,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-10T13:30:00Z",
+        "event": "Consumer Price Index ex Food & Energy (MoM)",
+        "impact": "HIGH",
+        "category": "inflation",
+        "prior": 0.3,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-10T13:30:00Z",
+        "event": "Consumer Price Index ex Food & Energy (YoY)",
+        "impact": "HIGH",
+        "category": "inflation",
+        "prior": 2.6,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-10T13:30:00Z",
+        "event": "Consumer Price Index n.s.a (MoM)",
+        "impact": "LOW",
+        "category": "inflation",
+        "prior": 336.94,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-10T13:55:00Z",
+        "event": "Redbook Index (YoY)",
+        "impact": "LOW",
+        "category": "consumption",
+        "prior": null,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-10T17:00:00Z",
+        "event": "USDA WASDE Report",
+        "impact": "LOW",
+        "category": "economic-activity",
+        "prior": null,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-10T21:30:00Z",
+        "event": "API Weekly Crude Oil Stock",
+        "impact": "LOW",
+        "category": "energy",
+        "prior": null,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-11T05:00:00Z",
+        "event": "Veterans Day",
+        "impact": "NONE",
+        "category": "holidays",
+        "prior": null,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-11T12:00:00Z",
+        "event": "MBA Mortgage Applications",
+        "impact": "LOW",
+        "category": "housing-market",
+        "prior": null,
+        "consensus": null
+      },
+      {
+        "when_utc": "2026-11-11T18:00:00Z",
+        "event": "10-Year Note Auction",
+        "impact": "LOW",
+        "category": "bond-auctions",
+        "prior": 5.3,
+        "consensus": null
+      }
+    ]
+  }
+}

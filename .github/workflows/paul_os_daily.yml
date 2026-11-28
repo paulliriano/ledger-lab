@@ -1,0 +1,48 @@
+name: Paul OS 24/7 Autonomous Runner
+
+on:
+  schedule:
+    - cron: '0 11 * * *'       # 6:00 AM ET Daily Briefing
+    - cron: '13 1 * * 2-6'     # 8:13 PM ET Weekday EOD Paper Run
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run-pipeline:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Dependencies
+        run: |
+          pip install requests tomli twilio
+
+      - name: Run Quant Desk & Risk Pipeline
+        env:
+          ALPHAVANTAGE_API_KEY: ${{ secrets.ALPHAVANTAGE_API_KEY }}
+        run: |
+          python main.py
+
+      - name: Ring Paul on Pipeline Failure
+        if: failure()
+        env:
+          TWILIO_ACCOUNT_SID: ${{ secrets.TWILIO_ACCOUNT_SID }}
+          TWILIO_AUTH_TOKEN: ${{ secrets.TWILIO_AUTH_TOKEN }}
+          TWILIO_PHONE_NUMBER: ${{ secrets.TWILIO_PHONE_NUMBER }}
+        run: |
+          python scripts/voice_caller.py "Emergency alert: daily cloud pipeline failed. Check GitHub."
+
+      - name: Commit & Push State Updates
+        run: |
+          git config user.name "Paul OS Cloud Bot"
+          git config user.email "paulliriano973@gmail.com"
+          git add hub/ lab_control/
+          git diff --staged --quiet || (git commit -m "Automated daily state update [skip ci]" && git push)

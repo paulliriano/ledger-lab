@@ -1,0 +1,42 @@
+# secrets: never commit
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+
+# private financial data: never commit
+data/private/
+data/imports/
+*.ofx
+*.qfx
+*_export.csv
+statements/
+
+# runtime state and logs (may contain account-level detail)
+state/
+logs/
+*.sqlite
+*.db
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# os / editors
+.DS_Store
+.obsidian/workspace*.json
+.idea/
+.vscode/
+
+# third-party daily bars (Yahoo-derived, from public GitHub caches); re-fetch with the sources listed in scripts/daily_study.py
+data/daily/

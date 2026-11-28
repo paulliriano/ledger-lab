@@ -1,0 +1,20 @@
+# Strategies the scheduled runs know about. Human-owned.
+# status: research_only | paper_forward_test | rejected
+# Only paper_forward_test strategies may create PAPER orders, and only through the risk engine.
+
+[[strategy]]
+id = "spy_sma_10"
+status = "rejected"
+symbol = "SPY"
+rule = "sma_trend"
+lookback_months = 10
+note = "Rejected 2026-10-28: trailed buy and hold out of sample and in the holdout (docs/BACKTEST_REVIEW.md)."
+
+[[strategy]]
+id = "spy_abs_mom_12"
+status = "paper_forward_test"
+symbol = "SPY"
+rule = "abs_momentum"
+lookback_months = 12
+notional_usd = 150.0
+note = "NOT validated out of sample. Forward PAPER test only, to exercise the pipeline and collect evidence."

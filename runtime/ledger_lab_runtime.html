@@ -1,0 +1,282 @@
+<title>Ledger Lab Runtime</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700&family=IBM+Plex+Mono:wght@400;600&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+/* Layout: one narrow operations column. Status strip on top, controls next, then the run ledger. */
+:root {
+  --bg: #f5f6f4; --panel: #ffffff; --fg: #1d2421; --muted: #5d6963; --line: #d9dfdb;
+  --accent: #2f6b4f; --accent-ink: #ffffff; --ok: #237047; --warn: #9a6a00; --bad: #b3261e; --paper: #e8efe9;
+  --display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121614; --panel: #1a201d; --fg: #e3e9e5; --muted: #9aa8a0; --line: #2c3530;
+  --accent: #6fbf93; --accent-ink: #0d1411; --ok: #6fcf97; --warn: #e2b54a; --bad: #f2867c; --paper: #1f2a24; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121614; --panel: #1a201d; --fg: #e3e9e5; --muted: #9aa8a0; --line: #2c3530;
+  --accent: #6fbf93; --accent-ink: #0d1411; --ok: #6fcf97; --warn: #e2b54a; --bad: #f2867c; --paper: #1f2a24; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 16px/1.5 var(--body); }
+.wrap { max-width: 920px; margin: 0 auto; padding-block: 24px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 20px; }
+h1 { font: 700 1.75rem/1.15 var(--display); margin: 0; letter-spacing: -0.01em; text-wrap: balance; }
+h2 { font: 600 1.05rem/1.3 var(--display); margin: 0; }
+.sub { color: var(--muted); margin: 4px 0 0; max-width: 65ch; }
+.strip { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { font: 600 0.78rem/1 var(--mono); letter-spacing: 0.04em; text-transform: uppercase; padding: 7px 10px;
+  border-radius: 999px; border: 1px solid var(--line); background: var(--panel); }
+.chip.ok { color: var(--ok); } .chip.warn { color: var(--warn); } .chip.bad { color: var(--bad); border-color: var(--bad); }
+.chip.paper { background: var(--paper); color: var(--accent); border-color: transparent; }
+section { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 18px; display: grid; gap: 12px; min-width: 0; }
+.note { color: var(--muted); font-size: 0.92rem; margin: 0; }
+.row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+button { font: 600 0.95rem var(--body); padding: 9px 14px; border-radius: 8px; border: 1px solid var(--line);
+  background: var(--panel); color: var(--fg); cursor: pointer; }
+button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+button.danger { background: var(--bad); color: #fff; border-color: var(--bad); }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+label { display: grid; gap: 4px; font-size: 0.85rem; color: var(--muted); }
+input, select { font: 1rem var(--body); padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line);
+  background: var(--bg); color: var(--fg); min-width: 0; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 10px; }
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+th { text-align: left; font: 600 0.72rem var(--mono); text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted);
+  padding: 6px 8px; border-bottom: 1px solid var(--line); }
+td { padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top; font-variant-numeric: tabular-nums; }
+td.mono, .mono { font-family: var(--mono); font-size: 0.85rem; }
+pre { font: 0.82rem/1.5 var(--mono); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 12px;
+  max-height: 360px; overflow: auto; white-space: pre-wrap; margin: 0; }
+.msg { font-size: 0.9rem; min-height: 1.2em; margin: 0; }
+.msg.ok { color: var(--ok); } .msg.bad { color: var(--bad); }
+.empty { color: var(--muted); font-style: italic; margin: 0; }
+details summary { cursor: pointer; font-weight: 600; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>Ledger Lab Runtime</h1>
+    <p class="sub">Control room for the scheduled paper-trading runs. Nothing on this page can place a real order: the lab is PAPER only and live execution does not exist in this build.</p>
+  </header>
+
+  <div class="strip" aria-live="polite">
+    <span class="chip paper" id="chip-mode">Mode: waiting for first run</span>
+    <span class="chip" id="chip-kill">Kill switch: loading</span>
+    <span class="chip" id="chip-policy">Policy: loading</span>
+    <span class="chip" id="chip-last">Last run: none yet</span>
+  </div>
+
+  <section aria-labelledby="h-control">
+    <h2 id="h-control">Stop and pause</h2>
+    <p class="note">The kill switch stops every scheduled run at its first step and blocks new paper orders. Pausing skips runs without calling it an emergency. Both take effect at the next run.</p>
+    <div class="row">
+      <button class="danger" id="btn-kill">Engage kill switch</button>
+      <button id="btn-pause">Pause scheduled runs</button>
+      <label style="flex:1 1 220px">Reason (kept with the change)
+        <input id="in-reason" maxlength="200" placeholder="e.g. checking a reconciliation alert">
+      </label>
+    </div>
+    <p class="msg" id="msg-control"></p>
+  </section>
+
+  <section aria-labelledby="h-policy">
+    <h2 id="h-policy">Approve the paper risk policy</h2>
+    <p class="note">Paper orders stay blocked until you approve the exact policy text below. Any edit to the file changes its fingerprint and blocks orders again until you re-approve.</p>
+    <details><summary>Show policy (config/risk_policy.toml)</summary><pre id="policy-text">Waiting for the code bundle.</pre></details>
+    <p class="mono note">Fingerprint: <span id="policy-sha">not loaded</span></p>
+    <label>Type exactly: I approve this risk policy
+      <input id="in-phrase" autocomplete="off">
+    </label>
+    <div class="row"><button class="primary" id="btn-approve" disabled>Approve this policy</button></div>
+    <p class="msg" id="msg-policy"></p>
+  </section>
+
+  <section aria-labelledby="h-ticket">
+    <h2 id="h-ticket">Paper order ticket</h2>
+    <p class="note">PAPER only. Fills at the next market close through the risk engine: $200 sleeve for single stocks at cost, $200 max per order, no shorting, fresh quotes only. Rejections are logged with the reason.</p>
+    <form id="ticket" class="grid2">
+      <label>Symbol <input id="t-symbol" required maxlength="5" pattern="[A-Za-z]{1,5}" placeholder="SMCI"></label>
+      <label>Side <select id="t-side"><option value="buy">Buy</option><option value="sell">Sell</option></select></label>
+      <label>Dollars <input id="t-usd" required type="number" min="1" max="200" step="1" placeholder="50"></label>
+      <label>Why (your thesis) <input id="t-reason" maxlength="200" placeholder="one line"></label>
+      <div class="row" style="grid-column:1/-1"><button class="primary" type="submit" id="t-submit">Queue paper ticket</button></div>
+    </form>
+    <p class="msg" id="msg-ticket"></p>
+    <div class="scroll"><table><thead><tr><th>Queued</th><th>Ticket</th><th>Result</th></tr></thead><tbody id="tickets"></tbody></table></div>
+    <p class="empty" id="tickets-empty">No tickets yet. Queue one above to test an idea on paper.</p>
+  </section>
+
+  <section aria-labelledby="h-paper">
+    <h2 id="h-paper">Paper account</h2>
+    <div class="grid2" id="paper-stats"></div>
+    <p class="empty" id="paper-empty">Appears after the first end-of-day run with an approved policy.</p>
+  </section>
+
+  <section aria-labelledby="h-runs">
+    <h2 id="h-runs">Run ledger</h2>
+    <p class="note">Every scheduled run writes a new record here. Runs never overwrite earlier records.</p>
+    <div class="scroll"><table><thead><tr><th>Run</th><th>Status</th><th>Sources failed</th><th>Orders</th><th>Alerts</th></tr></thead><tbody id="runs"></tbody></table></div>
+    <p class="empty" id="runs-empty">No runs yet. The first end-of-day run fills this in after the 4:35 PM ET close run.</p>
+  </section>
+
+  <section aria-labelledby="h-report">
+    <h2 id="h-report">Latest reports</h2>
+    <div class="row" id="report-tabs"></div>
+    <pre id="report-body">No report yet.</pre>
+  </section>
+</div>
+
+<script>
+(async () => {
+  const $ = (id) => document.getElementById(id);
+  const say = (id, text, cls) => { const el = $(id); el.textContent = text; el.className = 'msg ' + (cls || ''); };
+  const fmt$ = (n) => (typeof n === 'number' ? n.toLocaleString('en-US', {style: 'currency', currency: 'USD'}) : '—');
+  const db = await claude.use('db');
+  const user = await claude.use('user');
+  if (!db) {
+    ['btn-kill', 'btn-pause', 'btn-approve', 't-submit'].forEach((id) => { $(id).disabled = true; });
+    say('msg-control', 'Sign in to Claude to see and control the runtime.', 'bad');
+    return;
+  }
+  const me = user ? await user.id() : 'unknown';
+  const canWrite = user ? (await user.canEdit()) : false;
+  if (!canWrite) ['btn-kill', 'btn-pause', 'btn-approve', 't-submit'].forEach((id) => { $(id).disabled = true; });
+
+  // ---------- control ----------
+  let control = {};
+  const ctlRef = db.doc('lab_control/control');
+  const drawControl = () => {
+    const k = !!control.kill_switch, p = !!control.paused;
+    $('chip-kill').textContent = k ? 'Kill switch: ON' : (p ? 'Runs: paused' : 'Kill switch: off');
+    $('chip-kill').className = 'chip ' + (k ? 'bad' : (p ? 'warn' : 'ok'));
+    $('btn-kill').textContent = k ? 'Release kill switch' : 'Engage kill switch';
+    $('btn-kill').className = k ? '' : 'danger';
+    $('btn-pause').textContent = p ? 'Resume scheduled runs' : 'Pause scheduled runs';
+  };
+  ctlRef.onSnapshot((s) => { control = s.exists ? (s.data() || {}) : {}; drawControl(); });
+  const writeControl = async (patch, done) => {
+    const reason = $('in-reason').value.trim();
+    if (patch.kill_switch === false && !reason) { say('msg-control', 'Write a reason before releasing the kill switch.', 'bad'); return; }
+    try {
+      await ctlRef.set({...control, ...patch, reason: reason || patch.default_reason || '', by: me, at: new Date().toISOString()});
+      say('msg-control', done, 'ok'); $('in-reason').value = '';
+    } catch (e) { say('msg-control', 'Not saved: ' + (e.message || e.code || 'error') + '. Try again.', 'bad'); }
+  };
+  $('btn-kill').addEventListener('click', () => {
+    const on = !control.kill_switch;
+    writeControl({kill_switch: on, default_reason: 'engaged from runtime page'}, on ? 'Kill switch engaged. The next run will stop at its first step.' : 'Kill switch released.');
+  });
+  $('btn-pause').addEventListener('click', () => {
+    const on = !control.paused;
+    writeControl({paused: on, default_reason: on ? 'paused from runtime page' : 'resumed'}, on ? 'Runs paused.' : 'Runs resumed.');
+  });
+
+  // ---------- policy ----------
+  const PHRASE = 'I approve this risk policy';
+  let policySha = null, approval = null;
+  const sha256 = async (text) => {
+    const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
+    return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
+  };
+  const drawPolicy = () => {
+    const ok = approval && policySha && approval.sha256 === policySha;
+    $('chip-policy').textContent = ok ? 'Policy: approved' : 'Policy: not approved';
+    $('chip-policy').className = 'chip ' + (ok ? 'ok' : 'warn');
+    $('btn-approve').disabled = !canWrite || !policySha || $('in-phrase').value.trim() !== PHRASE;
+  };
+  db.doc('lab_code/config__risk_policy.toml').onSnapshot(async (s) => {
+    const d = s.exists ? s.data() : null;
+    if (!d) { $('policy-text').textContent = 'Code bundle not uploaded yet.'; return; }
+    $('policy-text').textContent = d.text;
+    policySha = await sha256(d.text);
+    $('policy-sha').textContent = policySha.slice(0, 16) + '…';
+    drawPolicy();
+  });
+  db.doc('lab_control/policy_approval').onSnapshot((s) => { approval = s.exists ? s.data() : null; drawPolicy(); });
+  $('in-phrase').addEventListener('input', drawPolicy);
+  $('btn-approve').addEventListener('click', async () => {
+    if ($('in-phrase').value.trim() !== PHRASE || !policySha) return;
+    try {
+      await db.doc('lab_control/policy_approval').set({sha256: policySha, approved_by: me, approved_at: new Date().toISOString(), phrase: PHRASE});
+      say('msg-policy', 'Approved. Paper orders can fill from the next run.', 'ok'); $('in-phrase').value = ''; drawPolicy();
+    } catch (e) { say('msg-policy', 'Not saved: ' + (e.message || e.code || 'error'), 'bad'); }
+  });
+
+  // ---------- runs, reports, paper, tickets ----------
+  let runs = [], tickets = [];
+  const ticketResults = () => {
+    const out = {};
+    runs.forEach((r) => (r.orders_executed || []).forEach((o) => { if (o.ticket_id) out[o.ticket_id] = o; }));
+    return out;
+  };
+  const drawTickets = () => {
+    const res = ticketResults(), body = $('tickets');
+    body.replaceChildren(...tickets.map((t) => {
+      const tr = document.createElement('tr');
+      const r = res[t.id];
+      [new Date(t.created_at).toLocaleString(), `${t.side} ${t.symbol} $${t.usd}`, r ? (r.status + (r.reasons ? ' · ' + r.reasons.join('; ') : '')) : 'waiting for next close']
+        .forEach((v, i) => { const td = document.createElement('td'); td.textContent = v; if (i === 1) td.className = 'mono'; tr.appendChild(td); });
+      return tr;
+    }));
+    $('tickets-empty').hidden = tickets.length > 0;
+  };
+  db.collection('lab_tickets').orderBy('created_at', 'desc').limit(30).onSnapshot((q) => {
+    tickets = q.docs.map((d) => ({id: d.id, ...d.data()})); drawTickets();
+  });
+  $('ticket').addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    const symbol = $('t-symbol').value.trim().toUpperCase(), usd = Number($('t-usd').value);
+    if (!/^[A-Z]{1,5}$/.test(symbol) || !(usd > 0 && usd <= 200)) { say('msg-ticket', 'Use a 1 to 5 letter ticker and $1 to $200.', 'bad'); return; }
+    try {
+      await db.collection('lab_tickets').add({symbol, side: $('t-side').value, usd, reason: $('t-reason').value.trim(),
+        created_at: new Date().toISOString(), created_by: me});
+      say('msg-ticket', `Queued: ${$('t-side').value} ${symbol} $${usd}. It fills or is rejected at the next close.`, 'ok');
+      $('ticket').reset();
+    } catch (e) { say('msg-ticket', 'Not saved: ' + (e.message || e.code || 'error'), 'bad'); }
+  });
+
+  const drawRuns = () => {
+    const body = $('runs');
+    body.replaceChildren(...runs.map((r) => {
+      const tr = document.createElement('tr');
+      const orders = (r.orders_executed || []).map((o) => `${o.side} ${o.symbol} ${o.status}`).join(', ') || '—';
+      [r.run_id || '?', r.status || '?', (r.sources_failed || []).length, orders, r.alerts_new ?? 0].forEach((v, i) => {
+        const td = document.createElement('td'); td.textContent = String(v); if (i === 0) td.className = 'mono'; tr.appendChild(td); });
+      return tr;
+    }));
+    $('runs-empty').hidden = runs.length > 0;
+    const last = runs[0];
+    if (last) {
+      $('chip-last').textContent = `Last run: ${last.run_id} ${last.status}`;
+      $('chip-last').className = 'chip ' + (last.status === 'OK' ? 'ok' : (last.status === 'PARTIAL' || last.status === 'SKIPPED' ? 'warn' : 'bad'));
+      if (last.mode) $('chip-mode').textContent = last.mode;
+    }
+    const withPaper = runs.find((r) => r.paper_summary);
+    const stats = $('paper-stats');
+    if (withPaper) {
+      const p = withPaper.paper_summary;
+      const cells = [['Equity (PAPER)', fmt$(p.equity)], ['Cash', fmt$(p.cash)], ['Sleeve used of $200', fmt$(p.speculative_at_cost)],
+        ['Fills / rejections', `${p.fills} / ${p.rejections}`]];
+      stats.replaceChildren(...cells.map(([k, v]) => { const d = document.createElement('div'); const a = document.createElement('div');
+        a.className = 'note'; a.textContent = k; const b = document.createElement('div'); b.className = 'mono'; b.style.fontSize = '1.2rem';
+        b.textContent = v; d.append(a, b); return d; }));
+      $('paper-empty').hidden = true;
+    }
+    drawTickets();
+  };
+  db.collection('lab_runs').orderBy('finished', 'desc').limit(25).onSnapshot((q) => { runs = q.docs.map((d) => d.data()); drawRuns(); });
+
+  db.collection('lab_reports').orderBy('finished', 'desc').limit(1).onSnapshot((q) => {
+    const doc = q.docs[0]; const tabs = $('report-tabs');
+    if (!doc) { tabs.replaceChildren(); return; }
+    const files = doc.data().files || {};
+    const names = Object.keys(files);
+    const show = (n) => { $('report-body').textContent = files[n]; [...tabs.children].forEach((b) => b.setAttribute('aria-pressed', String(b.textContent === n))); };
+    tabs.replaceChildren(...names.map((n) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = n; b.addEventListener('click', () => show(n)); return b; }));
+    if (names.length) show(names.includes('eod_review.md') ? 'eod_review.md' : names[0]);
+  });
+})();
+</script>

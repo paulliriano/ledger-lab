@@ -1,0 +1,1618 @@
+{
+ "books": [
+  {
+   "universe": "all assets (42)",
+   "book": "hold equal weight",
+   "window": "2020-2022",
+   "cagr": 0.0523,
+   "sharpe": 0.38,
+   "max_drawdown": -0.278,
+   "in_market": 1.0,
+   "turnover_per_year": 0.3
+  },
+  {
+   "universe": "all assets (42)",
+   "book": "hold equal weight",
+   "window": "2023-2026",
+   "cagr": 0.1475,
+   "sharpe": 1.38,
+   "max_drawdown": -0.1059,
+   "in_market": 1.0,
+   "turnover_per_year": 0.3
+  },
+  {
+   "universe": "all assets (42)",
+   "book": "trend book (40-week)",
+   "window": "2020-2022",
+   "cagr": 0.032,
+   "sharpe": 0.44,
+   "max_drawdown": -0.1187,
+   "in_market": 0.58,
+   "turnover_per_year": 4.0
+  },
+  {
+   "universe": "all assets (42)",
+   "book": "trend book (40-week)",
+   "window": "2023-2026",
+   "cagr": 0.0765,
+   "sharpe": 1.0,
+   "max_drawdown": -0.0686,
+   "in_market": 0.77,
+   "turnover_per_year": 4.4
+  },
+  {
+   "universe": "all assets (42)",
+   "book": "momentum rotation (top 5)",
+   "window": "2020-2022",
+   "cagr": 0.0116,
+   "sharpe": 0.16,
+   "max_drawdown": -0.2579,
+   "in_market": 0.97,
+   "turnover_per_year": 20.2
+  },
+  {
+   "universe": "all assets (42)",
+   "book": "momentum rotation (top 5)",
+   "window": "2023-2026",
+   "cagr": 0.1188,
+   "sharpe": 0.64,
+   "max_drawdown": -0.2797,
+   "in_market": 0.99,
+   "turnover_per_year": 18.5
+  },
+  {
+   "universe": "GTAA-5 (5)",
+   "book": "hold equal weight",
+   "window": "2020-2022",
+   "cagr": 0.0494,
+   "sharpe": 0.37,
+   "max_drawdown": -0.2661,
+   "in_market": 1.0,
+   "turnover_per_year": 0.3
+  },
+  {
+   "universe": "GTAA-5 (5)",
+   "book": "hold equal weight",
+   "window": "2023-2026",
+   "cagr": 0.1239,
+   "sharpe": 1.3,
+   "max_drawdown": -0.1055,
+   "in_market": 1.0,
+   "turnover_per_year": 0.3
+  },
+  {
+   "universe": "GTAA-5 (5)",
+   "book": "trend book (40-week)",
+   "window": "2020-2022",
+   "cagr": 0.0661,
+   "sharpe": 0.86,
+   "max_drawdown": -0.0949,
+   "in_market": 0.57,
+   "turnover_per_year": 3.5
+  },
+  {
+   "universe": "GTAA-5 (5)",
+   "book": "trend book (40-week)",
+   "window": "2023-2026",
+   "cagr": 0.0629,
+   "sharpe": 0.94,
+   "max_drawdown": -0.0901,
+   "in_market": 0.75,
+   "turnover_per_year": 4.2
+  }
+ ],
+ "per_asset": [
+  {
+   "symbol": "AGG",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": -0.0304,
+    "sharpe": -0.4,
+    "max_drawdown": -0.1845,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": -0.005,
+    "sharpe": -0.08,
+    "max_drawdown": -0.0956,
+    "in_market": 0.51,
+    "turnover_per_year": 3.3
+   }
+  },
+  {
+   "symbol": "AGG",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.032,
+    "sharpe": 0.59,
+    "max_drawdown": -0.0737,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0107,
+    "sharpe": 0.25,
+    "max_drawdown": -0.0571,
+    "in_market": 0.81,
+    "turnover_per_year": 5.5
+   }
+  },
+  {
+   "symbol": "CPER",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": 0.0998,
+    "sharpe": 0.5,
+    "max_drawdown": -0.3475,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.1032,
+    "sharpe": 0.61,
+    "max_drawdown": -0.1894,
+    "in_market": 0.61,
+    "turnover_per_year": 3.3
+   }
+  },
+  {
+   "symbol": "CPER",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.1445,
+    "sharpe": 0.64,
+    "max_drawdown": -0.2479,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.02,
+    "sharpe": 0.21,
+    "max_drawdown": -0.3327,
+    "in_market": 0.76,
+    "turnover_per_year": 6.9
+   }
+  },
+  {
+   "symbol": "DBA",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": 0.0727,
+    "sharpe": 0.55,
+    "max_drawdown": -0.2038,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0837,
+    "sharpe": 0.76,
+    "max_drawdown": -0.1133,
+    "in_market": 0.64,
+    "turnover_per_year": 2.0
+   }
+  },
+  {
+   "symbol": "DBA",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.1517,
+    "sharpe": 1.11,
+    "max_drawdown": -0.1241,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0953,
+    "sharpe": 0.78,
+    "max_drawdown": -0.1277,
+    "in_market": 0.82,
+    "turnover_per_year": 3.6
+   }
+  },
+  {
+   "symbol": "DBC",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": 0.1514,
+    "sharpe": 0.73,
+    "max_drawdown": -0.3553,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.1585,
+    "sharpe": 0.88,
+    "max_drawdown": -0.2202,
+    "in_market": 0.69,
+    "turnover_per_year": 4.0
+   }
+  },
+  {
+   "symbol": "DBC",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.1102,
+    "sharpe": 0.71,
+    "max_drawdown": -0.1654,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.066,
+    "sharpe": 0.54,
+    "max_drawdown": -0.1862,
+    "in_market": 0.6,
+    "turnover_per_year": 3.6
+   }
+  },
+  {
+   "symbol": "DBP",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": 0.0392,
+    "sharpe": 0.29,
+    "max_drawdown": -0.2839,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": -0.034,
+    "sharpe": -0.14,
+    "max_drawdown": -0.2887,
+    "in_market": 0.51,
+    "turnover_per_year": 5.7
+   }
+  },
+  {
+   "symbol": "DBP",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.2614,
+    "sharpe": 1.12,
+    "max_drawdown": -0.3334,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.2186,
+    "sharpe": 1.02,
+    "max_drawdown": -0.2923,
+    "in_market": 0.89,
+    "turnover_per_year": 2.5
+   }
+  },
+  {
+   "symbol": "DIA",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": 0.0713,
+    "sharpe": 0.4,
+    "max_drawdown": -0.3694,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0158,
+    "sharpe": 0.19,
+    "max_drawdown": -0.2094,
+    "in_market": 0.65,
+    "turnover_per_year": 4.3
+   }
+  },
+  {
+   "symbol": "DIA",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.1537,
+    "sharpe": 1.14,
+    "max_drawdown": -0.1587,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.1006,
+    "sharpe": 0.93,
+    "max_drawdown": -0.0922,
+    "in_market": 0.89,
+    "turnover_per_year": 4.1
+   }
+  },
+  {
+   "symbol": "EEM",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": -0.0347,
+    "sharpe": -0.0,
+    "max_drawdown": -0.3987,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0184,
+    "sharpe": 0.21,
+    "max_drawdown": -0.1727,
+    "in_market": 0.41,
+    "turnover_per_year": 2.0
+   }
+  },
+  {
+   "symbol": "EEM",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.1739,
+    "sharpe": 0.94,
+    "max_drawdown": -0.1725,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.103,
+    "sharpe": 0.64,
+    "max_drawdown": -0.1717,
+    "in_market": 0.87,
+    "turnover_per_year": 4.1
+   }
+  },
+  {
+   "symbol": "EFA",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": 0.0109,
+    "sharpe": 0.16,
+    "max_drawdown": -0.3382,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0117,
+    "sharpe": 0.16,
+    "max_drawdown": -0.1899,
+    "in_market": 0.59,
+    "turnover_per_year": 3.0
+   }
+  },
+  {
+   "symbol": "EFA",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.1671,
+    "sharpe": 1.11,
+    "max_drawdown": -0.1403,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0924,
+    "sharpe": 0.72,
+    "max_drawdown": -0.1892,
+    "in_market": 0.89,
+    "turnover_per_year": 3.0
+   }
+  },
+  {
+   "symbol": "EWA",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": 0.0367,
+    "sharpe": 0.27,
+    "max_drawdown": -0.4566,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": -0.0098,
+    "sharpe": 0.0,
+    "max_drawdown": -0.2214,
+    "in_market": 0.59,
+    "turnover_per_year": 5.0
+   }
+  },
+  {
+   "symbol": "EWA",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.1107,
+    "sharpe": 0.67,
+    "max_drawdown": -0.2187,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0518,
+    "sharpe": 0.41,
+    "max_drawdown": -0.187,
+    "in_market": 0.81,
+    "turnover_per_year": 4.1
+   }
+  },
+  {
+   "symbol": "EWC",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": 0.0522,
+    "sharpe": 0.32,
+    "max_drawdown": -0.4285,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0931,
+    "sharpe": 0.75,
+    "max_drawdown": -0.1197,
+    "in_market": 0.65,
+    "turnover_per_year": 1.3
+   }
+  },
+  {
+   "symbol": "EWC",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.1998,
+    "sharpe": 1.3,
+    "max_drawdown": -0.1284,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.1141,
+    "sharpe": 0.86,
+    "max_drawdown": -0.1544,
+    "in_market": 0.9,
+    "turnover_per_year": 3.0
+   }
+  },
+  {
+   "symbol": "EWG",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": -0.0278,
+    "sharpe": 0.05,
+    "max_drawdown": -0.434,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": -0.0247,
+    "sharpe": -0.12,
+    "max_drawdown": -0.1918,
+    "in_market": 0.54,
+    "turnover_per_year": 3.0
+   }
+  },
+  {
+   "symbol": "EWG",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.1786,
+    "sharpe": 1.04,
+    "max_drawdown": -0.158,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.1069,
+    "sharpe": 0.72,
+    "max_drawdown": -0.1957,
+    "in_market": 0.89,
+    "turnover_per_year": 3.6
+   }
+  },
+  {
+   "symbol": "EWJ",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": -0.0126,
+    "sharpe": 0.04,
+    "max_drawdown": -0.3319,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.008,
+    "sharpe": 0.13,
+    "max_drawdown": -0.1413,
+    "in_market": 0.54,
+    "turnover_per_year": 5.0
+   }
+  },
+  {
+   "symbol": "EWJ",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.1959,
+    "sharpe": 1.05,
+    "max_drawdown": -0.1463,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.058,
+    "sharpe": 0.41,
+    "max_drawdown": -0.3282,
+    "in_market": 0.9,
+    "turnover_per_year": 3.6
+   }
+  },
+  {
+   "symbol": "EWU",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": 0.0023,
+    "sharpe": 0.14,
+    "max_drawdown": -0.4229,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": -0.0469,
+    "sharpe": -0.32,
+    "max_drawdown": -0.2093,
+    "in_market": 0.55,
+    "turnover_per_year": 4.3
+   }
+  },
+  {
+   "symbol": "EWU",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.1647,
+    "sharpe": 1.14,
+    "max_drawdown": -0.1262,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0996,
+    "sharpe": 0.78,
+    "max_drawdown": -0.171,
+    "in_market": 0.9,
+    "turnover_per_year": 3.6
+   }
+  },
+  {
+   "symbol": "EWZ",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": -0.1022,
+    "sharpe": -0.0,
+    "max_drawdown": -0.5701,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": -0.128,
+    "sharpe": -0.49,
+    "max_drawdown": -0.4204,
+    "in_market": 0.48,
+    "turnover_per_year": 7.4
+   }
+  },
+  {
+   "symbol": "EWZ",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.1298,
+    "sharpe": 0.63,
+    "max_drawdown": -0.3131,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.036,
+    "sharpe": 0.28,
+    "max_drawdown": -0.2345,
+    "in_market": 0.64,
+    "turnover_per_year": 6.0
+   }
+  },
+  {
+   "symbol": "FXI",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": -0.1196,
+    "sharpe": -0.2,
+    "max_drawdown": -0.61,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": -0.0155,
+    "sharpe": -0.03,
+    "max_drawdown": -0.2163,
+    "in_market": 0.36,
+    "turnover_per_year": 3.3
+   }
+  },
+  {
+   "symbol": "FXI",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.0554,
+    "sharpe": 0.33,
+    "max_drawdown": -0.3452,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0182,
+    "sharpe": 0.19,
+    "max_drawdown": -0.3367,
+    "in_market": 0.61,
+    "turnover_per_year": 3.8
+   }
+  },
+  {
+   "symbol": "GDX",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": 0.0104,
+    "sharpe": 0.25,
+    "max_drawdown": -0.4996,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": -0.2236,
+    "sharpe": -0.75,
+    "max_drawdown": -0.5508,
+    "in_market": 0.41,
+    "turnover_per_year": 5.7
+   }
+  },
+  {
+   "symbol": "GDX",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.3776,
+    "sharpe": 1.04,
+    "max_drawdown": -0.3887,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.2158,
+    "sharpe": 0.75,
+    "max_drawdown": -0.3316,
+    "in_market": 0.77,
+    "turnover_per_year": 5.2
+   }
+  },
+  {
+   "symbol": "GLD",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": 0.0456,
+    "sharpe": 0.35,
+    "max_drawdown": -0.2204,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": -0.0337,
+    "sharpe": -0.2,
+    "max_drawdown": -0.2857,
+    "in_market": 0.55,
+    "turnover_per_year": 8.4
+   }
+  },
+  {
+   "symbol": "GLD",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.2615,
+    "sharpe": 1.27,
+    "max_drawdown": -0.2646,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.2141,
+    "sharpe": 1.13,
+    "max_drawdown": -0.2365,
+    "in_market": 0.89,
+    "turnover_per_year": 2.5
+   }
+  },
+  {
+   "symbol": "IEF",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": -0.0381,
+    "sharpe": -0.46,
+    "max_drawdown": -0.2267,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0144,
+    "sharpe": 0.35,
+    "max_drawdown": -0.06,
+    "in_market": 0.39,
+    "turnover_per_year": 4.0
+   }
+  },
+  {
+   "symbol": "IEF",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.0189,
+    "sharpe": 0.3,
+    "max_drawdown": -0.1016,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": -0.0159,
+    "sharpe": -0.27,
+    "max_drawdown": -0.1081,
+    "in_market": 0.69,
+    "turnover_per_year": 6.0
+   }
+  },
+  {
+   "symbol": "INDA",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": 0.0867,
+    "sharpe": 0.43,
+    "max_drawdown": -0.438,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0689,
+    "sharpe": 0.54,
+    "max_drawdown": -0.1913,
+    "in_market": 0.65,
+    "turnover_per_year": 5.3
+   }
+  },
+  {
+   "symbol": "INDA",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.0473,
+    "sharpe": 0.4,
+    "max_drawdown": -0.2268,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0264,
+    "sharpe": 0.32,
+    "max_drawdown": -0.1877,
+    "in_market": 0.58,
+    "turnover_per_year": 4.9
+   }
+  },
+  {
+   "symbol": "IWM",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": 0.0325,
+    "sharpe": 0.26,
+    "max_drawdown": -0.4149,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0303,
+    "sharpe": 0.26,
+    "max_drawdown": -0.2437,
+    "in_market": 0.53,
+    "turnover_per_year": 4.7
+   }
+  },
+  {
+   "symbol": "IWM",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.1618,
+    "sharpe": 0.83,
+    "max_drawdown": -0.2739,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.1251,
+    "sharpe": 0.77,
+    "max_drawdown": -0.1586,
+    "in_market": 0.78,
+    "turnover_per_year": 1.9
+   }
+  },
+  {
+   "symbol": "LQD",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": -0.0386,
+    "sharpe": -0.25,
+    "max_drawdown": -0.2499,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": -0.0351,
+    "sharpe": -0.45,
+    "max_drawdown": -0.1698,
+    "in_market": 0.55,
+    "turnover_per_year": 4.0
+   }
+  },
+  {
+   "symbol": "LQD",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.0382,
+    "sharpe": 0.54,
+    "max_drawdown": -0.0968,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0137,
+    "sharpe": 0.25,
+    "max_drawdown": -0.0753,
+    "in_market": 0.77,
+    "turnover_per_year": 5.5
+   }
+  },
+  {
+   "symbol": "QQQ",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": 0.0826,
+    "sharpe": 0.42,
+    "max_drawdown": -0.3515,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.1258,
+    "sharpe": 0.67,
+    "max_drawdown": -0.2659,
+    "in_market": 0.66,
+    "turnover_per_year": 1.3
+   }
+  },
+  {
+   "symbol": "QQQ",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.3138,
+    "sharpe": 1.46,
+    "max_drawdown": -0.2268,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.2306,
+    "sharpe": 1.3,
+    "max_drawdown": -0.1344,
+    "in_market": 0.91,
+    "turnover_per_year": 1.9
+   }
+  },
+  {
+   "symbol": "SHY",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": -0.0062,
+    "sharpe": -0.38,
+    "max_drawdown": -0.0571,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0066,
+    "sharpe": 0.91,
+    "max_drawdown": -0.0089,
+    "in_market": 0.46,
+    "turnover_per_year": 3.3
+   }
+  },
+  {
+   "symbol": "SHY",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.0368,
+    "sharpe": 1.87,
+    "max_drawdown": -0.0158,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0337,
+    "sharpe": 1.83,
+    "max_drawdown": -0.0158,
+    "in_market": 0.97,
+    "turnover_per_year": 0.8
+   }
+  },
+  {
+   "symbol": "SLV",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": 0.0879,
+    "sharpe": 0.42,
+    "max_drawdown": -0.3915,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": -0.0171,
+    "sharpe": 0.08,
+    "max_drawdown": -0.3416,
+    "in_market": 0.53,
+    "turnover_per_year": 4.3
+   }
+  },
+  {
+   "symbol": "SLV",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.3155,
+    "sharpe": 0.9,
+    "max_drawdown": -0.5241,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.1983,
+    "sharpe": 0.68,
+    "max_drawdown": -0.4557,
+    "in_market": 0.79,
+    "turnover_per_year": 6.0
+   }
+  },
+  {
+   "symbol": "SPY",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": 0.0771,
+    "sharpe": 0.42,
+    "max_drawdown": -0.3381,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0944,
+    "sharpe": 0.75,
+    "max_drawdown": -0.1295,
+    "in_market": 0.65,
+    "turnover_per_year": 3.3
+   }
+  },
+  {
+   "symbol": "SPY",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.2197,
+    "sharpe": 1.41,
+    "max_drawdown": -0.1867,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.1655,
+    "sharpe": 1.34,
+    "max_drawdown": -0.1004,
+    "in_market": 0.91,
+    "turnover_per_year": 2.5
+   }
+  },
+  {
+   "symbol": "TIP",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": 0.0053,
+    "sharpe": 0.11,
+    "max_drawdown": -0.1438,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0069,
+    "sharpe": 0.17,
+    "max_drawdown": -0.0901,
+    "in_market": 0.66,
+    "turnover_per_year": 3.3
+   }
+  },
+  {
+   "symbol": "TIP",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.031,
+    "sharpe": 0.62,
+    "max_drawdown": -0.0632,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0193,
+    "sharpe": 0.49,
+    "max_drawdown": -0.0495,
+    "in_market": 0.79,
+    "turnover_per_year": 2.7
+   }
+  },
+  {
+   "symbol": "TLT",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": -0.0905,
+    "sharpe": -0.41,
+    "max_drawdown": -0.4421,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0211,
+    "sharpe": 0.22,
+    "max_drawdown": -0.158,
+    "in_market": 0.42,
+    "turnover_per_year": 2.0
+   }
+  },
+  {
+   "symbol": "TLT",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": -0.0237,
+    "sharpe": -0.1,
+    "max_drawdown": -0.2249,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": -0.0855,
+    "sharpe": -1.0,
+    "max_drawdown": -0.2819,
+    "in_market": 0.44,
+    "turnover_per_year": 9.9
+   }
+  },
+  {
+   "symbol": "UNG",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": -0.0531,
+    "sharpe": 0.23,
+    "max_drawdown": -0.5798,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": -0.0469,
+    "sharpe": 0.11,
+    "max_drawdown": -0.5782,
+    "in_market": 0.44,
+    "turnover_per_year": 4.7
+   }
+  },
+  {
+   "symbol": "UNG",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": -0.3536,
+    "sharpe": -0.44,
+    "max_drawdown": -0.812,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": -0.2084,
+    "sharpe": -0.75,
+    "max_drawdown": -0.5867,
+    "in_market": 0.15,
+    "turnover_per_year": 4.9
+   }
+  },
+  {
+   "symbol": "USO",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": -0.1338,
+    "sharpe": -0.01,
+    "max_drawdown": -0.8432,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.1815,
+    "sharpe": 0.72,
+    "max_drawdown": -0.3084,
+    "in_market": 0.61,
+    "turnover_per_year": 3.3
+   }
+  },
+  {
+   "symbol": "USO",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.2038,
+    "sharpe": 0.7,
+    "max_drawdown": -0.3244,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0301,
+    "sharpe": 0.25,
+    "max_drawdown": -0.4891,
+    "in_market": 0.55,
+    "turnover_per_year": 6.9
+   }
+  },
+  {
+   "symbol": "UUP",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": 0.0253,
+    "sharpe": 0.35,
+    "max_drawdown": -0.1423,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0298,
+    "sharpe": 0.48,
+    "max_drawdown": -0.0909,
+    "in_market": 0.64,
+    "turnover_per_year": 3.3
+   }
+  },
+  {
+   "symbol": "UUP",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.0429,
+    "sharpe": 0.67,
+    "max_drawdown": -0.1005,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0211,
+    "sharpe": 0.42,
+    "max_drawdown": -0.0973,
+    "in_market": 0.69,
+    "turnover_per_year": 3.0
+   }
+  },
+  {
+   "symbol": "VNQ",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": -0.0065,
+    "sharpe": 0.13,
+    "max_drawdown": -0.4311,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0307,
+    "sharpe": 0.3,
+    "max_drawdown": -0.2082,
+    "in_market": 0.55,
+    "turnover_per_year": 3.3
+   }
+  },
+  {
+   "symbol": "VNQ",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.0793,
+    "sharpe": 0.53,
+    "max_drawdown": -0.2178,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": -0.0084,
+    "sharpe": -0.0,
+    "max_drawdown": -0.1902,
+    "in_market": 0.69,
+    "turnover_per_year": 5.8
+   }
+  },
+  {
+   "symbol": "XLB",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": 0.1226,
+    "sharpe": 0.55,
+    "max_drawdown": -0.3571,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0021,
+    "sharpe": 0.1,
+    "max_drawdown": -0.2277,
+    "in_market": 0.68,
+    "turnover_per_year": 5.0
+   }
+  },
+  {
+   "symbol": "XLB",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.0974,
+    "sharpe": 0.63,
+    "max_drawdown": -0.2313,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0537,
+    "sharpe": 0.45,
+    "max_drawdown": -0.1479,
+    "in_market": 0.77,
+    "turnover_per_year": 3.6
+   }
+  },
+  {
+   "symbol": "XLC",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": -0.0269,
+    "sharpe": 0.04,
+    "max_drawdown": -0.4669,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.1355,
+    "sharpe": 0.96,
+    "max_drawdown": -0.1366,
+    "in_market": 0.57,
+    "turnover_per_year": 1.3
+   }
+  },
+  {
+   "symbol": "XLC",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.2598,
+    "sharpe": 1.4,
+    "max_drawdown": -0.1788,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.1667,
+    "sharpe": 1.07,
+    "max_drawdown": -0.1961,
+    "in_market": 0.88,
+    "turnover_per_year": 2.2
+   }
+  },
+  {
+   "symbol": "XLE",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": 0.1853,
+    "sharpe": 0.61,
+    "max_drawdown": -0.6095,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.2537,
+    "sharpe": 0.97,
+    "max_drawdown": -0.2619,
+    "in_market": 0.7,
+    "turnover_per_year": 2.3
+   }
+  },
+  {
+   "symbol": "XLE",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.1351,
+    "sharpe": 0.69,
+    "max_drawdown": -0.2007,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": -0.083,
+    "sharpe": -0.36,
+    "max_drawdown": -0.5358,
+    "in_market": 0.76,
+    "turnover_per_year": 9.6
+   }
+  },
+  {
+   "symbol": "XLF",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": 0.0626,
+    "sharpe": 0.35,
+    "max_drawdown": -0.4267,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0264,
+    "sharpe": 0.25,
+    "max_drawdown": -0.2005,
+    "in_market": 0.56,
+    "turnover_per_year": 3.7
+   }
+  },
+  {
+   "symbol": "XLF",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.1628,
+    "sharpe": 1.01,
+    "max_drawdown": -0.1628,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0853,
+    "sharpe": 0.67,
+    "max_drawdown": -0.1777,
+    "in_market": 0.79,
+    "turnover_per_year": 3.6
+   }
+  },
+  {
+   "symbol": "XLI",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": 0.0772,
+    "sharpe": 0.41,
+    "max_drawdown": -0.4248,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": -0.0007,
+    "sharpe": 0.07,
+    "max_drawdown": -0.2413,
+    "in_market": 0.63,
+    "turnover_per_year": 4.3
+   }
+  },
+  {
+   "symbol": "XLI",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.1828,
+    "sharpe": 1.11,
+    "max_drawdown": -0.1841,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.171,
+    "sharpe": 1.18,
+    "max_drawdown": -0.1217,
+    "in_market": 0.92,
+    "turnover_per_year": 1.4
+   }
+  },
+  {
+   "symbol": "XLK",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": 0.1197,
+    "sharpe": 0.51,
+    "max_drawdown": -0.3356,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0889,
+    "sharpe": 0.47,
+    "max_drawdown": -0.3087,
+    "in_market": 0.69,
+    "turnover_per_year": 3.3
+   }
+  },
+  {
+   "symbol": "XLK",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.3557,
+    "sharpe": 1.38,
+    "max_drawdown": -0.255,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.2888,
+    "sharpe": 1.33,
+    "max_drawdown": -0.1681,
+    "in_market": 0.9,
+    "turnover_per_year": 1.9
+   }
+  },
+  {
+   "symbol": "XLP",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": 0.0909,
+    "sharpe": 0.53,
+    "max_drawdown": -0.2427,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": -0.0409,
+    "sharpe": -0.19,
+    "max_drawdown": -0.2634,
+    "in_market": 0.77,
+    "turnover_per_year": 7.0
+   }
+  },
+  {
+   "symbol": "XLP",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.0603,
+    "sharpe": 0.53,
+    "max_drawdown": -0.1337,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0209,
+    "sharpe": 0.25,
+    "max_drawdown": -0.1175,
+    "in_market": 0.76,
+    "turnover_per_year": 4.7
+   }
+  },
+  {
+   "symbol": "XLRE",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": 0.0159,
+    "sharpe": 0.2,
+    "max_drawdown": -0.394,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": -0.0408,
+    "sharpe": -0.15,
+    "max_drawdown": -0.3687,
+    "in_market": 0.61,
+    "turnover_per_year": 6.7
+   }
+  },
+  {
+   "symbol": "XLRE",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.0782,
+    "sharpe": 0.53,
+    "max_drawdown": -0.2109,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": -0.018,
+    "sharpe": -0.08,
+    "max_drawdown": -0.2283,
+    "in_market": 0.68,
+    "turnover_per_year": 8.5
+   }
+  },
+  {
+   "symbol": "XLU",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": 0.065,
+    "sharpe": 0.37,
+    "max_drawdown": -0.3627,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": -0.0791,
+    "sharpe": -0.39,
+    "max_drawdown": -0.3127,
+    "in_market": 0.74,
+    "turnover_per_year": 6.3
+   }
+  },
+  {
+   "symbol": "XLU",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.0829,
+    "sharpe": 0.57,
+    "max_drawdown": -0.2021,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0448,
+    "sharpe": 0.4,
+    "max_drawdown": -0.1587,
+    "in_market": 0.7,
+    "turnover_per_year": 3.8
+   }
+  },
+  {
+   "symbol": "XLV",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": 0.122,
+    "sharpe": 0.64,
+    "max_drawdown": -0.2847,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.0202,
+    "sharpe": 0.2,
+    "max_drawdown": -0.2072,
+    "in_market": 0.8,
+    "turnover_per_year": 6.3
+   }
+  },
+  {
+   "symbol": "XLV",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.0827,
+    "sharpe": 0.63,
+    "max_drawdown": -0.1708,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": -0.0119,
+    "sharpe": -0.06,
+    "max_drawdown": -0.1863,
+    "in_market": 0.66,
+    "turnover_per_year": 7.4
+   }
+  },
+  {
+   "symbol": "XLY",
+   "window": "2020-2022",
+   "hold": {
+    "cagr": 0.0192,
+    "sharpe": 0.21,
+    "max_drawdown": -0.397,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": 0.1016,
+    "sharpe": 0.73,
+    "max_drawdown": -0.1637,
+    "in_market": 0.61,
+    "turnover_per_year": 1.3
+   }
+  },
+  {
+   "symbol": "XLY",
+   "window": "2023-2026",
+   "hold": {
+    "cagr": 0.1767,
+    "sharpe": 0.89,
+    "max_drawdown": -0.2588,
+    "in_market": 1.0,
+    "turnover_per_year": 0.3
+   },
+   "trend": {
+    "cagr": -0.0209,
+    "sharpe": -0.04,
+    "max_drawdown": -0.2235,
+    "in_market": 0.8,
+    "turnover_per_year": 6.3
+   }
+  }
+ ]
+}

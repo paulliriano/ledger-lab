@@ -1,0 +1,64 @@
+{
+ "as_of": "Fri Nov 6 close",
+ "spy_close": 735.29,
+ "line40w": 730.57,
+ "next_friday_breakeven": 731.59,
+ "rule": "OWN",
+ "live": {
+  "what": "Robinhood: SPY signal, 1 whole SCHB share (~$29)",
+  "status": "Next weekday 10:00 AM: bash go.sh, then /trend-buy"
+ },
+ "fidelity": {
+  "shares": 0.132,
+  "entry": 749.55,
+  "tp": 760.0,
+  "stop": 730.0,
+  "deadline": "CLOSED Wed Nov 11 at about $760 (+$1.38)"
+ },
+ "paper_daily": [
+  [
+   "ibs",
+   201.87
+  ],
+  [
+   "tom",
+   199.66
+  ],
+  [
+   "rsi2",
+   196.67
+  ],
+  [
+   "buy_hold",
+   192.14
+  ]
+ ],
+ "paper_weekly": [
+  [
+   "momentum 13w",
+   200.91
+  ],
+  [
+   "pullback RSI2",
+   200.53
+  ],
+  [
+   "rotation 13w",
+   200.0
+  ],
+  [
+   "hold all",
+   192.72
+  ]
+ ],
+ "next": [
+  "Tue 9:50 AM  SPY buy reminder",
+  "Sat  data pulls",
+  "Sun 10:40 AM  scan + shadow autonomy"
+ ],
+ "todo": [
+  "Install the new ledgerlabnov11.zip",
+  "Remove extra connectors from the 2 automatic tasks",
+  "Run /audit-robinhood on the laptop"
+ ]
+}

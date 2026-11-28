@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "defaultMode": "default",
+    "ask": [
+      "mcp__robinhood-trading__*"
+    ],
+    "deny": [
+      "mcp__robinhood-trading__*option*",
+      "mcp__robinhood-trading__*crypto*",
+      "mcp__robinhood-trading__*transfer*"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__robinhood-trading__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/robinhood_guard.py",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,365 @@
+{
+ "symbols": [
+  "AMD",
+  "SMH",
+  "SOXX"
+ ],
+ "split": "2024-11-01",
+ "candidates_tried": 10,
+ "in_sample": {
+  "breakout(n_entry=20,n_exit=10)": {
+   "start": "2010-01-08",
+   "end": "2024-11-01",
+   "bars": 774,
+   "final_equity": 361.83,
+   "cagr": 0.0407,
+   "vol": 0.0743,
+   "sharpe": 0.57,
+   "max_drawdown": -0.1754,
+   "trades": 62,
+   "win_rate": 0.468,
+   "avg_r": 0.57,
+   "profit_factor": 2.74,
+   "exposure": 0.21
+  },
+  "breakout(n_entry=13,n_exit=6)": {
+   "start": "2010-01-08",
+   "end": "2024-11-01",
+   "bars": 774,
+   "final_equity": 356.71,
+   "cagr": 0.0397,
+   "vol": 0.079,
+   "sharpe": 0.53,
+   "max_drawdown": -0.1881,
+   "trades": 75,
+   "win_rate": 0.453,
+   "avg_r": 0.45,
+   "profit_factor": 2.35,
+   "exposure": 0.232
+  },
+  "pullback(trend=30,rsi_n=3,lo=30.0,hi=70.0)": {
+   "start": "2010-01-08",
+   "end": "2024-11-01",
+   "bars": 774,
+   "final_equity": 294.0,
+   "cagr": 0.0263,
+   "vol": 0.0458,
+   "sharpe": 0.59,
+   "max_drawdown": -0.0883,
+   "trades": 123,
+   "win_rate": 0.667,
+   "avg_r": 0.19,
+   "profit_factor": 1.89,
+   "exposure": 0.074
+  },
+  "pullback(trend=20,rsi_n=2,lo=20.0,hi=65.0)": {
+   "start": "2010-01-08",
+   "end": "2024-11-01",
+   "bars": 774,
+   "final_equity": 258.04,
+   "cagr": 0.0173,
+   "vol": 0.0543,
+   "sharpe": 0.34,
+   "max_drawdown": -0.112,
+   "trades": 173,
+   "win_rate": 0.613,
+   "avg_r": 0.08,
+   "profit_factor": 1.42,
+   "exposure": 0.086
+  },
+  "momentum(n=26,trend=30)": {
+   "start": "2010-01-08",
+   "end": "2024-11-01",
+   "bars": 774,
+   "final_equity": 470.06,
+   "cagr": 0.0592,
+   "vol": 0.0787,
+   "sharpe": 0.77,
+   "max_drawdown": -0.1061,
+   "trades": 147,
+   "win_rate": 0.456,
+   "avg_r": 0.41,
+   "profit_factor": 2.63,
+   "exposure": 0.266
+  },
+  "momentum(n=13,trend=20)": {
+   "start": "2010-01-08",
+   "end": "2024-11-01",
+   "bars": 774,
+   "final_equity": 450.46,
+   "cagr": 0.0561,
+   "vol": 0.0802,
+   "sharpe": 0.72,
+   "max_drawdown": -0.1023,
+   "trades": 165,
+   "win_rate": 0.485,
+   "avg_r": 0.35,
+   "profit_factor": 2.5,
+   "exposure": 0.276
+  },
+  "ma_cross(fast=10,slow=30)": {
+   "start": "2010-01-08",
+   "end": "2024-11-01",
+   "bars": 774,
+   "final_equity": 509.28,
+   "cagr": 0.0649,
+   "vol": 0.088,
+   "sharpe": 0.76,
+   "max_drawdown": -0.1615,
+   "trades": 129,
+   "win_rate": 0.55,
+   "avg_r": 0.54,
+   "profit_factor": 3.1,
+   "exposure": 0.293
+  },
+  "high52(window=52,near=0.05,trend=30)": {
+   "start": "2010-01-08",
+   "end": "2024-11-01",
+   "bars": 774,
+   "final_equity": 398.16,
+   "cagr": 0.0474,
+   "vol": 0.0688,
+   "sharpe": 0.71,
+   "max_drawdown": -0.0995,
+   "trades": 66,
+   "win_rate": 0.515,
+   "avg_r": 0.67,
+   "profit_factor": 3.43,
+   "exposure": 0.21
+  },
+  "rotation(lookback=26,top=4,trend=30,keep=8)": {
+   "start": "2010-01-08",
+   "end": "2024-11-01",
+   "bars": 774,
+   "final_equity": 470.06,
+   "cagr": 0.0592,
+   "vol": 0.0787,
+   "sharpe": 0.77,
+   "max_drawdown": -0.1061,
+   "trades": 147,
+   "win_rate": 0.456,
+   "avg_r": 0.41,
+   "profit_factor": 2.63,
+   "exposure": 0.266
+  },
+  "rotation(lookback=13,top=4,trend=20,keep=8)": {
+   "start": "2010-01-08",
+   "end": "2024-11-01",
+   "bars": 774,
+   "final_equity": 450.46,
+   "cagr": 0.0561,
+   "vol": 0.0802,
+   "sharpe": 0.72,
+   "max_drawdown": -0.1023,
+   "trades": 165,
+   "win_rate": 0.485,
+   "avg_r": 0.35,
+   "profit_factor": 2.5,
+   "exposure": 0.276
+  },
+  "buy_hold (equal weight, fully invested)": {
+   "start": "2010-01-08",
+   "end": "2024-11-01",
+   "bars": 774,
+   "final_equity": 3487.53,
+   "cagr": 0.212,
+   "vol": 0.2908,
+   "sharpe": 0.81,
+   "max_drawdown": -0.5187,
+   "trades": 0,
+   "win_rate": null,
+   "avg_r": null,
+   "profit_factor": null,
+   "exposure": 0.982
+  }
+ },
+ "picked": "momentum(n=26,trend=30)",
+ "holdout": {
+  "picked": {
+   "start": "2024-11-01",
+   "end": "2026-10-28",
+   "bars": 105,
+   "final_equity": 290.86,
+   "cagr": 0.2059,
+   "vol": 0.1481,
+   "sharpe": 1.34,
+   "max_drawdown": -0.1136,
+   "trades": 19,
+   "win_rate": 0.474,
+   "avg_r": 0.91,
+   "profit_factor": 5.68,
+   "exposure": 0.304
+  },
+  "buy_hold": {
+   "start": "2024-11-01",
+   "end": "2026-10-28",
+   "bars": 105,
+   "final_equity": 586.82,
+   "cagr": 0.7129,
+   "vol": 0.4075,
+   "sharpe": 1.53,
+   "max_drawdown": -0.3454,
+   "trades": 0,
+   "win_rate": null,
+   "avg_r": null,
+   "profit_factor": null,
+   "exposure": 0.99
+  }
+ },
+ "verdict": "REJECTED",
+ "note": "A pass means: worth forward paper testing. It is not proof of an edge with 10 candidates tried and one holdout.",
+ "trades_holdout": [
+  {
+   "symbol": "SMH",
+   "entry": "2024-11-08",
+   "exit": "2024-11-22",
+   "pnl": -0.91,
+   "r": -0.18,
+   "reason": "signal"
+  },
+  {
+   "symbol": "SOXX",
+   "entry": "2024-11-15",
+   "exit": "2024-11-22",
+   "pnl": -2.97,
+   "r": -0.59,
+   "reason": "signal"
+  },
+  {
+   "symbol": "SMH",
+   "entry": "2025-01-24",
+   "exit": "2025-01-31",
+   "pnl": -4.83,
+   "r": -0.96,
+   "reason": "stop"
+  },
+  {
+   "symbol": "SOXX",
+   "entry": "2025-01-31",
+   "exit": "2025-02-07",
+   "pnl": -1.34,
+   "r": -0.27,
+   "reason": "signal"
+  },
+  {
+   "symbol": "SMH",
+   "entry": "2025-02-14",
+   "exit": "2025-03-07",
+   "pnl": -1.94,
+   "r": -0.39,
+   "reason": "signal"
+  },
+  {
+   "symbol": "SMH",
+   "entry": "2025-05-23",
+   "exit": "2025-05-30",
+   "pnl": 0.07,
+   "r": 0.01,
+   "reason": "signal"
+  },
+  {
+   "symbol": "SOXX",
+   "entry": "2025-05-23",
+   "exit": "2025-05-30",
+   "pnl": -0.22,
+   "r": -0.04,
+   "reason": "signal"
+  },
+  {
+   "symbol": "AMD",
+   "entry": "2025-06-27",
+   "exit": "2025-11-21",
+   "pnl": 16.55,
+   "r": 3.29,
+   "reason": "stop"
+  },
+  {
+   "symbol": "SMH",
+   "entry": "2025-06-13",
+   "exit": "2025-11-21",
+   "pnl": 8.87,
+   "r": 1.76,
+   "reason": "stop"
+  },
+  {
+   "symbol": "SOXX",
+   "entry": "2025-06-27",
+   "exit": "2025-11-21",
+   "pnl": 7.12,
+   "r": 1.42,
+   "reason": "stop"
+  },
+  {
+   "symbol": "AMD",
+   "entry": "2025-11-28",
+   "exit": "2026-02-06",
+   "pnl": -0.1,
+   "r": -0.02,
+   "reason": "stop"
+  },
+  {
+   "symbol": "AMD",
+   "entry": "2026-02-13",
+   "exit": "2026-02-27",
+   "pnl": -0.77,
+   "r": -0.15,
+   "reason": "signal"
+  },
+  {
+   "symbol": "SOXX",
+   "entry": "2025-11-28",
+   "exit": "2026-03-13",
+   "pnl": 6.28,
+   "r": 1.25,
+   "reason": "stop"
+  },
+  {
+   "symbol": "SMH",
+   "entry": "2025-11-28",
+   "exit": "2026-04-02",
+   "pnl": 5.25,
+   "r": 1.04,
+   "reason": "stop"
+  },
+  {
+   "symbol": "SMH",
+   "entry": "2026-04-10",
+   "exit": "2026-07-10",
+   "pnl": 17.48,
+   "r": 3.47,
+   "reason": "stop"
+  },
+  {
+   "symbol": "SOXX",
+   "entry": "2026-03-20",
+   "exit": "2026-07-10",
+   "pnl": 24.51,
+   "r": 4.86,
+   "reason": "stop"
+  },
+  {
+   "symbol": "AMD",
+   "entry": "2026-04-10",
+   "exit": "2026-07-31",
+   "pnl": 19.63,
+   "r": 3.91,
+   "reason": "stop"
+  },
+  {
+   "symbol": "SMH",
+   "entry": "2026-07-17",
+   "exit": "2026-10-16",
+   "pnl": -2.61,
+   "r": -0.52,
+   "reason": "stop"
+  },
+  {
+   "symbol": "SOXX",
+   "entry": "2026-07-17",
+   "exit": "2026-10-16",
+   "pnl": -2.91,
+   "r": -0.58,
+   "reason": "stop"
+  }
+ ]
+}

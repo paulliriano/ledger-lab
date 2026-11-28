@@ -1,0 +1,141 @@
+{
+ "start": "2026-10-30",
+ "last_close": "2026-10-30",
+ "rows": [
+  {
+   "rule": "rsi2",
+   "equity": 200.0,
+   "days": 0
+  },
+  {
+   "rule": "ibs",
+   "equity": 200.0,
+   "days": 0
+  },
+  {
+   "rule": "double7",
+   "equity": 200.0,
+   "days": 0
+  },
+  {
+   "rule": "trend200",
+   "equity": 200.0,
+   "days": 0
+  },
+  {
+   "rule": "trend40w",
+   "equity": 200.0,
+   "days": 0
+  },
+  {
+   "rule": "tom",
+   "equity": 200.0,
+   "days": 0
+  },
+  {
+   "rule": "buy_hold",
+   "equity": 200.0,
+   "days": 0
+  }
+ ],
+ "signals": {
+  "rsi2": {
+   "SPY": {
+    "holding": false,
+    "at_last_close": "enter"
+   },
+   "QQQ": {
+    "holding": false,
+    "at_last_close": "enter"
+   },
+   "IWM": {
+    "holding": false,
+    "at_last_close": "hold"
+   }
+  },
+  "ibs": {
+   "SPY": {
+    "holding": false,
+    "at_last_close": "hold"
+   },
+   "QQQ": {
+    "holding": false,
+    "at_last_close": "hold"
+   },
+   "IWM": {
+    "holding": false,
+    "at_last_close": "hold"
+   }
+  },
+  "double7": {
+   "SPY": {
+    "holding": false,
+    "at_last_close": "enter"
+   },
+   "QQQ": {
+    "holding": false,
+    "at_last_close": "enter"
+   },
+   "IWM": {
+    "holding": false,
+    "at_last_close": "hold"
+   }
+  },
+  "trend200": {
+   "SPY": {
+    "holding": false,
+    "at_last_close": "enter"
+   },
+   "QQQ": {
+    "holding": false,
+    "at_last_close": "enter"
+   },
+   "IWM": {
+    "holding": false,
+    "at_last_close": "enter"
+   }
+  },
+  "trend40w": {
+   "SPY": {
+    "holding": false,
+    "at_last_close": "enter"
+   },
+   "QQQ": {
+    "holding": false,
+    "at_last_close": "enter"
+   },
+   "IWM": {
+    "holding": false,
+    "at_last_close": "enter"
+   }
+  },
+  "tom": {
+   "SPY": {
+    "holding": false,
+    "at_last_close": "enter"
+   },
+   "QQQ": {
+    "holding": false,
+    "at_last_close": "enter"
+   },
+   "IWM": {
+    "holding": false,
+    "at_last_close": "enter"
+   }
+  },
+  "buy_hold": {
+   "SPY": {
+    "holding": false,
+    "at_last_close": "enter"
+   },
+   "QQQ": {
+    "holding": false,
+    "at_last_close": "enter"
+   },
+   "IWM": {
+    "holding": false,
+    "at_last_close": "enter"
+   }
+  }
+ }
+}

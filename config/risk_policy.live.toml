@@ -1,0 +1,31 @@
+# LIVE RISK POLICY (DRAFT) - human-owned, separate from the paper policy, separately approved.
+# Approving it does NOT turn on live trading. Live also needs execution.toml mode = "LIVE",
+# live_execution_enabled = true, the LEDGER_LIVE_EXECUTION environment acknowledgement, and a live transport
+# that does not exist in this build. Approve with:  ledger policy approve --live
+# (different typed phrase from the paper policy)
+
+[mode]
+paper_only = false
+live_execution_enabled = false
+require_human_approval_per_order = true    # every live order needs your yes, at least for the first 30
+
+[instruments]
+allow_short = false
+allow_margin = false
+allow_options = false
+allow_perpetuals = false
+allow_crypto = false
+allow_transfers = false
+core_symbols = ["VTI", "VXUS", "VOO", "SPY", "IVV", "ITOT", "BND", "SCHB", "SCHF"]
+
+[limits]
+# Stricter than paper on purpose. Can only be loosened by a human edit + re-approval.
+speculative_exposure_cap_usd = 200.00
+max_single_order_usd = 50.00
+max_position_pct_of_paper_equity = 25.0
+max_orders_per_day = 2
+max_daily_loss_usd = 20.00
+max_drawdown_pct = 15.0
+max_quote_age_seconds = 120
+min_price_usd = 5.00
+max_account_funding_usd = 200.00    # keep the dedicated Robinhood Agentic account funded at or below this

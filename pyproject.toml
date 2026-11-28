@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=69,<81"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ledger-lab"
+version = "0.1.0"
+description = "Paul's personal market intelligence, backtesting and PAPER-ONLY trading lab"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Proprietary - personal use" }
+# Core runs on the Python standard library only. No third-party runtime deps on purpose:
+# fewer supply-chain risks, nothing to break, works on any laptop with Python 3.11+.
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "ruff>=0.6,<1", "mypy>=1.10,<3"]
+
+[project.scripts]
+ledger = "ledger.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q -ra"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S", "SIM"]
+ignore = ["S101", "S311"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+mypy_path = "src"
+packages = ["ledger"]

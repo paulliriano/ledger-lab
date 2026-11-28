@@ -1,0 +1,10 @@
+# Symbols the daily report and event monitor look at. Edit freely.
+[core]
+symbols = ["SPY", "QQQ", "VTI", "VXUS", "SOXX"]  # SOXX: sector ETF, shown here; still counts toward the $200 sleeve in the risk policy
+
+[speculative]
+symbols = ["SMCI", "NVDA", "AMD"]
+
+[macro]
+# Events the report should call out ahead of time
+watch = ["CPI", "Non-farm payrolls", "Unemployment rate", "FOMC", "PCE", "ISM"]

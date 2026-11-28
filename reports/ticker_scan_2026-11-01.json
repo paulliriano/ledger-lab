@@ -1,0 +1,1516 @@
+{
+ "as_of": "2026-10-30",
+ "stale": [
+  "AAPL",
+  "AMD",
+  "AVGO",
+  "MU",
+  "NVDA",
+  "QQQ",
+  "SMCI",
+  "SMH",
+  "SOXX",
+  "SPY",
+  "TSM"
+ ],
+ "stale_fits": [],
+ "tickers_tested": 41,
+ "tickers_skipped_short_history": [],
+ "rule": "rotation(lookback=13,top=4,trend=20,keep=8)",
+ "rule_verdict": "REJECTED",
+ "universe_holdout": {
+  "picked": {
+   "start": "2024-11-01",
+   "end": "2026-10-30",
+   "bars": 105,
+   "final_equity": 318.92,
+   "cagr": 0.2628,
+   "vol": 0.2213,
+   "sharpe": 1.17,
+   "max_drawdown": -0.2069,
+   "trades": 73,
+   "win_rate": 0.438,
+   "avg_r": 0.33,
+   "profit_factor": 2.11,
+   "exposure": 0.643
+  },
+  "buy_hold": {
+   "start": "2024-11-01",
+   "end": "2026-10-30",
+   "bars": 105,
+   "final_equity": 341.09,
+   "cagr": 0.3059,
+   "vol": 0.2142,
+   "sharpe": 1.36,
+   "max_drawdown": -0.209,
+   "trades": 0,
+   "win_rate": null,
+   "avg_r": null,
+   "profit_factor": null,
+   "exposure": 0.99
+  }
+ },
+ "split": "2024-11-01",
+ "fits": [],
+ "fits_expected_by_luck_alone": 10.2,
+ "per_ticker": {
+  "AAPL": {
+   "in_sample": {
+    "rule": {
+     "cagr": 0.0239,
+     "sharpe": 0.28,
+     "max_drawdown": -0.2186,
+     "trades": 26,
+     "win_rate": 0.423,
+     "avg_r": 0.22
+    },
+    "buy_hold": {
+     "cagr": 0.2585,
+     "sharpe": 0.98,
+     "max_drawdown": -0.4364
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": -0.0371,
+     "sharpe": -0.7,
+     "max_drawdown": -0.0732,
+     "trades": 1,
+     "win_rate": 0.0,
+     "avg_r": -0.72
+    },
+    "buy_hold": {
+     "cagr": 0.2611,
+     "sharpe": 0.95,
+     "max_drawdown": -0.2622
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "AMD": {
+   "in_sample": {
+    "rule": {
+     "cagr": 0.0614,
+     "sharpe": 0.52,
+     "max_drawdown": -0.1842,
+     "trades": 32,
+     "win_rate": 0.438,
+     "avg_r": 0.44
+    },
+    "buy_hold": {
+     "cagr": 0.2005,
+     "sharpe": 0.6,
+     "max_drawdown": -0.8298
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": 0.1246,
+     "sharpe": 0.63,
+     "max_drawdown": -0.1606,
+     "trades": 5,
+     "win_rate": 0.6,
+     "avg_r": 0.52
+    },
+    "buy_hold": {
+     "cagr": 0.9208,
+     "sharpe": 1.39,
+     "max_drawdown": -0.4203
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "AMZN": {
+   "in_sample": {
+    "rule": {
+     "cagr": 0.0524,
+     "sharpe": 0.58,
+     "max_drawdown": -0.1764,
+     "trades": 21,
+     "win_rate": 0.762,
+     "avg_r": 0.55
+    },
+    "buy_hold": {
+     "cagr": 0.252,
+     "sharpe": 0.89,
+     "max_drawdown": -0.5483
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": 0.0,
+     "sharpe": 0.0,
+     "max_drawdown": 0.0,
+     "trades": 0,
+     "win_rate": null,
+     "avg_r": null
+    },
+    "buy_hold": {
+     "cagr": 0.1056,
+     "sharpe": 0.46,
+     "max_drawdown": -0.2805
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "AVGO": {
+   "in_sample": {
+    "rule": {
+     "cagr": 0.0153,
+     "sharpe": 0.19,
+     "max_drawdown": -0.359,
+     "trades": 29,
+     "win_rate": 0.31,
+     "avg_r": 0.13
+    },
+    "buy_hold": {
+     "cagr": 0.3778,
+     "sharpe": 1.11,
+     "max_drawdown": -0.3967
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": 0.064,
+     "sharpe": 0.5,
+     "max_drawdown": -0.145,
+     "trades": 4,
+     "win_rate": 0.5,
+     "avg_r": 0.33
+    },
+    "buy_hold": {
+     "cagr": 0.3941,
+     "sharpe": 0.9,
+     "max_drawdown": -0.4003
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "CAT": {
+   "in_sample": {
+    "rule": {
+     "cagr": 0.0386,
+     "sharpe": 0.67,
+     "max_drawdown": -0.0901,
+     "trades": 17,
+     "win_rate": 0.588,
+     "avg_r": 0.51
+    },
+    "buy_hold": {
+     "cagr": 0.1538,
+     "sharpe": 0.64,
+     "max_drawdown": -0.4259
+    },
+    "beat": true
+   },
+   "holdout": {
+    "rule": {
+     "cagr": 0.1858,
+     "sharpe": 1.37,
+     "max_drawdown": -0.0988,
+     "trades": 2,
+     "win_rate": 1.0,
+     "avg_r": 2.01
+    },
+    "buy_hold": {
+     "cagr": 0.2979,
+     "sharpe": 0.96,
+     "max_drawdown": -0.373
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "COST": {
+   "in_sample": {
+    "rule": {
+     "cagr": -0.0121,
+     "sharpe": -0.19,
+     "max_drawdown": -0.2756,
+     "trades": 17,
+     "win_rate": 0.412,
+     "avg_r": -0.08
+    },
+    "buy_hold": {
+     "cagr": 0.2237,
+     "sharpe": 1.12,
+     "max_drawdown": -0.3049
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": -0.0091,
+     "sharpe": -0.75,
+     "max_drawdown": -0.0182,
+     "trades": 1,
+     "win_rate": 0.0,
+     "avg_r": -0.2
+    },
+    "buy_hold": {
+     "cagr": 0.0771,
+     "sharpe": 0.46,
+     "max_drawdown": -0.1995
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "CRM": {
+   "in_sample": {
+    "rule": {
+     "cagr": 0.0178,
+     "sharpe": 0.23,
+     "max_drawdown": -0.3992,
+     "trades": 23,
+     "win_rate": 0.478,
+     "avg_r": 0.13
+    },
+    "buy_hold": {
+     "cagr": 0.1987,
+     "sharpe": 0.7,
+     "max_drawdown": -0.5825
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": -0.0365,
+     "sharpe": -0.32,
+     "max_drawdown": -0.1607,
+     "trades": 1,
+     "win_rate": 0.0,
+     "avg_r": -0.15
+    },
+    "buy_hold": {
+     "cagr": -0.117,
+     "sharpe": -0.12,
+     "max_drawdown": -0.5752
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "DIA": {
+   "in_sample": {
+    "rule": {
+     "cagr": 0.0,
+     "sharpe": 0.0,
+     "max_drawdown": 0.0,
+     "trades": 0,
+     "win_rate": null,
+     "avg_r": null
+    },
+    "buy_hold": {
+     "cagr": 0.118,
+     "sharpe": 0.78,
+     "max_drawdown": -0.3446
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": 0.0,
+     "sharpe": 0.0,
+     "max_drawdown": 0.0,
+     "trades": 0,
+     "win_rate": null,
+     "avg_r": null
+    },
+    "buy_hold": {
+     "cagr": 0.1261,
+     "sharpe": 0.93,
+     "max_drawdown": -0.1429
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "GLD": {
+   "in_sample": {
+    "rule": {
+     "cagr": 0.003,
+     "sharpe": 0.09,
+     "max_drawdown": -0.0976,
+     "trades": 9,
+     "win_rate": 0.556,
+     "avg_r": 0.14
+    },
+    "buy_hold": {
+     "cagr": 0.0551,
+     "sharpe": 0.44,
+     "max_drawdown": -0.4474
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": 0.0273,
+     "sharpe": 0.29,
+     "max_drawdown": -0.1017,
+     "trades": 3,
+     "win_rate": 0.333,
+     "avg_r": 0.54
+    },
+    "buy_hold": {
+     "cagr": 0.1845,
+     "sharpe": 0.91,
+     "max_drawdown": -0.2645
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "GOOGL": {
+   "in_sample": {
+    "rule": {
+     "cagr": -0.0208,
+     "sharpe": -0.22,
+     "max_drawdown": -0.3502,
+     "trades": 22,
+     "win_rate": 0.409,
+     "avg_r": -0.14
+    },
+    "buy_hold": {
+     "cagr": 0.1823,
+     "sharpe": 0.76,
+     "max_drawdown": -0.4186
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": 0.1582,
+     "sharpe": 1.06,
+     "max_drawdown": -0.0821,
+     "trades": 2,
+     "win_rate": 0.5,
+     "avg_r": 1.71
+    },
+    "buy_hold": {
+     "cagr": 0.2872,
+     "sharpe": 0.91,
+     "max_drawdown": -0.3009
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "IWM": {
+   "in_sample": {
+    "rule": {
+     "cagr": 0.0038,
+     "sharpe": 0.23,
+     "max_drawdown": -0.0263,
+     "trades": 1,
+     "win_rate": 1.0,
+     "avg_r": 0.67
+    },
+    "buy_hold": {
+     "cagr": 0.0941,
+     "sharpe": 0.52,
+     "max_drawdown": -0.4024
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": 0.0,
+     "sharpe": 0.0,
+     "max_drawdown": 0.0,
+     "trades": 0,
+     "win_rate": null,
+     "avg_r": null
+    },
+    "buy_hold": {
+     "cagr": 0.142,
+     "sharpe": 0.79,
+     "max_drawdown": -0.2469
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "JPM": {
+   "in_sample": {
+    "rule": {
+     "cagr": 0.012,
+     "sharpe": 0.28,
+     "max_drawdown": -0.1234,
+     "trades": 10,
+     "win_rate": 0.8,
+     "avg_r": 0.3
+    },
+    "buy_hold": {
+     "cagr": 0.1409,
+     "sharpe": 0.64,
+     "max_drawdown": -0.3964
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": -0.0003,
+     "sharpe": 0.0,
+     "max_drawdown": -0.031,
+     "trades": 1,
+     "win_rate": 0.0,
+     "avg_r": -0.01
+    },
+    "buy_hold": {
+     "cagr": 0.2548,
+     "sharpe": 1.05,
+     "max_drawdown": -0.2347
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "LLY": {
+   "in_sample": {
+    "rule": {
+     "cagr": 0.0062,
+     "sharpe": 0.11,
+     "max_drawdown": -0.2137,
+     "trades": 30,
+     "win_rate": 0.5,
+     "avg_r": 0.03
+    },
+    "buy_hold": {
+     "cagr": 0.2654,
+     "sharpe": 1.1,
+     "max_drawdown": -0.21
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": -0.0093,
+     "sharpe": -0.01,
+     "max_drawdown": -0.1201,
+     "trades": 4,
+     "win_rate": 0.25,
+     "avg_r": -0.05
+    },
+    "buy_hold": {
+     "cagr": 0.3356,
+     "sharpe": 0.92,
+     "max_drawdown": -0.3191
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "META": {
+   "in_sample": {
+    "rule": {
+     "cagr": 0.0403,
+     "sharpe": 0.41,
+     "max_drawdown": -0.3371,
+     "trades": 21,
+     "win_rate": 0.476,
+     "avg_r": 0.31
+    },
+    "buy_hold": {
+     "cagr": 0.3103,
+     "sharpe": 0.92,
+     "max_drawdown": -0.7603
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": -0.1074,
+     "sharpe": -1.4,
+     "max_drawdown": -0.2032,
+     "trades": 2,
+     "win_rate": 0.0,
+     "avg_r": -1.01
+    },
+    "buy_hold": {
+     "cagr": 0.0469,
+     "sharpe": 0.31,
+     "max_drawdown": -0.3289
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "MSFT": {
+   "in_sample": {
+    "rule": {
+     "cagr": -0.0109,
+     "sharpe": -0.12,
+     "max_drawdown": -0.3656,
+     "trades": 14,
+     "win_rate": 0.429,
+     "avg_r": -0.07
+    },
+    "buy_hold": {
+     "cagr": 0.2141,
+     "sharpe": 0.96,
+     "max_drawdown": -0.3505
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": 0.0644,
+     "sharpe": 1.14,
+     "max_drawdown": -0.0254,
+     "trades": 1,
+     "win_rate": 1.0,
+     "avg_r": 1.05
+    },
+    "buy_hold": {
+     "cagr": 0.1369,
+     "sharpe": 0.57,
+     "max_drawdown": -0.3158
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "MU": {
+   "in_sample": {
+    "rule": {
+     "cagr": 0.0766,
+     "sharpe": 0.83,
+     "max_drawdown": -0.1196,
+     "trades": 26,
+     "win_rate": 0.615,
+     "avg_r": 0.76
+    },
+    "buy_hold": {
+     "cagr": 0.1632,
+     "sharpe": 0.56,
+     "max_drawdown": -0.738
+    },
+    "beat": true
+   },
+   "holdout": {
+    "rule": {
+     "cagr": 0.4419,
+     "sharpe": 1.58,
+     "max_drawdown": -0.1274,
+     "trades": 5,
+     "win_rate": 0.8,
+     "avg_r": 2.12
+    },
+    "buy_hold": {
+     "cagr": 1.978,
+     "sharpe": 1.92,
+     "max_drawdown": -0.4201
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "NFLX": {
+   "in_sample": {
+    "rule": {
+     "cagr": 0.0633,
+     "sharpe": 0.48,
+     "max_drawdown": -0.2617,
+     "trades": 36,
+     "win_rate": 0.5,
+     "avg_r": 0.41
+    },
+    "buy_hold": {
+     "cagr": 0.3232,
+     "sharpe": 0.79,
+     "max_drawdown": -0.8174
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": 0.0515,
+     "sharpe": 0.49,
+     "max_drawdown": -0.1195,
+     "trades": 3,
+     "win_rate": 0.333,
+     "avg_r": 0.34
+    },
+    "buy_hold": {
+     "cagr": -0.0926,
+     "sharpe": -0.09,
+     "max_drawdown": -0.5308
+    },
+    "beat": true
+   },
+   "fit": false
+  },
+  "NVDA": {
+   "in_sample": {
+    "rule": {
+     "cagr": 0.1058,
+     "sharpe": 0.91,
+     "max_drawdown": -0.2177,
+     "trades": 31,
+     "win_rate": 0.548,
+     "avg_r": 1.12
+    },
+    "buy_hold": {
+     "cagr": 0.4821,
+     "sharpe": 1.12,
+     "max_drawdown": -0.6594
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": 0.0446,
+     "sharpe": 0.78,
+     "max_drawdown": -0.0472,
+     "trades": 2,
+     "win_rate": 1.0,
+     "avg_r": 0.45
+    },
+    "buy_hold": {
+     "cagr": 0.2436,
+     "sharpe": 0.74,
+     "max_drawdown": -0.3611
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "ORCL": {
+   "in_sample": {
+    "rule": {
+     "cagr": -0.0116,
+     "sharpe": -0.11,
+     "max_drawdown": -0.3958,
+     "trades": 16,
+     "win_rate": 0.312,
+     "avg_r": -0.28
+    },
+    "buy_hold": {
+     "cagr": 0.1497,
+     "sharpe": 0.69,
+     "max_drawdown": -0.3977
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": 0.1224,
+     "sharpe": 0.68,
+     "max_drawdown": -0.1277,
+     "trades": 2,
+     "win_rate": 1.0,
+     "avg_r": 1.29
+    },
+    "buy_hold": {
+     "cagr": -0.1142,
+     "sharpe": 0.06,
+     "max_drawdown": -0.6232
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "PLTR": {
+   "in_sample": {
+    "rule": {
+     "cagr": -0.0302,
+     "sharpe": -0.14,
+     "max_drawdown": -0.366,
+     "trades": 8,
+     "win_rate": 0.25,
+     "avg_r": -0.39
+    },
+    "buy_hold": {
+     "cagr": 0.1393,
+     "sharpe": 0.51,
+     "max_drawdown": -0.8212
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": 0.25,
+     "sharpe": 1.04,
+     "max_drawdown": -0.1343,
+     "trades": 6,
+     "win_rate": 0.5,
+     "avg_r": 0.88
+    },
+    "buy_hold": {
+     "cagr": 1.116,
+     "sharpe": 1.36,
+     "max_drawdown": -0.4367
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "QCOM": {
+   "in_sample": {
+    "rule": {
+     "cagr": 0.0168,
+     "sharpe": 0.22,
+     "max_drawdown": -0.1906,
+     "trades": 19,
+     "win_rate": 0.421,
+     "avg_r": 0.14
+    },
+    "buy_hold": {
+     "cagr": 0.1241,
+     "sharpe": 0.52,
+     "max_drawdown": -0.4358
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": -0.1058,
+     "sharpe": -0.71,
+     "max_drawdown": -0.2185,
+     "trades": 3,
+     "win_rate": 0.0,
+     "avg_r": -0.66
+    },
+    "buy_hold": {
+     "cagr": 0.0204,
+     "sharpe": 0.27,
+     "max_drawdown": -0.4097
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "QQQ": {
+   "in_sample": {
+    "rule": {
+     "cagr": 0.0,
+     "sharpe": 0.0,
+     "max_drawdown": 0.0,
+     "trades": 0,
+     "win_rate": null,
+     "avg_r": null
+    },
+    "buy_hold": {
+     "cagr": 0.1773,
+     "sharpe": 0.96,
+     "max_drawdown": -0.3506
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": 0.0,
+     "sharpe": 0.0,
+     "max_drawdown": 0.0,
+     "trades": 0,
+     "win_rate": null,
+     "avg_r": null
+    },
+    "buy_hold": {
+     "cagr": 0.2105,
+     "sharpe": 1.04,
+     "max_drawdown": -0.2134
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "SMCI": {
+   "in_sample": {
+    "rule": {
+     "cagr": 0.0385,
+     "sharpe": 0.3,
+     "max_drawdown": -0.416,
+     "trades": 36,
+     "win_rate": 0.361,
+     "avg_r": 0.21
+    },
+    "buy_hold": {
+     "cagr": 0.2001,
+     "sharpe": 0.61,
+     "max_drawdown": -0.7715
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": -0.1147,
+     "sharpe": -0.83,
+     "max_drawdown": -0.2951,
+     "trades": 5,
+     "win_rate": 0.2,
+     "avg_r": -0.43
+    },
+    "buy_hold": {
+     "cagr": 0.1514,
+     "sharpe": 0.63,
+     "max_drawdown": -0.6375
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "SMH": {
+   "in_sample": {
+    "rule": {
+     "cagr": -0.0058,
+     "sharpe": -0.33,
+     "max_drawdown": -0.092,
+     "trades": 3,
+     "win_rate": 0.0,
+     "avg_r": -0.28
+    },
+    "buy_hold": {
+     "cagr": 0.2303,
+     "sharpe": 0.94,
+     "max_drawdown": -0.4424
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": 0.0,
+     "sharpe": 0.0,
+     "max_drawdown": 0.0,
+     "trades": 0,
+     "win_rate": null,
+     "avg_r": null
+    },
+    "buy_hold": {
+     "cagr": 0.4762,
+     "sharpe": 1.31,
+     "max_drawdown": -0.3087
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "SOXX": {
+   "in_sample": {
+    "rule": {
+     "cagr": -0.004,
+     "sharpe": -0.19,
+     "max_drawdown": -0.0744,
+     "trades": 3,
+     "win_rate": 0.0,
+     "avg_r": -0.28
+    },
+    "buy_hold": {
+     "cagr": 0.2019,
+     "sharpe": 0.83,
+     "max_drawdown": -0.4444
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": 0.0374,
+     "sharpe": 0.3,
+     "max_drawdown": -0.1846,
+     "trades": 3,
+     "win_rate": 0.333,
+     "avg_r": 0.25
+    },
+    "buy_hold": {
+     "cagr": 0.4871,
+     "sharpe": 1.26,
+     "max_drawdown": -0.3167
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "SPY": {
+   "in_sample": {
+    "rule": {
+     "cagr": 0.0,
+     "sharpe": 0.0,
+     "max_drawdown": 0.0,
+     "trades": 0,
+     "win_rate": null,
+     "avg_r": null
+    },
+    "buy_hold": {
+     "cagr": 0.131,
+     "sharpe": 0.85,
+     "max_drawdown": -0.3181
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": 0.0,
+     "sharpe": 0.0,
+     "max_drawdown": 0.0,
+     "trades": 0,
+     "win_rate": null,
+     "avg_r": null
+    },
+    "buy_hold": {
+     "cagr": 0.1678,
+     "sharpe": 1.11,
+     "max_drawdown": -0.1688
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "TLT": {
+   "in_sample": {
+    "rule": {
+     "cagr": -0.001,
+     "sharpe": 0.01,
+     "max_drawdown": -0.2104,
+     "trades": 17,
+     "win_rate": 0.471,
+     "avg_r": 0.03
+    },
+    "buy_hold": {
+     "cagr": 0.0285,
+     "sharpe": 0.27,
+     "max_drawdown": -0.4783
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": -0.0273,
+     "sharpe": -0.71,
+     "max_drawdown": -0.0538,
+     "trades": 1,
+     "win_rate": 0.0,
+     "avg_r": -1.02
+    },
+    "buy_hold": {
+     "cagr": -0.0177,
+     "sharpe": -0.1,
+     "max_drawdown": -0.1205
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "TSLA": {
+   "in_sample": {
+    "rule": {
+     "cagr": 0.095,
+     "sharpe": 0.64,
+     "max_drawdown": -0.3119,
+     "trades": 39,
+     "win_rate": 0.359,
+     "avg_r": 0.68
+    },
+    "buy_hold": {
+     "cagr": 0.4369,
+     "sharpe": 0.92,
+     "max_drawdown": -0.7225
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": -0.0677,
+     "sharpe": -0.41,
+     "max_drawdown": -0.2647,
+     "trades": 4,
+     "win_rate": 0.25,
+     "avg_r": -0.39
+    },
+    "buy_hold": {
+     "cagr": 0.278,
+     "sharpe": 0.73,
+     "max_drawdown": -0.4511
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "TSM": {
+   "in_sample": {
+    "rule": {
+     "cagr": 0.0354,
+     "sharpe": 0.52,
+     "max_drawdown": -0.1607,
+     "trades": 14,
+     "win_rate": 0.643,
+     "avg_r": 0.51
+    },
+    "buy_hold": {
+     "cagr": 0.2476,
+     "sharpe": 0.94,
+     "max_drawdown": -0.5521
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": -0.0306,
+     "sharpe": -0.51,
+     "max_drawdown": -0.0941,
+     "trades": 2,
+     "win_rate": 0.5,
+     "avg_r": -0.3
+    },
+    "buy_hold": {
+     "cagr": 0.4927,
+     "sharpe": 1.41,
+     "max_drawdown": -0.3358
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "UNH": {
+   "in_sample": {
+    "rule": {
+     "cagr": 0.0117,
+     "sharpe": 0.21,
+     "max_drawdown": -0.193,
+     "trades": 19,
+     "win_rate": 0.526,
+     "avg_r": 0.11
+    },
+    "buy_hold": {
+     "cagr": 0.2308,
+     "sharpe": 0.96,
+     "max_drawdown": -0.3119
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": -0.0111,
+     "sharpe": -0.03,
+     "max_drawdown": -0.1425,
+     "trades": 2,
+     "win_rate": 0.5,
+     "avg_r": -0.11
+    },
+    "buy_hold": {
+     "cagr": -0.1325,
+     "sharpe": -0.08,
+     "max_drawdown": -0.608
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "XBI": {
+   "in_sample": {
+    "rule": {
+     "cagr": -0.0207,
+     "sharpe": -0.2,
+     "max_drawdown": -0.3872,
+     "trades": 21,
+     "win_rate": 0.429,
+     "avg_r": -0.14
+    },
+    "buy_hold": {
+     "cagr": 0.1148,
+     "sharpe": 0.51,
+     "max_drawdown": -0.6154
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": 0.0049,
+     "sharpe": 0.12,
+     "max_drawdown": -0.0655,
+     "trades": 2,
+     "win_rate": 0.5,
+     "avg_r": 0.1
+    },
+    "buy_hold": {
+     "cagr": 0.2585,
+     "sharpe": 0.98,
+     "max_drawdown": -0.2929
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "XLB": {
+   "in_sample": {
+    "rule": {
+     "cagr": -0.0067,
+     "sharpe": -0.49,
+     "max_drawdown": -0.0956,
+     "trades": 2,
+     "win_rate": 0.0,
+     "avg_r": -0.68
+    },
+    "buy_hold": {
+     "cagr": 0.0911,
+     "sharpe": 0.53,
+     "max_drawdown": -0.339
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": 0.0,
+     "sharpe": 0.0,
+     "max_drawdown": 0.0,
+     "trades": 0,
+     "win_rate": null,
+     "avg_r": null
+    },
+    "buy_hold": {
+     "cagr": 0.0809,
+     "sharpe": 0.53,
+     "max_drawdown": -0.1701
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "XLE": {
+   "in_sample": {
+    "rule": {
+     "cagr": 0.0073,
+     "sharpe": 0.13,
+     "max_drawdown": -0.2065,
+     "trades": 11,
+     "win_rate": 0.545,
+     "avg_r": 0.07
+    },
+    "buy_hold": {
+     "cagr": 0.0601,
+     "sharpe": 0.35,
+     "max_drawdown": -0.689
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": -0.0299,
+     "sharpe": -0.31,
+     "max_drawdown": -0.1186,
+     "trades": 3,
+     "win_rate": 0.667,
+     "avg_r": -0.23
+    },
+    "buy_hold": {
+     "cagr": 0.2952,
+     "sharpe": 1.18,
+     "max_drawdown": -0.1772
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "XLF": {
+   "in_sample": {
+    "rule": {
+     "cagr": -0.0048,
+     "sharpe": -0.34,
+     "max_drawdown": -0.0694,
+     "trades": 2,
+     "win_rate": 0.0,
+     "avg_r": -0.55
+    },
+    "buy_hold": {
+     "cagr": 0.1065,
+     "sharpe": 0.59,
+     "max_drawdown": -0.3933
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": 0.0,
+     "sharpe": 0.0,
+     "max_drawdown": 0.0,
+     "trades": 0,
+     "win_rate": null,
+     "avg_r": null
+    },
+    "buy_hold": {
+     "cagr": 0.1172,
+     "sharpe": 0.73,
+     "max_drawdown": -0.1499
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "XLI": {
+   "in_sample": {
+    "rule": {
+     "cagr": 0.0,
+     "sharpe": 0.0,
+     "max_drawdown": 0.0,
+     "trades": 0,
+     "win_rate": null,
+     "avg_r": null
+    },
+    "buy_hold": {
+     "cagr": 0.1224,
+     "sharpe": 0.7,
+     "max_drawdown": -0.3927
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": 0.0,
+     "sharpe": 0.0,
+     "max_drawdown": 0.0,
+     "trades": 0,
+     "win_rate": null,
+     "avg_r": null
+    },
+    "buy_hold": {
+     "cagr": 0.1314,
+     "sharpe": 0.83,
+     "max_drawdown": -0.1743
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "XLK": {
+   "in_sample": {
+    "rule": {
+     "cagr": 0.0,
+     "sharpe": 0.0,
+     "max_drawdown": 0.0,
+     "trades": 0,
+     "win_rate": null,
+     "avg_r": null
+    },
+    "buy_hold": {
+     "cagr": 0.1797,
+     "sharpe": 0.95,
+     "max_drawdown": -0.3263
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": 0.0,
+     "sharpe": 0.0,
+     "max_drawdown": 0.0,
+     "trades": 0,
+     "win_rate": null,
+     "avg_r": null
+    },
+    "buy_hold": {
+     "cagr": 0.2722,
+     "sharpe": 1.09,
+     "max_drawdown": -0.2402
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "XLP": {
+   "in_sample": {
+    "rule": {
+     "cagr": -0.0024,
+     "sharpe": -0.19,
+     "max_drawdown": -0.0575,
+     "trades": 1,
+     "win_rate": 0.0,
+     "avg_r": -0.6
+    },
+    "buy_hold": {
+     "cagr": 0.1018,
+     "sharpe": 0.81,
+     "max_drawdown": -0.2221
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": 0.0,
+     "sharpe": 0.0,
+     "max_drawdown": 0.0,
+     "trades": 0,
+     "win_rate": null,
+     "avg_r": null
+    },
+    "buy_hold": {
+     "cagr": 0.0836,
+     "sharpe": 0.7,
+     "max_drawdown": -0.0969
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "XLU": {
+   "in_sample": {
+    "rule": {
+     "cagr": 0.003,
+     "sharpe": 0.12,
+     "max_drawdown": -0.0975,
+     "trades": 8,
+     "win_rate": 0.375,
+     "avg_r": 0.13
+    },
+    "buy_hold": {
+     "cagr": 0.1027,
+     "sharpe": 0.65,
+     "max_drawdown": -0.3206
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": 0.0,
+     "sharpe": 0.0,
+     "max_drawdown": 0.0,
+     "trades": 0,
+     "win_rate": null,
+     "avg_r": null
+    },
+    "buy_hold": {
+     "cagr": 0.0897,
+     "sharpe": 0.64,
+     "max_drawdown": -0.155
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "XLV": {
+   "in_sample": {
+    "rule": {
+     "cagr": 0.0,
+     "sharpe": 0.0,
+     "max_drawdown": 0.0,
+     "trades": 0,
+     "win_rate": null,
+     "avg_r": null
+    },
+    "buy_hold": {
+     "cagr": 0.1268,
+     "sharpe": 0.85,
+     "max_drawdown": -0.2431
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": 0.0,
+     "sharpe": 0.0,
+     "max_drawdown": 0.0,
+     "trades": 0,
+     "win_rate": null,
+     "avg_r": null
+    },
+    "buy_hold": {
+     "cagr": 0.1387,
+     "sharpe": 0.85,
+     "max_drawdown": -0.1249
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "XLY": {
+   "in_sample": {
+    "rule": {
+     "cagr": -0.003,
+     "sharpe": -0.26,
+     "max_drawdown": -0.0432,
+     "trades": 1,
+     "win_rate": 0.0,
+     "avg_r": -1.02
+    },
+    "buy_hold": {
+     "cagr": 0.1406,
+     "sharpe": 0.77,
+     "max_drawdown": -0.3828
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": 0.0,
+     "sharpe": 0.0,
+     "max_drawdown": 0.0,
+     "trades": 0,
+     "win_rate": null,
+     "avg_r": null
+    },
+    "buy_hold": {
+     "cagr": 0.0846,
+     "sharpe": 0.5,
+     "max_drawdown": -0.2203
+    },
+    "beat": false
+   },
+   "fit": false
+  },
+  "XOM": {
+   "in_sample": {
+    "rule": {
+     "cagr": 0.0093,
+     "sharpe": 0.16,
+     "max_drawdown": -0.2363,
+     "trades": 13,
+     "win_rate": 0.385,
+     "avg_r": 0.07
+    },
+    "buy_hold": {
+     "cagr": 0.0743,
+     "sharpe": 0.41,
+     "max_drawdown": -0.6061
+    },
+    "beat": false
+   },
+   "holdout": {
+    "rule": {
+     "cagr": -0.0055,
+     "sharpe": 0.01,
+     "max_drawdown": -0.1341,
+     "trades": 3,
+     "win_rate": 0.333,
+     "avg_r": 0.04
+    },
+    "buy_hold": {
+     "cagr": 0.3108,
+     "sharpe": 1.19,
+     "max_drawdown": -0.1963
+    },
+    "beat": false
+   },
+   "fit": false
+  }
+ },
+ "setups": {},
+ "monte_carlo": {
+  "sims": 10000,
+  "next_trades": 20,
+  "based_on_trades": 73,
+  "chance_of_losing_money": 0.137,
+  "median_usd": 31.45,
+  "bad_case_usd_5pct": -14.45,
+  "good_case_usd_95pct": 84.45,
+  "deep_drawdown_usd_5pct": -30.15
+ },
+ "limits": {
+  "max_position_usd": 50.0,
+  "risk_per_trade_usd": 5.0
+ },
+ "caveats": [
+  "Survivorship and selection bias: the list was picked knowing which companies exist and matter TODAY (NVDA, PLTR, HOOD...). Companies that faded or were delisted are missing, so history looks better than it was.",
+  "Weekly bars: the backtest assumes a resting stop fills at the stop price inside the week (or at the open on a gap). A fractional position is only watched at the daily close and sold the next morning, which can be worse.",
+  "Costs: 10 bp per side is assumed. Small fractional orders and fast markets can cost more.",
+  "No earnings filter in the backtest: live buys are blocked within 7 days of earnings, so live trades differ.",
+  "Two years of holdout is a short window: one market regime (mostly rising) can flatter trend rules."
+ ],
+ "warning": "The universe rule FAILED its holdout: no setups are listed. Keep it on paper."
+}

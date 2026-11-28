@@ -1,0 +1,13 @@
+# EXECUTION MODE - human-owned. The software reads this file and never writes it.
+#
+#   RESEARCH  data, reports, backtests only. No orders of any kind, not even simulated.
+#   PAPER     simulated orders through the deterministic risk engine. No path to a real broker.
+#   LIVE      NOT AVAILABLE IN THIS BUILD. Setting it does nothing except make every order BLOCKED,
+#             because the live transport is not implemented and the gate list in
+#             docs/LIVE_EXECUTION_FUTURE.md is not met.
+
+[execution]
+mode = "PAPER"
+live_execution_enabled = false        # separate feature flag; must ALSO be true for LIVE (it is not)
+broker = "none"                        # future candidate: "robinhood_mcp" (dedicated Agentic account only)
+live_account_label = ""                # nickname of the dedicated Robinhood Agentic account. NEVER an account number.
